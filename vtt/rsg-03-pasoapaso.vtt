@@ -1,0 +1,186 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.970
+Ready Set Go, clase tres. Este es el paso
+a paso de lo que hicimos: cómo darle arte
+
+00:00:05.990 --> 00:00:09.900
+y animación a tu videojuego con
+inteligencia artificial.
+
+00:00:10.150 --> 00:00:14.370
+Lo que vas a lograr. Vas a pedir un
+personaje con todos sus datos, a
+
+00:00:14.390 --> 00:00:18.710
+mantenerlo igual en cada pose, a animarlo
+con una sola petición y a dejar todo
+
+00:00:18.730 --> 00:00:22.040
+guardado en un documento
+maestro y una skill.
+
+00:00:22.290 --> 00:00:24.890
+Paso uno: define a tu personaje.
+
+00:00:24.910 --> 00:00:29.180
+En el chat de tu agente escribes su
+nombre, el estilo, las proporciones, el
+
+00:00:29.200 --> 00:00:33.730
+vestuario, la pose, la
+expresión y la iluminación.
+
+00:00:33.750 --> 00:00:37.530
+Y le pides un prompt negativo, con las
+características contrarias.
+
+00:00:37.550 --> 00:00:41.920
+Si tu estilo es cubista, el negativo lleva
+hiperrealista y anime.
+
+00:00:42.170 --> 00:00:46.950
+Paso dos: genera la imagen. Pides un
+prompt para OpenRouter, mejor en inglés,
+
+00:00:46.970 --> 00:00:49.900
+porque estos modelos de imagen lo
+entienden mejor.
+
+00:00:49.920 --> 00:00:54.330
+Autorizas el gasto y el modelo Nano Banana
+dibuja varias variantes.
+
+00:00:54.350 --> 00:00:58.420
+Ojo con el costo: en clase, cuatro
+variantes costaron unos quince centavos de
+
+00:00:58.440 --> 00:01:01.030
+dólar. Piénsalo antes de generar.
+
+00:01:01.280 --> 00:01:04.080
+Paso tres: pide una hoja de personaje.
+
+00:01:04.100 --> 00:01:07.740
+Para que tu personaje no cambie de una
+pose a otra, preguntas cómo mantener la
+
+00:01:07.760 --> 00:01:13.410
+continuidad y te sugiere una hoja modelo:
+de frente, de tres cuartos, de perfil y de
+
+00:01:13.430 --> 00:01:17.280
+espalda. Es la base de tu
+personaje antes de animarlo.
+
+00:01:17.300 --> 00:01:20.170
+Revisa el resultado y pide
+que corrija lo que falle.
+
+00:01:20.420 --> 00:01:23.200
+Paso cuatro: pruébalo en un mapa.
+
+00:01:23.220 --> 00:01:27.980
+Pides una página web con Phaser para mover
+a tu personaje por un escenario sencillo y
+
+00:01:28.000 --> 00:01:33.180
+validar las colisiones. El muro lo detiene
+y el suelo libre lo deja avanzar.
+
+00:01:33.200 --> 00:01:36.400
+Fíjate también en la perspectiva: el
+escenario tiene que ir de acuerdo con el
+
+00:01:36.420 --> 00:01:37.710
+tipo de juego.
+
+00:01:37.960 --> 00:01:41.380
+Paso cinco: toda la animación
+en una sola petición.
+
+00:01:41.400 --> 00:01:45.760
+El personaje no movía las patas porque la
+hoja base solo tenía un cuadro.
+
+00:01:45.780 --> 00:01:50.870
+Entonces pides una hoja maestra con todas
+las acciones: caminar, correr, saltar,
+
+00:01:50.890 --> 00:01:56.820
+atacar y recibir un golpe, y sale en una
+sola petición, en vez de dieciséis.
+
+00:01:56.840 --> 00:02:00.210
+Con pocos cuadros se ve algo
+tosco, pero ya se mueve.
+
+00:02:00.460 --> 00:02:04.880
+Paso seis: pide un prompt maestro y un
+documento maestro.
+
+00:02:04.900 --> 00:02:09.110
+Le das el nombre del juego, el rival, el
+conflicto y el tipo de juego, y el agente
+
+00:02:09.130 --> 00:02:14.820
+guarda todo en un archivo: ficha técnica,
+premisa, personajes y arquitectura.
+
+00:02:14.840 --> 00:02:18.550
+No es un plan de trabajo, es el esqueleto
+de tu videojuego.
+
+00:02:18.800 --> 00:02:21.560
+Paso siete: genera a
+los rivales y valídalos.
+
+00:02:21.580 --> 00:02:26.160
+Pides en una sola petición los sprites de
+los cuatro perros ninja, y que valide que
+
+00:02:26.180 --> 00:02:27.860
+las formas salgan completas.
+
+00:02:27.880 --> 00:02:32.460
+Si aparece un defecto, como el sangrado
+entre celdas, que mezcla pedazos del perro
+
+00:02:32.480 --> 00:02:36.780
+vecino, lo regeneras. Y revisa que cada
+perro conserve su diseño en todas las
+
+00:02:36.800 --> 00:02:38.170
+vistas.
+
+00:02:38.420 --> 00:02:43.420
+Paso ocho: crea una skill. Le pides a tu
+agente una skill para crear el videojuego
+
+00:02:43.440 --> 00:02:47.340
+a medida que sumas recursos y trama,
+documentando cada cambio.
+
+00:02:47.360 --> 00:02:50.440
+Esta vez en modo alto,
+porque es una tarea dinámica.
+
+00:02:50.460 --> 00:02:54.600
+Con ella, tu agente te dice qué le falta a
+tu juego: controles, escenarios, vidas,
+
+00:02:54.620 --> 00:02:56.370
+puntaje y sonido.
+
+00:02:56.620 --> 00:03:01.280
+Ahora te toca a ti: define cuántas vidas
+tienes, cómo se gana el puntaje y qué pasa
+
+00:03:01.300 --> 00:03:04.950
+cuando las pierdes todas. Y el jueves diez
+de diciembre, a las nueve y cuarto de la
+
+00:03:04.970 --> 00:03:08.510
+noche, cerramos con tu
+juego terminado y publicado.
+

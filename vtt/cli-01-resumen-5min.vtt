@@ -1,0 +1,240 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:04.620
+Claude CLI, ingeniería de software
+agéntica, sesión uno.
+
+00:00:04.640 --> 00:00:08.920
+Este es el resumen de cinco minutos:
+contexto, permisos, costos y un plan sobre
+
+00:00:08.940 --> 00:00:10.750
+un repositorio real.
+
+00:00:11.000 --> 00:00:12.900
+En esta sesión viste cuatro cosas.
+
+00:00:12.920 --> 00:00:15.500
+Primero, por qué el
+contexto es un presupuesto.
+
+00:00:15.520 --> 00:00:18.780
+Segundo, cómo elegir permisos sin
+arriesgar tu trabajo.
+
+00:00:18.800 --> 00:00:20.900
+Tercero, cómo medir lo que gastas.
+
+00:00:20.920 --> 00:00:24.520
+Y cuarto, cómo pedirle a Claude un plan
+antes de tocar el código.
+
+00:00:28.170 --> 00:00:33.460
+Empecemos por el contexto. Con claude
+guion p le pedimos una sola palabra, «ok»:
+
+00:00:33.480 --> 00:00:38.070
+la respuesta son cuatro tokens, pero
+entran unos cuarenta y dos mil, porque el
+
+00:00:38.090 --> 00:00:42.070
+prompt del sistema, las herramientas y la
+memoria viajan en cada turno.
+
+00:00:42.090 --> 00:00:44.640
+La caché los abarata, pero ocupan ventana.
+
+00:00:44.690 --> 00:00:47.530
+Y hay un mito: que los subagentes te
+ahorran dinero.
+
+00:00:47.550 --> 00:00:51.910
+Un subagente gasta su propia ventana, no
+la tuya: protege tu conversación, pero sus
+
+00:00:51.930 --> 00:00:53.370
+tokens sí se cobran.
+
+00:00:56.520 --> 00:01:00.440
+Como dijo el profe: cuando hablamos de
+contexto, es un presupuesto.
+
+00:01:04.590 --> 00:01:09.710
+Segundo, los permisos. Puedes elegir entre
+solo lectura, escritura en el espacio de
+
+00:01:09.730 --> 00:01:14.890
+trabajo o acceso total. Las reglas se
+evalúan en orden: primero negar, luego
+
+00:01:14.910 --> 00:01:17.950
+preguntar y al final permitir.
+
+00:01:17.970 --> 00:01:21.390
+Y si apruebas una acción varias veces,
+Claude te ofrece agregar una regla para
+
+00:01:21.410 --> 00:01:23.400
+que no te siga preguntando.
+
+00:01:26.550 --> 00:01:29.070
+La lección más cara le pasó al profe.
+
+00:01:29.090 --> 00:01:32.730
+Pidió liberar espacio en su Mac, con el
+agente en modo automático.
+
+00:01:32.750 --> 00:01:37.040
+Borró una carpeta que era la única copia
+de un experimento, con un comando que no
+
+00:01:37.060 --> 00:01:41.260
+pasa por la papelera. Y por un error en su
+respaldo, se llevó también otras carpetas
+
+00:01:41.280 --> 00:01:43.110
+con modelos propios.
+
+00:01:45.760 --> 00:01:49.980
+Y lo resumió así: aprendí que darle
+demasiados permisos también es un poco
+
+00:01:50.000 --> 00:01:51.090
+peligroso.
+
+00:01:55.240 --> 00:01:57.980
+Tercero, el modelo
+correcto para cada tarea.
+
+00:01:58.000 --> 00:02:01.020
+Haiku es el más rápido y
+sirve para buscar archivos.
+
+00:02:01.040 --> 00:02:05.600
+Usar Opus o Sonnet solo para buscar sale
+muchísimo más caro.
+
+00:02:05.620 --> 00:02:10.040
+Pero tampoco le pidas a Haiku que
+construya un facturador completo: para eso
+
+00:02:10.060 --> 00:02:12.070
+están los modelos más potentes.
+
+00:02:12.120 --> 00:02:15.820
+El CLI se maneja con comandos
+que empiezan con una barra.
+
+00:02:15.840 --> 00:02:20.860
+Clear limpia la conversación y compact la
+resume para liberar contexto.
+
+00:02:20.880 --> 00:02:25.030
+Y si cambias de carpeta, las herramientas
+disponibles también cambian: trabaja
+
+00:02:25.050 --> 00:02:27.490
+dentro del proyecto, no desde afuera.
+
+00:02:30.140 --> 00:02:35.050
+Cuarto, medir el costo. El comando cost
+muestra las métricas de la sesión: la de
+
+00:02:35.070 --> 00:02:38.060
+prueba de la clase llegó a un dólar con
+sesenta y siete.
+
+00:02:38.080 --> 00:02:42.360
+Por eso conviene medir, y hay un plugin
+que te muestra cuánta cuota te queda.
+
+00:02:45.010 --> 00:02:49.430
+Para el laboratorio usamos botica-fefo, un
+repositorio de práctica.
+
+00:02:49.450 --> 00:02:55.710
+Haces git init y un primer commit, y
+corres npm test: cinco pruebas en verde.
+
+00:02:55.730 --> 00:02:59.670
+El despacho simulado de paracetamol
+muestra el defecto: saca ocho unidades de
+
+00:02:59.690 --> 00:03:03.470
+un lote que vence hoy y veintidós de uno
+que vence en enero.
+
+00:03:06.120 --> 00:03:11.080
+Y llegamos al modo plan. Abres Claude con
+permission-mode plan y en ese modo no se
+
+00:03:11.100 --> 00:03:12.960
+escribe nada en el proyecto.
+
+00:03:12.980 --> 00:03:17.600
+Le das una búsqueda dirigida, sin abrir
+data ni legacy: usa Grep, lee solo esos
+
+00:03:17.620 --> 00:03:20.070
+archivos y entrega un plan.
+
+00:03:22.220 --> 00:03:23.380
+El pedido fue este.
+
+00:03:38.730 --> 00:03:41.130
+El plan encontró dos reglas incumplidas.
+
+00:03:41.150 --> 00:03:44.600
+La primera: el que primero vence debe
+salir primero, pero las fechas se
+
+00:03:44.620 --> 00:03:48.010
+ordenaban como texto y por
+eso se invertía el orden.
+
+00:03:48.030 --> 00:03:51.690
+La segunda: no se despacha
+nada vencido ni por vencer hoy.
+
+00:03:51.710 --> 00:03:54.110
+Todo con archivo y línea, sin tocar nada.
+
+00:03:56.760 --> 00:04:00.880
+Para cerrar, el comando context desglosa
+la ventana de un millón de tokens.
+
+00:04:00.900 --> 00:04:05.010
+Solo las skills ocupan unos diez mil y las
+herramientas unos veintidós mil, sin que
+
+00:04:05.030 --> 00:04:08.957
+hayas escrito nada. Y el autocompactado
+puede dispararse desde los cuatrocientos
+
+00:04:08.977 --> 00:04:10.550
+mil tokens.
+
+00:04:13.200 --> 00:04:19.320
+Pruébalo tú: descarga botica-fefo desde la
+lección, haz git init, corre npm test y
+
+00:04:19.340 --> 00:04:22.310
+abre Claude en modo plan
+con el pedido de arriba.
+
+00:04:26.960 --> 00:04:30.880
+Para cerrar: el contexto es un
+presupuesto, los permisos y los respaldos
+
+00:04:30.900 --> 00:04:34.800
+te protegen, y el modo plan te deja
+revisar antes de ejecutar.
+
+00:04:34.820 --> 00:04:38.450
+El viernes once de diciembre, a las dos de
+la tarde, seguimos con repositorios
+
+00:04:38.470 --> 00:04:42.540
+complejos, contexto, automatización y
+ahorro de tokens.
+

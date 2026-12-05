@@ -1,0 +1,235 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.990
+H3 UltraLite, sesión uno. Este es el
+resumen de cinco minutos: cómo correr
+
+00:00:06.010 --> 00:00:08.690
+MiniMax H3 en tu propia computadora.
+
+00:00:08.940 --> 00:00:11.540
+En esta sesión viste cuatro cosas.
+
+00:00:11.560 --> 00:00:14.940
+Primero, por qué un modelo
+tan pesado cabe en tu equipo.
+
+00:00:14.960 --> 00:00:18.600
+Segundo, cómo una frase se convierte en
+video con sonido.
+
+00:00:18.620 --> 00:00:21.620
+Tercero, cómo instalar JM VideoGen.
+
+00:00:21.640 --> 00:00:25.230
+Y cuarto, cómo escribir
+pedidos y animar una foto.
+
+00:00:28.880 --> 00:00:30.870
+Empecemos por el problema: el peso.
+
+00:00:30.890 --> 00:00:35.000
+Un modelo de catorce gigas, en una
+computadora con veinticuatro de memoria,
+
+00:00:35.020 --> 00:00:38.070
+deja solo diez para el
+sistema y los demás programas.
+
+00:00:38.090 --> 00:00:40.490
+Si tu equipo tiene
+ocho, ni siquiera entra.
+
+00:00:40.510 --> 00:00:45.830
+Y la nube tampoco es la salida: las cuotas
+son restrictivas y generar video con audio
+
+00:00:45.850 --> 00:00:46.810
+sale caro.
+
+00:00:49.960 --> 00:00:52.860
+Entonces, ¿cómo nace un video?
+
+00:00:52.880 --> 00:00:57.500
+Todo empieza con tu frase: un codificador
+de texto la traduce al idioma del modelo y
+
+00:00:57.520 --> 00:01:02.920
+la convierte en tokens. Después, el modelo
+arranca de puro ruido, puntitos de colores
+
+00:01:02.940 --> 00:01:07.620
+al azar, y lo limpia en siete pasos hasta
+formar el video y el audio.
+
+00:01:07.640 --> 00:01:10.880
+Es lo que viste con el zorrito de la
+demostración: en cada paso se ve más
+
+00:01:10.900 --> 00:01:12.070
+claro.
+
+00:01:15.220 --> 00:01:17.480
+Para que quepa se usan dos trucos.
+
+00:01:17.500 --> 00:01:21.530
+El primero es cuantizar: cada peso del
+modelo tiene muchos decimales, y se
+
+00:01:21.550 --> 00:01:26.247
+redondea a pocos niveles. De dieciséis
+bits por peso se baja a unos tres coma
+
+00:01:26.267 --> 00:01:29.780
+cuatro, y el modelo adelgaza
+sin perder casi calidad.
+
+00:01:29.800 --> 00:01:34.410
+El segundo es leerlo por partes: cada
+bloque viaja del disco a la gráfica,
+
+00:01:34.430 --> 00:01:35.840
+calcula y se libera.
+
+00:01:38.990 --> 00:01:43.770
+Y la regla que más repitió el profe: lo
+que no le dices al modelo, se lo inventa.
+
+00:01:43.790 --> 00:01:46.230
+Por eso el pedido tiene
+que ser bien específico.
+
+00:01:50.380 --> 00:01:54.450
+Mira qué se puede lograr. El profe probó
+fotos que le enviaron: una perrita negra
+
+00:01:54.470 --> 00:01:59.240
+que camina hacia la puerta, y un gatito
+persa que cierra los ojos y ronronea.
+
+00:01:59.260 --> 00:02:03.200
+La foto se anima, aunque a veces hay leves
+distorsiones en el movimiento o en algún
+
+00:02:03.220 --> 00:02:04.010
+rasgo.
+
+00:02:07.160 --> 00:02:11.320
+Para instalarlo, descargas el repositorio
+público de JM VideoGen.
+
+00:02:11.340 --> 00:02:15.780
+Dentro hay una carpeta instalador, con un
+archivo para Windows y otro para Mac.
+
+00:02:15.800 --> 00:02:20.330
+Al abrirlo, escanea tu equipo y te dice
+qué puedes hacer: foto viva, video rápido,
+
+00:02:20.350 --> 00:02:23.040
+motor de calidad y traductor.
+
+00:02:23.060 --> 00:02:27.270
+El profe recomienda dejar unos veinticinco
+gigas libres, porque si no se cuelga.
+
+00:02:30.420 --> 00:02:35.200
+Si prefieres que alguien lo instale por
+ti, usa un agente, como DeepSeek Harness.
+
+00:02:35.220 --> 00:02:39.400
+Abres una sesión nueva, eliges la carpeta
+y escribes: instala este programa en mi
+
+00:02:39.420 --> 00:02:42.440
+computadora, con todos sus prerrequisitos.
+
+00:02:42.460 --> 00:02:46.740
+El agente revisa tu disco, descarga lo que
+falta y te avisa si algo no cabe.
+
+00:02:49.890 --> 00:02:51.430
+Así se ve un pedido específico.
+
+00:02:51.450 --> 00:02:56.490
+Describe al cachorro, el prado, la hora
+del día, la pelota naranja en el hocico y
+
+00:02:56.510 --> 00:02:58.350
+hasta cómo se mueve la cámara.
+
+00:02:58.370 --> 00:02:59.970
+Todo queda dicho en el pedido.
+
+00:03:15.020 --> 00:03:19.460
+JM VideoGen no te obliga a esperar frente
+a la pantalla: cada pedido entra en una
+
+00:03:19.480 --> 00:03:23.000
+cola. Puedes ir creando varias ideas y
+dejarlo trabajando solo.
+
+00:03:23.020 --> 00:03:26.000
+En pantalla ves en qué
+paso va y cuánto falta.
+
+00:03:26.020 --> 00:03:31.285
+El primer paso sirve de medida: en la
+clase tomó un minuto con quince segundos.
+
+00:03:34.435 --> 00:03:38.995
+Antes de crear, eliges la resolución, el
+formato horizontal o vertical y la
+
+00:03:39.015 --> 00:03:42.555
+duración: tres, cuatro o seis segundos.
+
+00:03:42.575 --> 00:03:44.635
+Más grande demora un poco más.
+
+00:03:44.655 --> 00:03:49.535
+Y está la variante, que es la semilla: si
+la conservas, repites el mismo resultado;
+
+00:03:49.555 --> 00:03:52.485
+si la cambias, el mismo pedido te da otro.
+
+00:03:55.635 --> 00:03:57.515
+También puedes animar una foto.
+
+00:03:57.535 --> 00:04:01.735
+Un asistente envió la ilustración de un
+lobo y DeepSeek ayudó a redactar el pedido
+
+00:04:01.755 --> 00:04:06.235
+en inglés: un aullido, sin música y sin
+deformar el dibujo.
+
+00:04:06.255 --> 00:04:10.195
+Salió un clip de dos segundos en el que el
+lobo abre la boca y aúlla.
+
+00:04:10.215 --> 00:04:13.885
+Eso sí, el profe aclara que el audio no es
+lo más fuerte del modelo.
+
+00:04:17.035 --> 00:04:21.515
+Pruébalo tú: el repositorio
+de JM VideoGen es público.
+
+00:04:21.535 --> 00:04:25.585
+Descárgalo, pídele a tu agente que lo
+instale y escribe tu primer pedido.
+
+00:04:30.235 --> 00:04:34.725
+Para cerrar: ya sabes por qué el modelo
+cabe en tu equipo, cómo instalar JM
+
+00:04:34.745 --> 00:04:38.175
+VideoGen y cómo escribir
+un pedido específico.
+
+00:04:38.195 --> 00:04:42.025
+Siguiente: sesión dos, del
+pedido al video con sonido.
+

@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:04.710
+DeepSeek, el orquestador, sesión dos:
+mide, encadena y entrega software de
+
+00:00:04.730 --> 00:00:05.960
+calidad.
+
+00:00:06.210 --> 00:00:08.350
+Un solo prompt reparte el trabajo.
+
+00:00:08.370 --> 00:00:11.610
+Le pides un scraper con cincuenta
+direcciones de prueba y un monitor en
+
+00:00:11.630 --> 00:00:15.420
+vivo, y le indicas que lo difícil lo pase
+al modelo Pro y lo sencillo lo deje en
+
+00:00:15.440 --> 00:00:19.540
+Flash. El agente decide con
+criterio quién hace cada parte.
+
+00:00:22.690 --> 00:00:25.970
+Cada ejecución y cada subagente tienen su
+propio identificador.
+
+00:00:25.990 --> 00:00:29.750
+En el panel ves el del trabajo, el del
+agente y su progreso en tiempo real,
+
+00:00:29.770 --> 00:00:32.720
+porque lo que no se puede
+medir no se puede mejorar.
+
+00:00:35.870 --> 00:00:38.030
+Y nada se da por bueno sin evidencia.
+
+00:00:38.050 --> 00:00:42.710
+Un subagente creó un archivo y lo comprobó
+con cat y con ls: existe y dice justo lo
+
+00:00:42.730 --> 00:00:46.810
+esperado. Esa es la diferencia
+entre creer y verificar.
+
+00:00:49.960 --> 00:00:54.320
+Con esto termina el curso. Gracias por
+orquestar con nosotros.
+

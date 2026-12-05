@@ -1,0 +1,6 @@
+*.mp4
+nombres*
+zoom/
+textos/
+privacidad/
+.DS_Store

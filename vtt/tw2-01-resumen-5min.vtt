@@ -1,0 +1,240 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.700
+Tienda web con facturación
+electrónica, sesión uno.
+
+00:00:03.720 --> 00:00:07.990
+Este es el resumen de cinco minutos: cómo
+prepararte para emitir comprobantes desde
+
+00:00:08.010 --> 00:00:09.260
+tu propia tienda.
+
+00:00:09.510 --> 00:00:11.710
+En esta sesión viste cuatro cosas.
+
+00:00:11.730 --> 00:00:14.110
+Primero, el camino para
+facturar por tu cuenta.
+
+00:00:14.130 --> 00:00:16.510
+Segundo, los permisos
+que activas en SUNAT.
+
+00:00:16.530 --> 00:00:19.810
+Tercero, cómo probar sin
+riesgo con el entorno beta.
+
+00:00:19.830 --> 00:00:24.080
+Y cuarto, cómo levantar el facturador de
+muestra y conectarlo a una tienda.
+
+00:00:27.730 --> 00:00:30.630
+¿Por qué un negocio pequeño
+puede facturar por su cuenta?
+
+00:00:30.650 --> 00:00:32.710
+Porque SUNAT te da dos caminos.
+
+00:00:32.730 --> 00:00:36.050
+Uno es emitir desde el portal
+SOL, con su propia pantalla.
+
+00:00:36.070 --> 00:00:39.940
+El otro es un sistema propio, como el que
+armamos aquí, que se conecta por servicio
+
+00:00:39.960 --> 00:00:44.610
+web. Los negocios muy grandes suelen tener
+contratos con proveedores en la nube, pero
+
+00:00:44.630 --> 00:00:46.860
+tú no necesitas empezar por ahí.
+
+00:00:50.010 --> 00:00:53.970
+El primer pasito es tener un usuario
+secundario dentro de tu clave SOL.
+
+00:00:53.990 --> 00:00:58.230
+En la opción de administración de usuarios
+secundarios puedes ponerle el nombre de la
+
+00:00:58.250 --> 00:01:02.400
+empresa. La clave lleva de ocho a doce
+caracteres, con una mayúscula, una
+
+00:01:02.420 --> 00:01:07.200
+minúscula y un número. Guárdala a la mano,
+porque la vas a necesitar.
+
+00:01:07.250 --> 00:01:12.230
+Después marcas los permisos: el envío de
+documentos por servicio web, la consulta
+
+00:01:12.250 --> 00:01:15.610
+de comprobantes y, sobre
+todo, la guía de remisión.
+
+00:01:15.630 --> 00:01:19.310
+Si se te olvida esa última, luego no
+podrás mover mercadería.
+
+00:01:19.330 --> 00:01:22.100
+Los permisos tardan hasta
+día y medio en activarse.
+
+00:01:25.250 --> 00:01:27.930
+Para probar no necesitas
+un negocio formal.
+
+00:01:27.950 --> 00:01:31.810
+SUNAT tiene un entorno beta con un usuario
+de demostración que es público, y con él
+
+00:01:31.830 --> 00:01:36.750
+puedes validar toda tu facturación
+electrónica antes de pasar a producción.
+
+00:01:36.770 --> 00:01:40.870
+Usas el RUC de tu empresa, el de tu
+cliente o el de cualquier otra empresa, y
+
+00:01:40.890 --> 00:01:43.330
+entras con el usuario de demostración.
+
+00:01:46.480 --> 00:01:50.800
+Como dijo el profe en clase: puedes armar
+toda la infraestructura y la arquitectura,
+
+00:01:50.820 --> 00:01:53.780
+y no necesitas probar con un RUC real.
+
+00:01:57.930 --> 00:02:00.690
+Ahora, el facturador de muestra.
+
+00:02:00.710 --> 00:02:05.240
+Está escrito en Go, reconstruye lo que
+hace Greenter en PHP, y se expone como un
+
+00:02:05.260 --> 00:02:09.830
+servicio aparte. Así no tienes que pasar
+toda tu tienda a Go: tu tienda puede estar
+
+00:02:09.850 --> 00:02:13.920
+en PHP o en lo que prefieras, y solo
+conversa con el facturador.
+
+00:02:13.970 --> 00:02:18.750
+Además trae eventos en vivo, que funcionan
+como websockets pero más ligeros, y
+
+00:02:18.770 --> 00:02:22.470
+webhooks, para que tu sistema se entere
+cuando SUNAT responde.
+
+00:02:22.490 --> 00:02:25.670
+Y un detalle importante:
+SUNAT lleva la numeración.
+
+00:02:25.690 --> 00:02:29.280
+Si el negocio ya emitió mil facturas,
+tienes que empezar en la mil uno, o
+
+00:02:29.300 --> 00:02:32.540
+recibirás un error de documento repetido.
+
+00:02:35.690 --> 00:02:40.230
+Levantarlo es sencillo: clonas el
+repositorio y le dices a tu agente esto.
+
+00:02:48.080 --> 00:02:52.820
+El agente lo compila, lo levanta como
+servidor y abre una pantalla con todas las
+
+00:02:52.840 --> 00:02:56.580
+rutas para que las pruebes. Y es
+multiempresa: un solo servidor puede
+
+00:02:56.600 --> 00:03:00.180
+atender a varias empresas
+con muy poca memoria.
+
+00:03:00.200 --> 00:03:04.420
+Y probar es seguro: si cambias un dato
+después de firmar, SUNAT lo rebota con un
+
+00:03:04.440 --> 00:03:08.602
+error, y si reenvías el mismo documento,
+te avisa que ya existe.
+
+00:03:11.752 --> 00:03:16.452
+Para firmar cada comprobante hace falta el
+certificado digital de la empresa, en
+
+00:03:16.472 --> 00:03:22.342
+formato PFX, P12 o PEM. Lo entrega el
+cliente, y se solicita en el portal de
+
+00:03:22.362 --> 00:03:27.112
+SUNAT. Se descarga una sola
+vez, así que guárdalo bien.
+
+00:03:27.132 --> 00:03:31.672
+Si ya lo pediste, no te dejará pedirlo de
+nuevo: la salida es cancelarlo y volver a
+
+00:03:31.692 --> 00:03:33.052
+generarlo.
+
+00:03:36.202 --> 00:03:40.142
+Para vender, solo falta un cliente web
+conectado al facturador.
+
+00:03:40.162 --> 00:03:44.802
+La tienda que viste es de una perfumería:
+ya viene limpia, y solo falta llenarla con
+
+00:03:44.822 --> 00:03:50.602
+tus productos y sus fotos. Basta con un
+punto de venta, que además cuida el stock.
+
+00:03:50.622 --> 00:03:55.042
+En la configuración están los tipos de
+documento y las series: si el negocio ya
+
+00:03:55.062 --> 00:03:58.542
+facturó antes, escribe el
+número actual de cada serie.
+
+00:03:58.562 --> 00:04:03.622
+El punto de venta de la clase está pensado
+para correr muchas instancias con muy poca
+
+00:04:03.642 --> 00:04:09.702
+memoria, y la tienda puede ofrecer recojo,
+delivery o envío por agencia, como Shalom.
+
+00:04:12.852 --> 00:04:16.232
+Pruébalo tú: el repositorio
+del facturador es público.
+
+00:04:16.252 --> 00:04:20.532
+Clónalo, pídele a tu agente que lo levante
+y llama a la ruta de salud.
+
+00:04:25.182 --> 00:04:29.742
+Para cerrar: tienes un usuario secundario
+con permisos, practicas en el entorno beta
+
+00:04:29.762 --> 00:04:32.522
+y levantas el facturador con tu agente.
+
+00:04:32.542 --> 00:04:36.332
+El martes ocho de diciembre, a las siete y
+cuarenta y cinco de la noche, creamos
+
+00:04:36.352 --> 00:04:40.682
+boletas, facturas y notas de crédito desde
+el punto de venta.
+

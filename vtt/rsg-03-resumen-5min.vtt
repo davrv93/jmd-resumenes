@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.640
+Ready Set Go, clase tres. Este es el
+resumen de cinco minutos: cómo darle arte,
+
+00:00:05.660 --> 00:00:09.770
+animación y vida a tu videojuego con
+inteligencia artificial.
+
+00:00:10.020 --> 00:00:12.200
+En esta clase viste cuatro cosas.
+
+00:00:12.220 --> 00:00:14.740
+Primero, cómo la historia define el arte.
+
+00:00:14.760 --> 00:00:19.380
+Segundo, cómo pedir un personaje completo
+y mantenerlo igual en cada pose.
+
+00:00:19.400 --> 00:00:23.980
+Tercero, cómo generar todos los cuadros de
+animación en una sola petición.
+
+00:00:24.000 --> 00:00:27.940
+Y cuarto, cómo documentar tu juego y darle
+a tu agente una skill.
+
+00:00:31.090 --> 00:00:32.670
+Todo empieza con la historia.
+
+00:00:32.690 --> 00:00:35.960
+El profe pidió definir quién es tu
+personaje principal, quién es su
+
+00:00:35.980 --> 00:00:40.350
+antagonista, qué lo motiva, cuál es el
+premio al final de la aventura y qué tipo
+
+00:00:40.370 --> 00:00:45.670
+de juego estás haciendo: plataformas,
+exploración, deportes o peleas.
+
+00:00:45.690 --> 00:00:48.470
+De esas respuestas sale
+tu identidad visual.
+
+00:00:51.620 --> 00:00:53.940
+Luego viene el pedido a la IA.
+
+00:00:53.960 --> 00:00:58.220
+Con su gato como ejemplo, el profe
+escribió el nombre, el estilo, que era
+
+00:00:58.240 --> 00:01:03.260
+cubismo, inspirado en Picasso, las
+proporciones, un vestuario de ninja con
+
+00:01:03.280 --> 00:01:08.060
+bandana, la pose, la
+expresión y la iluminación.
+
+00:01:08.080 --> 00:01:11.460
+Después se suman la cámara,
+el fondo y la calidad.
+
+00:01:11.480 --> 00:01:15.890
+Y al final, el prompt negativo: no se
+escribe con noes, sino con lo contrario de
+
+00:01:15.910 --> 00:01:20.400
+lo que pediste. Si tu personaje es
+cubista, el negativo habla de
+
+00:01:20.420 --> 00:01:23.500
+fotorrealista, hiperrealista y anime.
+
+00:01:27.150 --> 00:01:31.170
+Esa imagen se generó con Nano Banana, a
+través de OpenRouter.
+
+00:01:31.190 --> 00:01:35.310
+La petición, con cuatro variantes del
+gato, costó unos quince centavos de dólar,
+
+00:01:35.330 --> 00:01:39.300
+y el profe lo dijo claro: piénsalo bien
+antes de generar.
+
+00:01:42.450 --> 00:01:47.150
+Después, la continuidad. Para que el
+personaje se vea igual en cada pose, pides
+
+00:01:47.170 --> 00:01:51.180
+una hoja de personaje: de frente, de tres
+cuartos y de espaldas.
+
+00:01:51.200 --> 00:01:53.500
+Es la base canónica antes de animar.
+
+00:01:53.520 --> 00:01:58.040
+Si una vista sale incompleta, se lo dices
+al agente y la corrige.
+
+00:02:01.190 --> 00:02:05.570
+Con esa base, el profe le pidió una página
+con Phaser para mover al gato por un mapa
+
+00:02:05.590 --> 00:02:10.190
+simple y validar colisiones: el muro
+detiene al gato, y el suelo libre lo deja
+
+00:02:10.210 --> 00:02:14.780
+avanzar. Pero el gato no movía las
+patitas, porque la hoja base no tenía ese
+
+00:02:14.800 --> 00:02:19.680
+movimiento. Ahí se vio por qué hace falta
+una hoja de animación.
+
+00:02:22.830 --> 00:02:25.810
+Lo que más ahorra es pedirlo todo junto.
+
+00:02:25.830 --> 00:02:30.080
+En vez de dieciséis peticiones, el profe
+hizo una sola para toda la hoja de
+
+00:02:30.100 --> 00:02:36.160
+animación: quieto, caminar, correr,
+saltar, atacar y recibir un golpe.
+
+00:02:36.180 --> 00:02:41.190
+Dieciséis cuadros en un solo pedido, y así
+se llama optimizar.
+
+00:02:44.340 --> 00:02:47.660
+Y una lección del profe:
+empieza por los controles.
+
+00:02:47.680 --> 00:02:51.480
+Él hizo primero todo el motor, dejó los
+controles para el final, y casi tuvo que
+
+00:02:51.500 --> 00:02:52.940
+rehacerlo todo.
+
+00:02:57.090 --> 00:03:01.650
+Con la hoja lista, pidió un prompt maestro
+y documentó el videojuego en un archivo.
+
+00:03:01.670 --> 00:03:07.390
+Así nació la premisa: un gato ninja negro,
+perseguido por su némesis, que lo encerró
+
+00:03:07.410 --> 00:03:10.190
+en un tablero atemporal con perros ninja.
+
+00:03:10.210 --> 00:03:14.080
+Para ganar, debe cruzar cinco niveles y
+encontrar la puerta de salida, donde lo
+
+00:03:14.100 --> 00:03:16.700
+espera el enfrentamiento final.
+
+00:03:19.850 --> 00:03:24.790
+Con ese documento, pidió los sprites de
+los cuatro perros ninja con este pedido.
+
+00:03:35.340 --> 00:03:39.510
+La validación encontró defectos, como el
+sangrado entre celdas: cada celda llevaba
+
+00:03:39.530 --> 00:03:41.980
+fragmentos del perro vecino.
+
+00:03:42.000 --> 00:03:45.860
+Se regeneró con el pedido corregido, y el
+nuevo atlas, de dieciséis celdas, quedó
+
+00:03:45.880 --> 00:03:47.444
+mucho mejor.
+
+00:03:50.594 --> 00:03:54.654
+Para cerrar el proceso, pidió una skill
+que permita crear el videojuego a medida
+
+00:03:54.674 --> 00:03:59.034
+que agregas recursos y trama, y que
+documente y actualice el script.
+
+00:03:59.054 --> 00:04:02.974
+Con ella le preguntas a DeepSeek qué le
+falta a tu juego, y responde: controles,
+
+00:04:02.994 --> 00:04:05.864
+escenarios, vidas, puntos.
+
+00:04:09.014 --> 00:04:12.074
+Pruébalo tú: define
+tres cosas de tu juego.
+
+00:04:12.094 --> 00:04:16.044
+Cuántas vidas tienes, cómo se gana el
+puntaje y qué pasa cuando pierdes todas
+
+00:04:16.064 --> 00:04:17.134
+las vidas.
+
+00:04:21.284 --> 00:04:25.664
+Para cerrar: la historia define el arte,
+una hoja de personaje mantiene tu diseño
+
+00:04:25.684 --> 00:04:29.084
+coherente y una sola
+petición ahorra tiempo.
+
+00:04:29.104 --> 00:04:32.454
+El jueves diez de diciembre, a las nueve y
+cuarto de la noche, vemos tu juego
+
+00:04:32.474 --> 00:04:34.444
+terminado y publicado.
+

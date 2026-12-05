@@ -1,0 +1,227 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.620
+H3 UltraLite, sesión dos. Este es el
+resumen de cinco minutos: cómo pasar de un
+
+00:00:05.640 --> 00:00:10.220
+pedido pensado a un video con sonido, en
+tu propia computadora.
+
+00:00:10.470 --> 00:00:12.570
+En esta sesión viste cuatro cosas.
+
+00:00:12.590 --> 00:00:15.290
+Primero, cómo escribir
+un pedido con estructura.
+
+00:00:15.310 --> 00:00:19.770
+Segundo, cómo elegir referencia, estilo y
+paleta antes de generar.
+
+00:00:19.790 --> 00:00:23.550
+Tercero, cómo animar tu
+personaje con JM VideoGen.
+
+00:00:23.570 --> 00:00:27.640
+Y cuarto, cómo leer los errores y conocer
+los límites del modelo.
+
+00:00:31.290 --> 00:00:33.970
+Primero, del azar a la estrategia.
+
+00:00:33.990 --> 00:00:38.180
+Si le das a la IA una imagen cualquiera y
+un pedido suelto, te devuelve algo muy
+
+00:00:38.200 --> 00:00:43.270
+distinto de lo que tenías en mente, y
+terminas iterando una y otra vez.
+
+00:00:43.290 --> 00:00:46.110
+Con una estrategia previa
+ahorras ese tiempo.
+
+00:00:46.130 --> 00:00:51.410
+La artista visual invitada lo planteó así:
+tú eres el director de arte, y la IA es el
+
+00:00:51.430 --> 00:00:55.190
+ilustrador. Tú defines
+todo, y la IA dibuja.
+
+00:00:55.210 --> 00:00:59.030
+Esa estrategia es lo que
+evita que la IA se mande sola.
+
+00:01:02.180 --> 00:01:08.060
+Segundo, los modelos. Para animar usamos
+AnimateDiff-Lightning y DreamShaper.
+
+00:01:08.080 --> 00:01:12.530
+Los elegimos por tres razones: son
+ligeros, dan resultados interesantes y son
+
+00:01:12.550 --> 00:01:17.760
+modelos de difusión, que usan otro tipo de
+procesamiento que un modelo de texto.
+
+00:01:20.910 --> 00:01:24.070
+Tercero, qué hace
+memorable a un personaje.
+
+00:01:24.090 --> 00:01:26.190
+La invitada marcó tres ideas.
+
+00:01:26.210 --> 00:01:30.790
+Una dicotomía: dos rasgos que parecen
+contradictorios, como un científico que
+
+00:01:30.810 --> 00:01:34.280
+termina siendo místico. Matices de
+personalidad, que lo alejan de lo
+
+00:01:34.300 --> 00:01:40.010
+genérico. Y detalles únicos, como una capa
+o una gorra que siempre lleva.
+
+00:01:40.030 --> 00:01:43.980
+Detrás de todo eso hay criterio humano, y
+esa es la diferencia.
+
+00:01:47.130 --> 00:01:51.870
+Y una frase para quedarse: absolutamente
+todo nace de referencias.
+
+00:01:54.020 --> 00:01:56.480
+Cuarto, el estilo y la paleta.
+
+00:01:56.500 --> 00:02:02.420
+Eliges un estilo gráfico, como cómic o
+anime, y una paleta cálida, fría o neutra.
+
+00:02:02.440 --> 00:02:07.090
+No es un proceso lógico, es sensorial: tú
+decides qué va a sentir quien vea tu
+
+00:02:07.110 --> 00:02:12.100
+imagen. Para reunir las referencias usas
+Pinterest y una presentación en Google
+
+00:02:12.120 --> 00:02:14.190
+Slides o PowerPoint.
+
+00:02:16.640 --> 00:02:20.900
+Todo eso se junta en la ficha del
+personaje: la referencia base, el estilo
+
+00:02:20.920 --> 00:02:25.200
+de dibujo, la paleta de color y las
+características adicionales.
+
+00:02:25.220 --> 00:02:29.190
+El ejemplo fue un gallito de las rocas
+ninja, con mirada profunda, una cicatriz
+
+00:02:29.210 --> 00:02:32.760
+cerca del ojo izquierdo
+y una estrella ninja.
+
+00:02:32.780 --> 00:02:36.340
+La IA tiene que respetar esos detalles y
+no puede inventar.
+
+00:02:39.990 --> 00:02:45.040
+Quinto, JM VideoGen. Repasamos cómo se
+animó una mascota y se transformó en un
+
+00:02:45.060 --> 00:02:49.700
+lobo realista. Para el pedido, usamos
+DeepSeek Harness: le das la imagen de
+
+00:02:49.720 --> 00:02:53.720
+referencia y te escribe el texto, en
+español y en inglés.
+
+00:02:56.370 --> 00:02:59.384
+Este fue el pedido que se
+armó para animar al caballero.
+
+00:03:13.834 --> 00:03:16.214
+Si algo falla, lee el error.
+
+00:03:16.234 --> 00:03:19.734
+En la demostración, el disco de la
+computadora estaba casi lleno y el video
+
+00:03:19.754 --> 00:03:24.684
+no salía. Se liberaron cuatro gigas, se
+volvió a poner en cola y la generación
+
+00:03:24.704 --> 00:03:30.354
+siguió con sus pasos. Más pasos dan más
+detalle, si tu equipo lo permite.
+
+00:03:30.374 --> 00:03:33.464
+Y así son los talleres
+en vivo: pasa de todo.
+
+00:03:36.614 --> 00:03:42.044
+Sexto, la guía de la que nace todo:
+MobileStyleGAN, un modelo ligero que
+
+00:03:42.064 --> 00:03:46.654
+sintetiza imágenes con alta fidelidad y
+tiene artículo publicado.
+
+00:03:46.674 --> 00:03:50.914
+Su punto débil son los lentes, y le cuesta
+guardar la simetría.
+
+00:03:50.934 --> 00:03:55.494
+Por eso el motor propio del profe,
+MicroImage Studio, corre en tu navegador,
+
+00:03:55.514 --> 00:04:00.474
+evalúa cada resultado y no muestra lo que
+no supera el puntaje mínimo.
+
+00:04:04.124 --> 00:04:08.644
+Séptimo, el laboratorio: una escena de
+varios clips para extender el video.
+
+00:04:08.664 --> 00:04:13.804
+Los videos largos de las redes cambian de
+fondo de la nada porque cada clip nace sin
+
+00:04:13.824 --> 00:04:18.284
+imágenes de referencia. En el modo
+Escenas, cada escena empieza donde terminó
+
+00:04:18.304 --> 00:04:23.084
+la anterior. Puedes generar los videos que
+quieras y hacer tus pruebas.
+
+00:04:26.234 --> 00:04:30.554
+Pruébalo tú. Arma tu ficha con una
+referencia, un estilo y una paleta.
+
+00:04:30.574 --> 00:04:36.454
+Pídele a DeepSeek el pedido en español y
+en inglés, y ponlo en cola en JM VideoGen.
+
+00:04:36.474 --> 00:04:40.678
+Y si quieres ver el motor de imágenes,
+entra al enlace de MicroImage Studio.
+
+00:04:44.328 --> 00:04:50.048
+Te llevas tres ideas: estrategia antes de
+generar, criterio humano para dirigir a la
+
+00:04:50.068 --> 00:04:52.768
+IA, y límites claros del modelo.
+
+00:04:52.788 --> 00:04:58.078
+Siguiente: sesión tres, tu video final en
+vertical HD, con logo y etiqueta.
+

@@ -1,0 +1,54 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.960
+Claude CLI, ingeniería
+de software agéntica.
+
+00:00:03.980 --> 00:00:06.070
+Sesión uno, en un minuto.
+
+00:00:06.320 --> 00:00:08.220
+El contexto es un presupuesto.
+
+00:00:08.240 --> 00:00:12.468
+Decirle solo «ok» a Claude cuesta cuatro
+tokens de salida, pero entran unos
+
+00:00:12.488 --> 00:00:16.680
+cuarenta y dos mil: el sistema y las
+herramientas viajan contigo.
+
+00:00:16.930 --> 00:00:22.210
+Hay tres niveles: solo lectura, escritura
+en el espacio de trabajo y acceso total.
+
+00:00:22.230 --> 00:00:26.240
+Las reglas se evalúan en orden: negar,
+preguntar, permitir.
+
+00:00:26.490 --> 00:00:30.770
+Al profe le pasó: pidió liberar espacio y
+el agente borró la única copia de un
+
+00:00:30.790 --> 00:00:33.530
+experimento, sin pasar por la papelera.
+
+00:00:33.550 --> 00:00:36.140
+Haz respaldos y da permisos mínimos.
+
+00:00:36.390 --> 00:00:41.550
+El modo plan solo lee. En el repositorio
+botica-fefo, Claude busca con Grep y
+
+00:00:41.570 --> 00:00:45.810
+señala qué reglas incumple el issue
+cuarenta y dos, sin tocar un archivo.
+
+00:00:46.060 --> 00:00:50.460
+El viernes once de diciembre, a las dos de
+la tarde: repositorios complejos,
+
+00:00:50.480 --> 00:00:53.880
+contexto, automatización
+y ahorro de tokens.
+

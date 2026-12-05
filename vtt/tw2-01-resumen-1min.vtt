@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:04.820
+Tienda web con facturación electrónica,
+sesión uno: lo primero que necesitas para
+
+00:00:04.840 --> 00:00:06.080
+facturar.
+
+00:00:06.330 --> 00:00:10.300
+Para emitir comprobantes, todo empieza en
+SUNAT, con un usuario secundario de tu
+
+00:00:10.320 --> 00:00:14.570
+clave SOL. A ese usuario le marcas los
+permisos de envío por servicio web, de
+
+00:00:14.590 --> 00:00:19.400
+consulta y de guía de remisión, y tardan
+hasta día y medio en activarse.
+
+00:00:22.550 --> 00:00:24.930
+Para probar no necesitas
+un negocio formal.
+
+00:00:24.950 --> 00:00:28.920
+El entorno beta de SUNAT trae un usuario
+de demostración, y con él puedes armar
+
+00:00:28.940 --> 00:00:31.978
+toda la arquitectura
+sin usar datos reales.
+
+00:00:35.128 --> 00:00:38.288
+El facturador de muestra está
+hecho en Go y es público.
+
+00:00:38.308 --> 00:00:43.208
+Lo clonas del repositorio y le pides a tu
+agente: tengo un proyecto Go en esta ruta,
+
+00:00:43.228 --> 00:00:44.798
+por favor, levántalo.
+
+00:00:47.948 --> 00:00:52.108
+El martes ocho de diciembre, a las siete y
+cuarenta y cinco de la noche, seguimos con
+
+00:00:52.128 --> 00:00:54.558
+facturación, cuentas y reportes.
+
