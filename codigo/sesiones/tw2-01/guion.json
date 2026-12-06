@@ -1,0 +1,1035 @@
+{
+ "id": "tw2-01",
+ "leccion": "tw2-01",
+ "curso": "Tienda web con facturación electrónica · Grupo 2",
+ "sesion": "Sesión 1 · Tu tienda y tu catálogo",
+ "fecha": "martes 1 de diciembre de 2026",
+ "acento": "#5ec8a6",
+ "pronuncia": [
+  "Go",
+  "webhooks",
+  "SUNAT"
+ ],
+ "videos": {
+  "corto": {
+   "titulo": "Empieza a <em>facturar</em> desde tu tienda",
+   "tag": "Resumen en 1 minuto",
+   "segmentos": [
+    {
+     "id": "c01",
+     "escena": "portada",
+     "texto": "Tienda web con facturación electrónica, sesión uno: lo primero que necesitas para facturar.",
+     "lectura": "Tienda web con facturación electrónica, sesión uno."
+    },
+    {
+     "id": "c02",
+     "escena": "sunat",
+     "fuente": "vtt 00-04",
+     "texto": "Para emitir comprobantes, todo empieza en SUNAT, con un usuario secundario de tu clave SOL. A ese usuario le marcas los permisos de envío por servicio web, de consulta y de guía de remisión, y tardan hasta día y medio en activarse.",
+     "lectura": "Para emitir, empieza en SUNAT con un usuario secundario de tu clave SOL. Marca los permisos de envío por servicio web, consulta y guía de remisión: tardan hasta día y medio."
+    },
+    {
+     "id": "c02b",
+     "escena": "sunat",
+     "dur": 2.5
+    },
+    {
+     "id": "c03",
+     "escena": "beta",
+     "fuente": "vtt 05-07",
+     "texto": "Para probar no necesitas un negocio formal. El entorno beta de SUNAT trae un usuario de demostración, y con él puedes armar toda la arquitectura sin usar datos reales.",
+     "lectura": "No necesitas un negocio formal. El entorno beta de SUNAT trae un usuario de demostración."
+    },
+    {
+     "id": "c03b",
+     "escena": "beta",
+     "dur": 2.5
+    },
+    {
+     "id": "c04",
+     "escena": "facturador",
+     "fuente": "vtt 09-15",
+     "texto": "El facturador de muestra está hecho en Go y es público. Lo clonas del repositorio y le pides a tu agente: tengo un proyecto Go en esta ruta, por favor, levántalo.",
+     "lectura": "El facturador de muestra está en Go y es público. Lo clonas y le pides a tu agente: tengo un proyecto Go en esta ruta, levántalo."
+    },
+    {
+     "id": "c04b",
+     "escena": "facturador",
+     "dur": 2.5
+    },
+    {
+     "id": "c05",
+     "escena": "cierre",
+     "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00",
+     "texto": "El martes ocho de diciembre, a las siete y cuarenta y cinco de la noche, seguimos con facturación, cuentas y reportes.",
+     "lectura": "El martes 8 de diciembre, 7:45 p. m.: facturación, cuentas y reportes."
+    },
+    {
+     "id": "c05b",
+     "escena": "cierre",
+     "dur": 2.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "sunat": {
+     "rotulo": "Usuario secundario y permisos en SUNAT",
+     "tomas": [
+      {
+       "de": "2:10",
+       "a": "2:35",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "2:10",
+         "2:35",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      },
+      {
+       "de": "4:15",
+       "a": "4:45",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "4:15",
+         "4:45",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "beta": {
+     "rotulo": "Entorno beta: sin negocio formal",
+     "tomas": [
+      {
+       "de": "14:09",
+       "a": "14:22",
+       "recorte": [
+        100,
+        300,
+        960,
+        540
+       ]
+      }
+     ]
+    },
+    "facturador": {
+     "rotulo": "Facturador en Go, levantado con tu agente",
+     "tomas": [
+      {
+       "de": "11:20",
+       "a": "11:45",
+       "recorte": [
+        60,
+        120,
+        730,
+        410
+       ]
+      },
+      {
+       "de": "18:30",
+       "a": "18:50",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "En esta sesión",
+    "puntos": [
+     "Usuario secundario y permisos en SUNAT",
+     "Pruebas con el entorno beta",
+     "Facturador en Go con tu agente"
+    ],
+    "etiqueta": "Próxima sesión",
+    "proxima": "Martes 8 de diciembre · 7:45 p. m.",
+    "tema": "Facturación, cuentas y reportes",
+    "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00"
+   }
+  },
+  "largo": {
+   "titulo": "Todo listo para <em>facturar</em> con tu tienda",
+   "tag": "Resumen en 5 minutos",
+   "segmentos": [
+    {
+     "id": "l01",
+     "escena": "portada",
+     "texto": "Tienda web con facturación electrónica, sesión uno. Este es el resumen de cinco minutos: cómo prepararte para emitir comprobantes desde tu propia tienda.",
+     "lectura": "Tienda web con facturación electrónica, sesión uno. Resumen de cinco minutos: prepárate para emitir comprobantes."
+    },
+    {
+     "id": "l02",
+     "escena": "logra",
+     "fuente": "vtt 00-41",
+     "texto": "En esta sesión viste cuatro cosas. Primero, el camino para facturar por tu cuenta. Segundo, los permisos que activas en SUNAT. Tercero, cómo probar sin riesgo con el entorno beta. Y cuarto, cómo levantar el facturador de muestra y conectarlo a una tienda.",
+     "lectura": "En esta sesión viste cuatro cosas. Primero, cómo facturar por tu cuenta. Segundo, los permisos en SUNAT. Tercero, probar con el entorno beta. Cuarto, levantar el facturador y conectarlo a una tienda."
+    },
+    {
+     "id": "l02b",
+     "escena": "logra",
+     "dur": 3.0
+    },
+    {
+     "id": "l03",
+     "escena": "porque",
+     "fuente": "vtt 02-03",
+     "texto": "¿Por qué un negocio pequeño puede facturar por su cuenta? Porque SUNAT te da dos caminos. Uno es emitir desde el portal SOL, con su propia pantalla. El otro es un sistema propio, como el que armamos aquí, que se conecta por servicio web. Los negocios muy grandes suelen tener contratos con proveedores en la nube, pero tú no necesitas empezar por ahí.",
+     "lectura": "¿Por qué un negocio pequeño puede facturar solo? SUNAT te da dos caminos. Uno: emitir desde el portal SOL. Otro: un sistema propio, conectado por servicio web. Los negocios muy grandes suelen usar proveedores en la nube."
+    },
+    {
+     "id": "l03b",
+     "escena": "porque",
+     "dur": 2.5
+    },
+    {
+     "id": "l04",
+     "escena": "usuario",
+     "fuente": "vtt 00-01",
+     "texto": "El primer pasito es tener un usuario secundario dentro de tu clave SOL. En la opción de administración de usuarios secundarios puedes ponerle el nombre de la empresa. La clave lleva de ocho a doce caracteres, con una mayúscula, una minúscula y un número. Guárdala a la mano, porque la vas a necesitar.",
+     "lectura": "El primer pasito es un usuario secundario de tu clave SOL. Puedes ponerle el nombre de la empresa. La clave: de ocho a doce caracteres, con mayúscula, minúscula y número. Guárdala a la mano."
+    },
+    {
+     "id": "l05",
+     "escena": "usuario",
+     "fuente": "vtt 03-04",
+     "texto": "Después marcas los permisos: el envío de documentos por servicio web, la consulta de comprobantes y, sobre todo, la guía de remisión. Si se te olvida esa última, luego no podrás mover mercadería. Los permisos tardan hasta día y medio en activarse.",
+     "lectura": "Marca los permisos: envío de documentos por servicio web, consulta de comprobantes y, sobre todo, guía de remisión. Sin ella no podrás mover mercadería. Tardan hasta día y medio en activarse."
+    },
+    {
+     "id": "l05b",
+     "escena": "usuario",
+     "dur": 2.5
+    },
+    {
+     "id": "l06",
+     "escena": "beta",
+     "fuente": "vtt 05-07",
+     "texto": "Para probar no necesitas un negocio formal. SUNAT tiene un entorno beta con un usuario de demostración que es público, y con él puedes validar toda tu facturación electrónica antes de pasar a producción. Usas el RUC de tu empresa, el de tu cliente o el de cualquier otra empresa, y entras con el usuario de demostración.",
+     "lectura": "Para probar no necesitas un negocio formal. SUNAT tiene un entorno beta con usuario de demostración. Usas el RUC de tu empresa o el de tu cliente."
+    },
+    {
+     "id": "l06b",
+     "escena": "beta",
+     "dur": 2.5
+    },
+    {
+     "id": "l07",
+     "escena": "cita",
+     "fuente": "vtt 06",
+     "texto": "Como dijo el profe en clase: puedes armar toda la infraestructura y la arquitectura, y no necesitas probar con un RUC real.",
+     "lectura": "Como dijo el profe: puedes armar toda la infraestructura y la arquitectura, y no necesitas probar con un RUC real."
+    },
+    {
+     "id": "l07b",
+     "escena": "cita",
+     "dur": 3.5
+    },
+    {
+     "id": "l08",
+     "escena": "facturador",
+     "fuente": "vtt 09-12",
+     "voz": "Ahora, el facturador de muestra. Está escrito en Go, reconstruye lo que hace Grínter en PHP, y se expone como un servicio aparte. Así no tienes que pasar toda tu tienda a Go: tu tienda puede estar en PHP o en lo que prefieras, y solo conversa con el facturador.",
+     "texto": "Ahora, el facturador de muestra. Está escrito en Go, reconstruye lo que hace Greenter en PHP, y se expone como un servicio aparte. Así no tienes que pasar toda tu tienda a Go: tu tienda puede estar en PHP o en lo que prefieras, y solo conversa con el facturador.",
+     "lectura": "El facturador de muestra está escrito en Go y reconstruye lo que hace Greenter en PHP. Es un servicio aparte: tu tienda puede estar en PHP o en lo que prefieras."
+    },
+    {
+     "id": "l09",
+     "escena": "facturador",
+     "fuente": "vtt 12-14",
+     "texto": "Además trae eventos en vivo, que funcionan como websockets pero más ligeros, y webhooks, para que tu sistema se entere cuando SUNAT responde. Y un detalle importante: SUNAT lleva la numeración. Si el negocio ya emitió mil facturas, tienes que empezar en la mil uno, o recibirás un error de documento repetido.",
+     "lectura": "Trae eventos en vivo, más ligeros que websockets, y webhooks para saber cuándo SUNAT responde. SUNAT lleva la numeración: si ya emitiste mil facturas, empieza en la mil uno o recibirás un error."
+    },
+    {
+     "id": "l09b",
+     "escena": "facturador",
+     "dur": 2.5
+    },
+    {
+     "id": "l10",
+     "escena": "prompt",
+     "fuente": "vtt 10-15",
+     "texto": "Levantarlo es sencillo: clonas el repositorio y le dices a tu agente esto.",
+     "lectura": "Clonas el repositorio y le dices esto a tu agente."
+    },
+    {
+     "id": "l10b",
+     "escena": "prompt",
+     "dur": 4.0
+    },
+    {
+     "id": "l11",
+     "escena": "levantar",
+     "fuente": "vtt 10-20",
+     "texto": "El agente lo compila, lo levanta como servidor y abre una pantalla con todas las rutas para que las pruebes. Y es multiempresa: un solo servidor puede atender a varias empresas con muy poca memoria. Y probar es seguro: si cambias un dato después de firmar, SUNAT lo rebota con un error, y si reenvías el mismo documento, te avisa que ya existe.",
+     "lectura": "El agente lo compila, lo levanta como servidor y abre una pantalla con todas las rutas. Es multiempresa: un servidor atiende a varias empresas con poca memoria. Si cambias un dato después de firmar, SUNAT lo rebota."
+    },
+    {
+     "id": "l11b",
+     "escena": "levantar",
+     "dur": 2.5
+    },
+    {
+     "id": "l12",
+     "escena": "certificado",
+     "fuente": "vtt 21-24",
+     "voz": "Para firmar cada comprobante hace falta el certificado digital de la empresa, en formato pe efe equis, pe doce o pem. Lo entrega el cliente, y se solicita en el portal de SUNAT. Se descarga una sola vez, así que guárdalo bien. Si ya lo pediste, no te dejará pedirlo de nuevo: la salida es cancelarlo y volver a generarlo.",
+     "texto": "Para firmar cada comprobante hace falta el certificado digital de la empresa, en formato PFX, P12 o PEM. Lo entrega el cliente, y se solicita en el portal de SUNAT. Se descarga una sola vez, así que guárdalo bien. Si ya lo pediste, no te dejará pedirlo de nuevo: la salida es cancelarlo y volver a generarlo.",
+     "lectura": "Para firmar hace falta el certificado digital de la empresa, en formato PFX, P12 o PEM. Lo entrega el cliente y se solicita en el portal de SUNAT. Se descarga una sola vez: guárdalo bien."
+    },
+    {
+     "id": "l12b",
+     "escena": "certificado",
+     "dur": 2.5
+    },
+    {
+     "id": "l13",
+     "escena": "venta",
+     "fuente": "vtt 29-39",
+     "texto": "Para vender, solo falta un cliente web conectado al facturador. La tienda que viste es de una perfumería: ya viene limpia, y solo falta llenarla con tus productos y sus fotos. Basta con un punto de venta, que además cuida el stock. En la configuración están los tipos de documento y las series: si el negocio ya facturó antes, escribe el número actual de cada serie. El punto de venta de la clase está pensado para correr muchas instancias con muy poca memoria, y la tienda puede ofrecer recojo, delivery o envío por agencia, como Shalom.",
+     "lectura": "Para vender falta un cliente web conectado al facturador. Basta un punto de venta que cuide el stock. La tienda viene limpia: falta llenarla con productos y fotos. Escribe el número actual de cada serie. Puede ofrecer recojo, delivery o envío por agencia, como Shalom."
+    },
+    {
+     "id": "l13b",
+     "escena": "venta",
+     "dur": 2.5
+    },
+    {
+     "id": "l14",
+     "escena": "pruebalo",
+     "fuente": "vtt 15",
+     "texto": "Pruébalo tú: el repositorio del facturador es público. Clónalo, pídele a tu agente que lo levante y llama a la ruta de salud.",
+     "lectura": "Pruébalo tú: el repositorio del facturador es público. Clónalo, pide que lo levante y llama a la ruta de salud."
+    },
+    {
+     "id": "l14b",
+     "escena": "pruebalo",
+     "dur": 4.0
+    },
+    {
+     "id": "l15",
+     "escena": "cierre",
+     "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00; vtt 41",
+     "texto": "Para cerrar: tienes un usuario secundario con permisos, practicas en el entorno beta y levantas el facturador con tu agente. El martes ocho de diciembre, a las siete y cuarenta y cinco de la noche, creamos boletas, facturas y notas de crédito desde el punto de venta.",
+     "lectura": "Para cerrar: usuario secundario con permisos, práctica en el beta y facturador con tu agente. El martes 8 de diciembre, 7:45 p. m.: boletas, facturas y notas de crédito."
+    },
+    {
+     "id": "l15b",
+     "escena": "cierre",
+     "dur": 4.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Qué vas a lograr",
+     "lista": [
+      "Facturar por tu cuenta, sin intermediarios",
+      "Dejar listos tus permisos en SUNAT",
+      "Probar sin riesgo con el entorno beta",
+      "Levantar el facturador y conectarlo a una tienda"
+     ]
+    },
+    "porque": {
+     "rotulo": "Por qué puedes facturar por tu cuenta",
+     "tomas": [
+      {
+       "de": "3:00",
+       "a": "3:25",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "3:00",
+         "3:25",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      },
+      {
+       "de": "5:30",
+       "a": "5:50",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "5:30",
+         "5:50",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "usuario": {
+     "rotulo": "Usuario secundario y permisos",
+     "tomas": [
+      {
+       "de": "2:10",
+       "a": "2:35",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "2:10",
+         "2:35",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      },
+      {
+       "de": "4:15",
+       "a": "4:45",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "4:15",
+         "4:45",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "beta": {
+     "rotulo": "Entorno beta de SUNAT",
+     "tomas": [
+      {
+       "de": "13:55",
+       "a": "14:08",
+       "recorte": [
+        100,
+        300,
+        960,
+        540
+       ]
+      },
+      {
+       "de": "14:09",
+       "a": "14:22",
+       "recorte": [
+        100,
+        300,
+        960,
+        540
+       ]
+      }
+     ]
+    },
+    "cita": {
+     "cita": "Puedes armar toda la infraestructura y la arquitectura, y <em>no necesitas probar con un RUC real</em>.",
+     "autor": "El profe, en la clase"
+    },
+    "facturador": {
+     "rotulo": "El facturador de muestra, en Go",
+     "tomas": [
+      {
+       "de": "12:50",
+       "a": "13:15",
+       "recorte": [
+        100,
+        260,
+        960,
+        540
+       ]
+      },
+      {
+       "de": "13:20",
+       "a": "13:50",
+       "recorte": [
+        100,
+        260,
+        960,
+        540
+       ]
+      }
+     ]
+    },
+    "prompt": {
+     "rotulo": "Pídeselo a tu agente",
+     "donde": "Chat de tu agente",
+     "prompt": "Tengo un proyecto Go en esta ruta. Por favor, levántalo como servidor y muéstrame todas las rutas del facturador."
+    },
+    "levantar": {
+     "rotulo": "El agente lo levanta y lo prueba",
+     "tomas": [
+      {
+       "de": "11:20",
+       "a": "11:45",
+       "recorte": [
+        60,
+        120,
+        730,
+        410
+       ]
+      },
+      {
+       "de": "12:05",
+       "a": "12:30",
+       "recorte": [
+        60,
+        120,
+        730,
+        410
+       ]
+      },
+      {
+       "de": "19:55",
+       "a": "20:10",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      }
+     ]
+    },
+    "certificado": {
+     "rotulo": "El certificado digital de la empresa",
+     "tomas": [
+      {
+       "de": "21:15",
+       "a": "21:45",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      },
+      {
+       "de": "22:40",
+       "a": "22:55",
+       "recorte": [
+        200,
+        262,
+        1040,
+        585
+       ]
+      }
+     ]
+    },
+    "venta": {
+     "rotulo": "Punto de venta, series y envíos",
+     "tomas": [
+      {
+       "de": "36:12",
+       "a": "36:24",
+       "recorte": [
+        340,
+        176,
+        1160,
+        652
+       ]
+      },
+      {
+       "de": "38:15",
+       "a": "38:31",
+       "recorte": [
+        275,
+        150,
+        1230,
+        692
+       ]
+      }
+     ]
+    },
+    "pruebalo": {
+     "rotulo": "Pruébalo tú",
+     "enlace": "github.com/davrv93/facturador-go",
+     "pasos": [
+      "Clona el repositorio",
+      "Pídele a tu agente que lo levante",
+      "Llama a la ruta de salud: GET /api/salud"
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que te llevas",
+    "puntos": [
+     "Usuario secundario y permisos en SUNAT",
+     "Pruebas con el entorno beta, sin negocio formal",
+     "Facturador en Go levantado con tu agente"
+    ],
+    "etiqueta": "Próxima sesión",
+    "proxima": "Martes 8 de diciembre · 7:45 p. m.",
+    "tema": "Facturación, cuentas y reportes",
+    "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00"
+   }
+  },
+  "paso": {
+   "titulo": "Tu facturador, <em>paso a paso</em>",
+   "tag": "Paso a paso",
+   "segmentos": [
+    {
+     "id": "p01",
+     "escena": "portada",
+     "lote": "_paso",
+     "texto": "Tienda web con facturación electrónica, sesión uno. Este es el paso a paso de lo que hicimos en clase, desde tu usuario en SUNAT hasta un facturador funcionando en tu computadora.",
+     "lectura": "Tienda web con facturación electrónica, sesión uno. El paso a paso de lo que hicimos en clase."
+    },
+    {
+     "id": "p02",
+     "escena": "logra",
+     "lote": "_paso",
+     "texto": "Al terminar tendrás un usuario con permisos en SUNAT, un entorno de pruebas sin riesgo, el facturador levantado en tu equipo y el certificado digital listo para firmar.",
+     "lectura": "Terminas con usuario y permisos en SUNAT, entorno de pruebas, facturador levantado y certificado listo."
+    },
+    {
+     "id": "p02b",
+     "escena": "logra",
+     "dur": 2.5
+    },
+    {
+     "id": "p03",
+     "escena": "usuario",
+     "lote": "_paso",
+     "texto": "Paso uno: crea tu usuario secundario. Dentro de tu clave SOL, abre la administración de usuarios secundarios y regístralo. Puedes ponerle el nombre de la empresa. Su clave lleva de ocho a doce caracteres, con una mayúscula, una minúscula y un número. Luego eliges las opciones que tendrá.",
+     "lectura": "Paso uno: crea tu usuario secundario en la clave SOL. Su clave: de ocho a doce caracteres, con mayúscula, minúscula y número.",
+     "fuente": "vtt 00-01"
+    },
+    {
+     "id": "p03b",
+     "escena": "usuario",
+     "dur": 1.5
+    },
+    {
+     "id": "p04",
+     "escena": "permisos",
+     "lote": "_paso",
+     "texto": "Paso dos: marca los permisos. Activa el envío de documentos electrónicos por servicio web, el certificado digital y la consulta de comprobantes. No te olvides de la guía de remisión: sin ella no podrás mover mercadería. Revisa el resumen de opciones, y recuerda que SUNAT tarda hasta día y medio en aplicarlos.",
+     "lectura": "Paso dos: marca los permisos. Envío por servicio web, certificado digital, consultas y guía de remisión. SUNAT tarda hasta día y medio.",
+     "fuente": "vtt 03-04"
+    },
+    {
+     "id": "p04b",
+     "escena": "permisos",
+     "dur": 1.5
+    },
+    {
+     "id": "p05",
+     "escena": "clonar",
+     "lote": "_paso",
+     "texto": "Paso tres: clona el facturador de muestra. Es un repositorio público, escrito en Go, que reconstruye lo que hace Greenter en PHP: arma el comprobante, lo firma, lo envía a SUNAT y guarda la respuesta. Lo usas como un servicio aparte, sin importar en qué lenguaje esté hecha tu tienda.",
+     "lectura": "Paso tres: clona el facturador de muestra, escrito en Go. Arma el comprobante, lo firma y lo envía a SUNAT. Es un servicio aparte.",
+     "fuente": "vtt 09-12"
+    },
+    {
+     "id": "p05b",
+     "escena": "clonar",
+     "dur": 1.5
+    },
+    {
+     "id": "p06",
+     "escena": "beta",
+     "lote": "_paso",
+     "texto": "Paso cuatro: practica en el entorno beta de SUNAT. El facturador ya trae una empresa de demostración, con el usuario MODDATOS y un certificado de prueba. Así armas toda la arquitectura sin usar un RUC real ni datos de nadie.",
+     "lectura": "Paso cuatro: practica en el entorno beta. Usuario de demostración MODDATOS y certificado de prueba: sin RUC real.",
+     "fuente": "vtt 05-07",
+     "voz": "Paso cuatro: practica en el entorno beta de SUNAT. El facturador ya trae una empresa de demostración, con el usuario mod datos y un certificado de prueba. Así armas toda la arquitectura sin usar un RUC real ni datos de nadie."
+    },
+    {
+     "id": "p06b",
+     "escena": "beta",
+     "dur": 1.5
+    },
+    {
+     "id": "p07",
+     "escena": "agente",
+     "lote": "_paso",
+     "texto": "Paso cinco: pídele a tu agente que lo levante. Le dices: tengo un proyecto Go en esta ruta, por favor levántalo como servidor y muéstrame todas las rutas del facturador. El agente revisa el código, lo compila y lo deja corriendo.",
+     "lectura": "Paso cinco: pídele a tu agente que lo levante como servidor y te muestre todas las rutas.",
+     "fuente": "vtt 10-15"
+    },
+    {
+     "id": "p07b",
+     "escena": "agente",
+     "dur": 2.0
+    },
+    {
+     "id": "p08",
+     "escena": "rutas",
+     "lote": "_paso",
+     "texto": "Paso seis: abre la pantalla con todas las rutas. Desde ahí pruebas cada servicio: la ruta de salud, la que entrega el token de la empresa de demostración, y las de empresa y certificado. Esta aplicación es multiempresa: un solo servidor atiende a varias empresas a la vez.",
+     "lectura": "Paso seis: abre la pantalla de rutas y prueba cada servicio. Es multiempresa: un servidor atiende a varias empresas.",
+     "fuente": "vtt 19-20"
+    },
+    {
+     "id": "p08b",
+     "escena": "rutas",
+     "dur": 1.5
+    },
+    {
+     "id": "p09",
+     "escena": "certificado",
+     "lote": "_paso",
+     "texto": "Paso siete: prepara el certificado digital de la empresa. Es un archivo PFX, P12 o PEM con el que se firma cada comprobante, y se sube con su clave desde la ruta de certificado. Lo pides a SUNAT como certificado digital tributario y lo descargas una sola vez, así que guárdalo bien.",
+     "lectura": "Paso siete: el certificado digital firma cada comprobante. Se sube con su clave. SUNAT lo entrega una sola vez: guárdalo bien.",
+     "fuente": "vtt 21-24"
+    },
+    {
+     "id": "p09b",
+     "escena": "certificado",
+     "dur": 1.5
+    },
+    {
+     "id": "p10",
+     "escena": "tienda",
+     "lote": "_paso",
+     "texto": "Paso ocho: conecta un cliente web. Para vender solo necesitas un punto de venta que le hable al facturador. En su configuración están los tipos de documento y las series; si el negocio ya facturó antes, la serie arranca en el siguiente número.",
+     "lectura": "Paso ocho: conecta un cliente web, un punto de venta que le hable al facturador. Si ya facturabas, tu serie sigue desde tu último número.",
+     "fuente": "vtt 29-39"
+    },
+    {
+     "id": "p10b",
+     "escena": "tienda",
+     "dur": 1.5
+    },
+    {
+     "id": "p11",
+     "escena": "cierre",
+     "lote": "_paso",
+     "texto": "Listo. Ya sabes crear tu usuario, marcar permisos, levantar el facturador y preparar el certificado. El martes ocho de diciembre, a las siete y cuarenta y cinco de la noche, seguimos con facturación, cuentas y reportes.",
+     "lectura": "Listo: usuario, permisos, facturador y certificado. El martes ocho de diciembre, siete y cuarenta y cinco de la noche, seguimos.",
+     "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00; vtt 41"
+    },
+    {
+     "id": "p11b",
+     "escena": "cierre",
+     "dur": 2.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Lo que vas a lograr",
+     "lista": [
+      "Usuario y permisos en SUNAT",
+      "Entorno beta para practicar sin riesgo",
+      "Facturador en Go levantado con tu agente",
+      "Certificado digital listo para firmar"
+     ]
+    },
+    "usuario": {
+     "paso": "Usuario",
+     "rotulo": "Usuario secundario",
+     "tomas": [
+      {
+       "de": "1:58",
+       "a": "2:35",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "1:58",
+         "2:35",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "permisos": {
+     "paso": "Permisos",
+     "rotulo": "Permisos en SUNAT",
+     "tomas": [
+      {
+       "de": "3:05",
+       "a": "3:30",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "3:05",
+         "3:30",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      },
+      {
+       "de": "4:10",
+       "a": "4:40",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "4:10",
+         "4:40",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      },
+      {
+       "de": "5:08",
+       "a": "5:28",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ],
+       "difuminar": [
+        [
+         "5:08",
+         "5:28",
+         400,
+         290,
+         690,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "clonar": {
+     "paso": "Clonar",
+     "rotulo": "Clona el facturador",
+     "tomas": [
+      {
+       "de": "12:55",
+       "a": "13:15",
+       "recorte": [
+        100,
+        260,
+        960,
+        540
+       ]
+      },
+      {
+       "de": "13:20",
+       "a": "13:45",
+       "recorte": [
+        100,
+        260,
+        960,
+        540
+       ]
+      }
+     ]
+    },
+    "beta": {
+     "paso": "Beta",
+     "rotulo": "Entorno beta",
+     "tomas": [
+      {
+       "de": "13:55",
+       "a": "14:08",
+       "recorte": [
+        100,
+        300,
+        960,
+        540
+       ]
+      },
+      {
+       "de": "14:09",
+       "a": "14:22",
+       "recorte": [
+        100,
+        300,
+        960,
+        540
+       ]
+      }
+     ]
+    },
+    "agente": {
+     "paso": "Agente",
+     "rotulo": "Pídeselo a tu agente",
+     "tomas": [
+      {
+       "de": "10:35",
+       "a": "10:50",
+       "recorte": [
+        60,
+        120,
+        730,
+        410
+       ]
+      },
+      {
+       "de": "11:20",
+       "a": "11:40",
+       "recorte": [
+        60,
+        120,
+        730,
+        410
+       ]
+      }
+     ]
+    },
+    "rutas": {
+     "paso": "Rutas",
+     "rotulo": "Pantalla de rutas",
+     "tomas": [
+      {
+       "de": "18:40",
+       "a": "19:05",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      },
+      {
+       "de": "19:25",
+       "a": "19:50",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      }
+     ]
+    },
+    "certificado": {
+     "paso": "Firma",
+     "rotulo": "Certificado digital",
+     "tomas": [
+      {
+       "de": "21:15",
+       "a": "21:45",
+       "recorte": [
+        0,
+        126,
+        1414,
+        795
+       ]
+      },
+      {
+       "de": "22:40",
+       "a": "22:55",
+       "recorte": [
+        250,
+        262,
+        1040,
+        585
+       ]
+      }
+     ]
+    },
+    "tienda": {
+     "paso": "Tienda",
+     "rotulo": "Cliente web",
+     "tomas": [
+      {
+       "de": "36:12",
+       "a": "36:24",
+       "recorte": [
+        340,
+        176,
+        1160,
+        652
+       ]
+      },
+      {
+       "de": "38:15",
+       "a": "38:31",
+       "recorte": [
+        275,
+        150,
+        1230,
+        692
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que te llevas",
+    "puntos": [
+     "Usuario secundario y permisos en SUNAT",
+     "Pruebas con el entorno beta, sin negocio formal",
+     "Facturador en Go levantado con tu agente"
+    ],
+    "etiqueta": "Próxima sesión",
+    "proxima": "Martes 8 de diciembre · 7:45 p. m.",
+    "tema": "Facturación, cuentas y reportes",
+    "fuente": "lms tw2-03 starts_at 2026-12-08T19:45:00-05:00"
+   }
+  }
+ }
+}

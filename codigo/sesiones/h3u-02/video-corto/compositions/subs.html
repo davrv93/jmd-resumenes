@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #a78bfa; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #a78bfa30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #a78bfa18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="4.900"><span>H3 UltraLite, sesión dos: del pedido al<br>video con sonido.</span></div>
+<div id="sub1" class="clip sub" data-start="5.750" data-duration="3.140"><span>Un pedido con estructura gana a uno<br>escrito al azar.</span></div>
+<div id="sub2" class="clip sub" data-start="8.910" data-duration="4.510"><span>Antes de generar, defines la referencia,<br>el estilo de dibujo, la paleta y los</span></div>
+<div id="sub3" class="clip sub" data-start="13.440" data-duration="2.330"><span>detalles que la IA debe respetar.</span></div>
+<div id="sub4" class="clip sub" data-start="15.790" data-duration="2.040"><span>Así no pierdes tiempo iterando.</span></div>
+<div id="sub5" class="clip sub" data-start="18.080" data-duration="4.710"><span>Para animarlo usamos AnimateDiff-Lightning<br>y DreamShaper: modelos de difusión,</span></div>
+<div id="sub6" class="clip sub" data-start="22.810" data-duration="2.700"><span>ligeros, que dan resultados interesantes.</span></div>
+<div id="sub7" class="clip sub" data-start="25.760" data-duration="4.360"><span>Una artista visual invitada mostró qué<br>hace memorable a un personaje: una</span></div>
+<div id="sub8" class="clip sub" data-start="30.140" data-duration="4.930"><span>dicotomía, matices de personalidad y<br>detalles únicos, siempre con criterio</span></div>
+<div id="sub9" class="clip sub" data-start="35.090" data-duration="0.953"><span>humano.</span></div>
+<div id="sub10" class="clip sub" data-start="36.293" data-duration="5.740"><span>Con JM VideoGen repasamos cómo se anima<br>una mascota y se transforma en un lobo</span></div>
+<div id="sub11" class="clip sub" data-start="42.053" data-duration="4.560"><span>realista, con el pedido que DeepSeek<br>escribe en español y en inglés.</span></div>
+<div id="sub12" class="clip sub" data-start="46.863" data-duration="4.290"><span>Y el motor de imágenes del profe evalúa<br>cada resultado: si no supera el puntaje</span></div>
+<div id="sub13" class="clip sub" data-start="51.173" data-duration="2.001"><span>mínimo, no lo muestra.</span></div>
+<div id="sub14" class="clip sub ancho" data-start="53.424" data-duration="6.000"><span>Siguiente: sesión tres, tu video final en<br>vertical HD, con logo y etiqueta.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 63.574, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

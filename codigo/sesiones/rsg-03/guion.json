@@ -1,0 +1,878 @@
+{
+ "id": "rsg-03",
+ "leccion": "rsg-03",
+ "curso": "Ready Set Go",
+ "sesion": "Clase 3 · Arte, animación y música con IA",
+ "fecha": "jueves 3 de diciembre de 2026",
+ "acento": "#f5a623",
+ "pronuncia": [
+  "Ready Set Go",
+  "DeepSeek",
+  "OpenRouter",
+  "Nano Banana",
+  "Blacky",
+  "Phaser",
+  "skill",
+  "sprites"
+ ],
+ "videos": {
+  "corto": {
+   "titulo": "Primero la historia, <em>después</em> el arte",
+   "tag": "Resumen en 1 minuto",
+   "segmentos": [
+    {
+     "id": "c01",
+     "escena": "portada",
+     "texto": "Ready Set Go, clase tres: arte, animación y música con inteligencia artificial.",
+     "lectura": "Ready Set Go, clase tres: arte, animación y música con IA."
+    },
+    {
+     "id": "c02",
+     "escena": "historia",
+     "fuente": "vtt 02-03",
+     "texto": "Primero, la historia; después, el arte. Antes de generar una imagen, define quién es tu personaje, su antagonista y qué premio busca. Eso decide cómo se verá tu juego.",
+     "lectura": "Primero la historia, después el arte. Define quién es tu personaje, su antagonista y su premio."
+    },
+    {
+     "id": "c03",
+     "escena": "pedido",
+     "fuente": "vtt 24-26",
+     "texto": "Luego, un pedido completo: nombre, estilo, proporciones, vestuario, pose, expresión, iluminación, cámara y fondo. Y al final, un prompt negativo, que se escribe con lo contrario de lo que pediste.",
+     "lectura": "Un pedido completo: estilo, vestuario, pose, iluminación, cámara y fondo. Y un prompt negativo."
+    },
+    {
+     "id": "c04",
+     "escena": "hoja",
+     "fuente": "vtt 31-33",
+     "texto": "Para que tu personaje no cambie de una pose a otra, pide primero una hoja de personaje: de frente, de tres cuartos y de espaldas.",
+     "lectura": "Pide primero una hoja de personaje: de frente, de tres cuartos y de espaldas."
+    },
+    {
+     "id": "c05",
+     "escena": "skill",
+     "fuente": "vtt 83-84",
+     "texto": "Y con una skill le das a DeepSeek la habilidad de crear videojuegos. Luego le preguntas qué le falta a tu juego, y te responde: controles, escenarios, vidas y sonido.",
+     "lectura": "Una skill le da a DeepSeek la habilidad de crear videojuegos y te dice qué le falta a tu juego."
+    },
+    {
+     "id": "c05b",
+     "escena": "skill",
+     "dur": 1.0
+    },
+    {
+     "id": "c06",
+     "escena": "cierre",
+     "fuente": "lms rsg-04 starts_at 2026-12-10T21:15:00-05:00",
+     "texto": "El jueves diez de diciembre, a las nueve y cuarto de la noche, cerramos con tu juego terminado y publicado.",
+     "lectura": "Jueves 10 de diciembre, 9:15 p. m.: tu juego terminado y publicado."
+    },
+    {
+     "id": "c06b",
+     "escena": "cierre",
+     "dur": 1.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "historia": {
+     "rotulo": "Primero la historia",
+     "fuente": "vtt 02-03",
+     "lista": [
+      "¿Quién es tu personaje principal?",
+      "¿Quién es su antagonista?",
+      "¿Qué premio busca?",
+      "¿Qué tipo de juego es?"
+     ]
+    },
+    "pedido": {
+     "rotulo": "Un pedido completo, con prompt negativo",
+     "tomas": [
+      {
+       "de": "24:20",
+       "a": "25:05",
+       "recorte": [
+        520,
+        330,
+        1200,
+        675
+       ],
+       "difuminar": [
+        [
+         "24:20",
+         "25:05",
+         655,
+         366,
+         900,
+         46
+        ]
+       ]
+      },
+      {
+       "de": "25:50",
+       "a": "26:15",
+       "recorte": [
+        440,
+        230,
+        1040,
+        585
+       ]
+      }
+     ]
+    },
+    "hoja": {
+     "rotulo": "Hoja de personaje: frente, tres cuartos y espalda",
+     "tomas": [
+      {
+       "de": "33:20",
+       "a": "34:05",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "skill": {
+     "rotulo": "Una skill para crear videojuegos",
+     "tomas": [
+      {
+       "de": "73:05",
+       "a": "73:55",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "En esta clase",
+    "puntos": [
+     "La historia define el arte",
+     "Un pedido completo, con prompt negativo",
+     "Hoja de personaje y una skill"
+    ],
+    "etiqueta": "Próxima clase",
+    "proxima": "Jueves 10 de diciembre · 9:15 p. m.",
+    "tema": "Tu juego terminado y publicado",
+    "fuente": "lms rsg-04 starts_at 2026-12-10T21:15:00-05:00"
+   }
+  },
+  "largo": {
+   "titulo": "Dale arte y vida a tu <em>videojuego</em> con IA",
+   "tag": "Resumen en 5 minutos",
+   "segmentos": [
+    {
+     "id": "l01",
+     "escena": "portada",
+     "texto": "Ready Set Go, clase tres. Este es el resumen de cinco minutos: cómo darle arte, animación y vida a tu videojuego con inteligencia artificial.",
+     "lectura": "Ready Set Go, clase tres. Resumen de cinco minutos: arte, animación y vida para tu videojuego."
+    },
+    {
+     "id": "l02",
+     "escena": "logra",
+     "fuente": "vtt 02-84",
+     "texto": "En esta clase viste cuatro cosas. Primero, cómo la historia define el arte. Segundo, cómo pedir un personaje completo y mantenerlo igual en cada pose. Tercero, cómo generar todos los cuadros de animación en una sola petición. Y cuarto, cómo documentar tu juego y darle a tu agente una skill.",
+     "lectura": "Viste cuatro cosas. Primero, cómo la historia define el arte. Segundo, un personaje completo y coherente. Tercero, todos los cuadros en una sola petición. Cuarto, documentar tu juego y darle una skill a tu agente."
+    },
+    {
+     "id": "l02b",
+     "escena": "logra",
+     "dur": 2.5
+    },
+    {
+     "id": "l03",
+     "escena": "historia",
+     "fuente": "vtt 02-03; vtt 21",
+     "texto": "Todo empieza con la historia. El profe pidió definir quién es tu personaje principal, quién es su antagonista, qué lo motiva, cuál es el premio al final de la aventura y qué tipo de juego estás haciendo: plataformas, exploración, deportes o peleas. De esas respuestas sale tu identidad visual.",
+     "lectura": "Todo empieza con la historia: quién es tu personaje, quién es su antagonista, qué lo motiva, cuál es su premio y qué tipo de juego haces. De ahí sale tu identidad visual."
+    },
+    {
+     "id": "l03b",
+     "escena": "historia",
+     "dur": 2.5
+    },
+    {
+     "id": "l04",
+     "escena": "pedido",
+     "fuente": "vtt 23-25; vtt 46-47",
+     "texto": "Luego viene el pedido a la IA. Con su gato como ejemplo, el profe escribió el nombre, el estilo, que era cubismo, inspirado en Picasso, las proporciones, un vestuario de ninja con bandana, la pose, la expresión y la iluminación. Después se suman la cámara, el fondo y la calidad. Y al final, el prompt negativo: no se escribe con noes, sino con lo contrario de lo que pediste. Si tu personaje es cubista, el negativo habla de fotorrealista, hiperrealista y anime.",
+     "lectura": "El pedido: nombre, estilo cubista al estilo Picasso, proporciones, vestuario de ninja, pose, expresión, iluminación, cámara, fondo y calidad. Y un prompt negativo con lo contrario: fotorrealista, hiperrealista, anime."
+    },
+    {
+     "id": "l04b",
+     "escena": "pedido",
+     "dur": 3.0
+    },
+    {
+     "id": "l05",
+     "escena": "costo",
+     "fuente": "vtt 29:17; pantalla 29:20",
+     "texto": "Esa imagen se generó con Nano Banana, a través de OpenRouter. La petición, con cuatro variantes del gato, costó unos quince centavos de dólar, y el profe lo dijo claro: piénsalo bien antes de generar.",
+     "lectura": "Nano Banana, por OpenRouter: cuatro variantes del gato por unos quince centavos de dólar. Piénsalo bien antes de generar."
+    },
+    {
+     "id": "l05b",
+     "escena": "costo",
+     "dur": 2.5
+    },
+    {
+     "id": "l06",
+     "escena": "hoja",
+     "fuente": "vtt 31-36",
+     "texto": "Después, la continuidad. Para que el personaje se vea igual en cada pose, pides una hoja de personaje: de frente, de tres cuartos y de espaldas. Es la base canónica antes de animar. Si una vista sale incompleta, se lo dices al agente y la corrige.",
+     "lectura": "Para que el personaje se vea igual, pides una hoja de personaje: de frente, de tres cuartos y de espaldas. Si una vista sale incompleta, el agente la corrige."
+    },
+    {
+     "id": "l06b",
+     "escena": "hoja",
+     "dur": 2.5
+    },
+    {
+     "id": "l07",
+     "escena": "mapa",
+     "fuente": "vtt 38; vtt 49-50",
+     "texto": "Con esa base, el profe le pidió una página con Phaser para mover al gato por un mapa simple y validar colisiones: el muro detiene al gato, y el suelo libre lo deja avanzar. Pero el gato no movía las patitas, porque la hoja base no tenía ese movimiento. Ahí se vio por qué hace falta una hoja de animación.",
+     "lectura": "Con Phaser, el gato se mueve por un mapa y choca con los muros. Pero no movía las patitas: faltaba una hoja de animación."
+    },
+    {
+     "id": "l07b",
+     "escena": "mapa",
+     "dur": 2.5
+    },
+    {
+     "id": "l08",
+     "escena": "peticion",
+     "fuente": "vtt 32; vtt 52-57",
+     "texto": "Lo que más ahorra es pedirlo todo junto. En vez de dieciséis peticiones, el profe hizo una sola para toda la hoja de animación: quieto, caminar, correr, saltar, atacar y recibir un golpe. Dieciséis cuadros en un solo pedido, y así se llama optimizar.",
+     "lectura": "Una sola petición para toda la hoja de animación: quieto, caminar, correr, saltar, atacar y golpe. Dieciséis cuadros en un pedido: optimizar."
+    },
+    {
+     "id": "l08b",
+     "escena": "peticion",
+     "dur": 2.5
+    },
+    {
+     "id": "l09",
+     "escena": "cita",
+     "fuente": "vtt 57",
+     "texto": "Y una lección del profe: empieza por los controles. Él hizo primero todo el motor, dejó los controles para el final, y casi tuvo que rehacerlo todo.",
+     "lectura": "Una lección del profe: empieza por los controles."
+    },
+    {
+     "id": "l09b",
+     "escena": "cita",
+     "dur": 3.5
+    },
+    {
+     "id": "l10",
+     "escena": "premisa",
+     "fuente": "vtt 58-61",
+     "texto": "Con la hoja lista, pidió un prompt maestro y documentó el videojuego en un archivo. Así nació la premisa: un gato ninja negro, perseguido por su némesis, que lo encerró en un tablero atemporal con perros ninja. Para ganar, debe cruzar cinco niveles y encontrar la puerta de salida, donde lo espera el enfrentamiento final.",
+     "lectura": "Un prompt maestro documenta el juego: un gato ninja atrapado en un tablero con perros ninja. Cruza cinco niveles hasta la puerta de salida."
+    },
+    {
+     "id": "l10b",
+     "escena": "premisa",
+     "dur": 2.5
+    },
+    {
+     "id": "l11",
+     "escena": "prompt",
+     "fuente": "vtt 67-68",
+     "texto": "Con ese documento, pidió los sprites de los cuatro perros ninja con este pedido.",
+     "lectura": "Con el documento, pidió los sprites de los cuatro perros."
+    },
+    {
+     "id": "l11b",
+     "escena": "prompt",
+     "dur": 3.0
+    },
+    {
+     "id": "l12",
+     "escena": "perros",
+     "fuente": "vtt 70-71",
+     "texto": "La validación encontró defectos, como el sangrado entre celdas: cada celda llevaba fragmentos del perro vecino. Se regeneró con el pedido corregido, y el nuevo atlas, de dieciséis celdas, quedó mucho mejor.",
+     "lectura": "La validación halló defectos, como el sangrado entre celdas. Se regeneró y el atlas de dieciséis celdas quedó mucho mejor."
+    },
+    {
+     "id": "l12b",
+     "escena": "perros",
+     "dur": 2.5
+    },
+    {
+     "id": "l13",
+     "escena": "skill",
+     "fuente": "vtt 72-73; vtt 83-84",
+     "texto": "Para cerrar el proceso, pidió una skill que permita crear el videojuego a medida que agregas recursos y trama, y que documente y actualice el script. Con ella le preguntas a DeepSeek qué le falta a tu juego, y responde: controles, escenarios, vidas, puntos.",
+     "lectura": "Una skill crea el juego a medida que sumas recursos y trama, y documenta el script. Le preguntas qué falta: controles, escenarios, vidas y puntos."
+    },
+    {
+     "id": "l13b",
+     "escena": "skill",
+     "dur": 2.5
+    },
+    {
+     "id": "l14",
+     "escena": "pruebalo",
+     "fuente": "vtt 86-87",
+     "texto": "Pruébalo tú: define tres cosas de tu juego. Cuántas vidas tienes, cómo se gana el puntaje y qué pasa cuando pierdes todas las vidas.",
+     "lectura": "Pruébalo tú: define cuántas vidas tienes, cómo se gana puntaje y qué pasa al perder todas."
+    },
+    {
+     "id": "l14b",
+     "escena": "pruebalo",
+     "dur": 3.5
+    },
+    {
+     "id": "l15",
+     "escena": "cierre",
+     "fuente": "lms rsg-04 starts_at 2026-12-10T21:15:00-05:00",
+     "texto": "Para cerrar: la historia define el arte, una hoja de personaje mantiene tu diseño coherente y una sola petición ahorra tiempo. El jueves diez de diciembre, a las nueve y cuarto de la noche, vemos tu juego terminado y publicado.",
+     "lectura": "La historia define el arte, la hoja de personaje da coherencia y una sola petición ahorra tiempo. Jueves 10 de diciembre, 9:15 p. m."
+    },
+    {
+     "id": "l15b",
+     "escena": "cierre",
+     "dur": 4.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Qué vas a lograr",
+     "fuente": "vtt 02-84",
+     "lista": [
+      "La historia define el arte",
+      "Un personaje completo y coherente",
+      "Todos los cuadros en una sola petición",
+      "Un documento maestro y una skill"
+     ]
+    },
+    "historia": {
+     "rotulo": "La historia define el arte",
+     "fuente": "vtt 02-03",
+     "lista": [
+      "Tu personaje principal",
+      "Su antagonista",
+      "Lo que lo motiva y su premio",
+      "El tipo de juego"
+     ]
+    },
+    "pedido": {
+     "rotulo": "El pedido a la IA, con prompt negativo",
+     "tomas": [
+      {
+       "de": "24:20",
+       "a": "25:05",
+       "recorte": [
+        520,
+        330,
+        1200,
+        675
+       ],
+       "difuminar": [
+        [
+         "24:20",
+         "25:05",
+         655,
+         366,
+         900,
+         46
+        ]
+       ]
+      },
+      {
+       "de": "25:50",
+       "a": "26:15",
+       "recorte": [
+        440,
+        230,
+        1040,
+        585
+       ]
+      }
+     ]
+    },
+    "costo": {
+     "rotulo": "Cuatro variantes por unos 15 centavos de dólar",
+     "fuente": "vtt 29:17; pantalla 29:20",
+     "tomas": [
+      {
+       "de": "29:10",
+       "a": "29:45",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      },
+      {
+       "de": "29:50",
+       "a": "30:20",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "hoja": {
+     "rotulo": "Hoja de personaje: frente, tres cuartos y espalda",
+     "tomas": [
+      {
+       "de": "33:20",
+       "a": "34:05",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "mapa": {
+     "rotulo": "El gato en un mapa, con colisiones",
+     "tomas": [
+      {
+       "de": "49:40",
+       "a": "50:21",
+       "recorte": [
+        160,
+        140,
+        1600,
+        840
+       ]
+      }
+     ]
+    },
+    "peticion": {
+     "rotulo": "Toda la animación en una sola petición",
+     "fuente": "vtt 52-57",
+     "tomas": [
+      {
+       "de": "52:30",
+       "a": "53:40",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      },
+      {
+       "de": "57:15",
+       "a": "57:45",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "cita": {
+     "cita": "Mi error fue hacer todo el motor y dejar <em>los controles para el final</em>.",
+     "autor": "El profe, en la clase"
+    },
+    "premisa": {
+     "rotulo": "La premisa y el documento maestro",
+     "tomas": [
+      {
+       "de": "62:30",
+       "a": "63:20",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      },
+      {
+       "de": "65:20",
+       "a": "66:00",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    },
+    "prompt": {
+     "rotulo": "Pídeselo a tu agente",
+     "donde": "Chat de tu agente",
+     "prompt": "Genera en una sola petición los sprites de distintas acciones para los personajes rivales, los cuatro perros ninja. Valida luego de la generación que las formas sean completas."
+    },
+    "perros": {
+     "rotulo": "Validar los sprites antes de usarlos",
+     "tomas": [
+      {
+       "de": "70:50",
+       "a": "72:40",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    },
+    "skill": {
+     "rotulo": "Una skill para crear videojuegos",
+     "tomas": [
+      {
+       "de": "73:05",
+       "a": "73:55",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    },
+    "pruebalo": {
+     "rotulo": "Pruébalo tú",
+     "enlace": "Vidas · Puntaje · Fin del juego",
+     "pasos": [
+      "¿Cuántas vidas tienes?",
+      "¿Cómo se gana el puntaje?",
+      "¿Qué pasa cuando pierdes todas las vidas?"
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que te llevas",
+    "puntos": [
+     "La historia define el arte de tu juego",
+     "Una hoja de personaje mantiene tu diseño coherente",
+     "Una sola petición ahorra tiempo y dinero"
+    ],
+    "etiqueta": "Próxima clase",
+    "proxima": "Jueves 10 de diciembre · 9:15 p. m.",
+    "tema": "Tu juego terminado y publicado",
+    "fuente": "lms rsg-04 starts_at 2026-12-10T21:15:00-05:00"
+   }
+  },
+  "paso": {
+   "titulo": "Paso a paso: arte y animación para tu <em>videojuego con IA</em>",
+   "tag": "Paso a paso de la clase",
+   "segmentos": [
+    {
+     "id": "p01",
+     "escena": "portada",
+     "texto": "Ready Set Go, clase tres. Este es el paso a paso de lo que hicimos: cómo darle arte y animación a tu videojuego con inteligencia artificial.",
+     "lote": "_paso",
+     "lectura": "Ready Set Go, clase tres. Paso a paso: arte y animación para tu videojuego con inteligencia artificial."
+    },
+    {
+     "id": "p02",
+     "escena": "logra",
+     "texto": "Lo que vas a lograr. Vas a pedir un personaje con todos sus datos, a mantenerlo igual en cada pose, a animarlo con una sola petición y a dejar todo guardado en un documento maestro y una skill.",
+     "lote": "_paso",
+     "fuente": "vtt 21-26; vtt 30-36; vtt 50-52; vtt 58-73",
+     "lectura": "Vas a pedir un personaje con todos sus datos, a mantenerlo igual en cada pose, a animarlo con una sola petición y todo guardado en un documento maestro y una skill."
+    },
+    {
+     "id": "p03",
+     "escena": "pedido",
+     "texto": "Paso uno: define a tu personaje. En el chat de tu agente escribes su nombre, el estilo, las proporciones, el vestuario, la pose, la expresión y la iluminación. Y le pides un prompt negativo, con las características contrarias. Si tu estilo es cubista, el negativo lleva hiperrealista y anime.",
+     "lote": "_paso",
+     "fuente": "vtt 21-25; vtt 46-47",
+     "lectura": "Paso uno: define a tu personaje. Escribes su nombre, el estilo, las proporciones, el vestuario, la pose, la expresión y la iluminación. Y pides un prompt negativo, con las características contrarias. Si es cubista, el negativo lleva hiperrealista y anime."
+    },
+    {
+     "id": "p04",
+     "escena": "imagen",
+     "texto": "Paso dos: genera la imagen. Pides un prompt para OpenRouter, mejor en inglés, porque estos modelos de imagen lo entienden mejor. Autorizas el gasto y el modelo Nano Banana dibuja varias variantes. Ojo con el costo: en clase, cuatro variantes costaron unos quince centavos de dólar. Piénsalo antes de generar.",
+     "lote": "_paso",
+     "fuente": "vtt 26-29; vtt 28; vtt 29:17; pantalla 29:20",
+     "lectura": "Paso dos: genera la imagen. Pides un prompt para OpenRouter, mejor en inglés. Autorizas el gasto y Nano Banana dibuja varias variantes. Ojo con el costo: cuatro variantes costaron unos quince centavos de dólar. Piénsalo antes de generar."
+    },
+    {
+     "id": "p05",
+     "escena": "hoja",
+     "texto": "Paso tres: pide una hoja de personaje. Para que tu personaje no cambie de una pose a otra, preguntas cómo mantener la continuidad y te sugiere una hoja modelo: de frente, de tres cuartos, de perfil y de espalda. Es la base de tu personaje antes de animarlo. Revisa el resultado y pide que corrija lo que falle.",
+     "lote": "_paso",
+     "fuente": "vtt 30-33; vtt 36",
+     "lectura": "Paso tres: pide una hoja de personaje. Para que no cambie de pose, preguntas cómo mantener la continuidad y te sugiere una hoja modelo: de frente, de tres cuartos, de perfil y de espalda. Es la base antes de animar. Revisa y pide que corrija lo que falle."
+    },
+    {
+     "id": "p06",
+     "escena": "mapa",
+     "texto": "Paso cuatro: pruébalo en un mapa. Pides una página web con Phaser para mover a tu personaje por un escenario sencillo y validar las colisiones. El muro lo detiene y el suelo libre lo deja avanzar. Fíjate también en la perspectiva: el escenario tiene que ir de acuerdo con el tipo de juego.",
+     "lote": "_paso",
+     "fuente": "vtt 38; vtt 43; vtt 49",
+     "lectura": "Paso cuatro: pruébalo en un mapa. Pides una página web con Phaser para validar las colisiones. El muro lo detiene; el suelo libre, avanza. Cuida la perspectiva: debe ir de acuerdo con el juego."
+    },
+    {
+     "id": "p07",
+     "escena": "anima",
+     "texto": "Paso cinco: toda la animación en una sola petición. El personaje no movía las patas porque la hoja base solo tenía un cuadro. Entonces pides una hoja maestra con todas las acciones: caminar, correr, saltar, atacar y recibir un golpe, y sale en una sola petición, en vez de dieciséis. Con pocos cuadros se ve algo tosco, pero ya se mueve.",
+     "lote": "_paso",
+     "fuente": "vtt 32; vtt 50-52; vtt 54; vtt 57",
+     "lectura": "Paso cinco: toda la animación en una sola petición. No movía las patas porque la hoja base tenía un solo cuadro. Pides una hoja maestra con caminar, correr, saltar, atacar y recibir un golpe, en una sola petición, en vez de dieciséis. Con pocos cuadros se ve tosco, pero ya se mueve."
+    },
+    {
+     "id": "p08",
+     "escena": "maestro",
+     "texto": "Paso seis: pide un prompt maestro y un documento maestro. Le das el nombre del juego, el rival, el conflicto y el tipo de juego, y el agente guarda todo en un archivo: ficha técnica, premisa, personajes y arquitectura. No es un plan de trabajo, es el esqueleto de tu videojuego.",
+     "lote": "_paso",
+     "fuente": "vtt 58-61; vtt 64-66",
+     "lectura": "Paso seis: pide un prompt maestro y un documento maestro. Le das nombre, rival, conflicto y tipo de juego, y el agente guarda ficha técnica, premisa, personajes y arquitectura. No es un plan de trabajo: es el esqueleto de tu juego."
+    },
+    {
+     "id": "p09",
+     "escena": "rivales",
+     "texto": "Paso siete: genera a los rivales y valídalos. Pides en una sola petición los sprites de los cuatro perros ninja, y que valide que las formas salgan completas. Si aparece un defecto, como el sangrado entre celdas, que mezcla pedazos del perro vecino, lo regeneras. Y revisa que cada perro conserve su diseño en todas las vistas.",
+     "lote": "_paso",
+     "fuente": "vtt 67-68; vtt 70-71",
+     "lectura": "Paso siete: genera a los rivales y valídalos. Pides los sprites de los cuatro perros ninja en una sola petición, y que valide las formas. Si hay un defecto, como el sangrado entre celdas, regeneras. Y revisa que cada perro conserve su diseño."
+    },
+    {
+     "id": "p10",
+     "escena": "skill",
+     "texto": "Paso ocho: crea una skill. Le pides a tu agente una skill para crear el videojuego a medida que sumas recursos y trama, documentando cada cambio. Esta vez en modo alto, porque es una tarea dinámica. Con ella, tu agente te dice qué le falta a tu juego: controles, escenarios, vidas, puntaje y sonido.",
+     "lote": "_paso",
+     "fuente": "vtt 72-73; vtt 84",
+     "lectura": "Paso ocho: crea una skill. Le pides una skill para crear el videojuego a medida que sumas recursos y trama. Esta vez en modo alto, porque es una tarea dinámica. Con ella, tu agente te dice qué falta: controles, escenarios, vidas, puntaje y sonido."
+    },
+    {
+     "id": "p11",
+     "escena": "cierre",
+     "texto": "Ahora te toca a ti: define cuántas vidas tienes, cómo se gana el puntaje y qué pasa cuando las pierdes todas. Y el jueves diez de diciembre, a las nueve y cuarto de la noche, cerramos con tu juego terminado y publicado.",
+     "lote": "_paso",
+     "fuente": "vtt 86-87; lms rsg-04 starts_at 2026-12-10T21:15:00-05:00",
+     "lectura": "Ahora te toca: define cuántas vidas tienes, cómo se gana el puntaje y qué pasa cuando las pierdes todas. El jueves diez, nueve y cuarto de la noche: tu juego terminado y publicado."
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Lo que vas a lograr",
+     "fuente": "vtt 21-73",
+     "lista": [
+      "Un personaje pedido con todos sus datos",
+      "El mismo diseño en cada pose",
+      "Toda la animación en una sola petición",
+      "Un documento maestro y una skill"
+     ]
+    },
+    "pedido": {
+     "paso": "Personaje",
+     "rotulo": "Define a tu personaje y su prompt negativo",
+     "fuente": "vtt 21-26",
+     "tomas": [
+      {
+       "de": "24:20",
+       "a": "25:05",
+       "recorte": [
+        520,
+        330,
+        1200,
+        675
+       ],
+       "difuminar": [
+        [
+         "24:20",
+         "25:05",
+         655,
+         366,
+         900,
+         46
+        ]
+       ]
+      },
+      {
+       "de": "25:50",
+       "a": "26:15",
+       "recorte": [
+        440,
+        230,
+        1040,
+        585
+       ]
+      }
+     ]
+    },
+    "imagen": {
+     "paso": "Imagen",
+     "rotulo": "Genera la imagen con Nano Banana",
+     "fuente": "vtt 29",
+     "tomas": [
+      {
+       "de": "29:10",
+       "a": "29:45",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      },
+      {
+       "de": "29:50",
+       "a": "30:20",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "hoja": {
+     "paso": "Hoja",
+     "rotulo": "Hoja de personaje: frente, tres cuartos y espalda",
+     "fuente": "vtt 33",
+     "tomas": [
+      {
+       "de": "33:20",
+       "a": "34:05",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "mapa": {
+     "paso": "Mapa",
+     "rotulo": "Pruébalo en un mapa con Phaser",
+     "tomas": [
+      {
+       "de": "49:40",
+       "a": "50:21",
+       "recorte": [
+        160,
+        140,
+        1600,
+        840
+       ]
+      }
+     ]
+    },
+    "anima": {
+     "paso": "Animación",
+     "rotulo": "Toda la animación en una sola petición",
+     "fuente": "vtt 52-57",
+     "tomas": [
+      {
+       "de": "52:30",
+       "a": "53:40",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      },
+      {
+       "de": "57:15",
+       "a": "57:45",
+       "recorte": [
+        436,
+        112,
+        1356,
+        900
+       ]
+      }
+     ]
+    },
+    "maestro": {
+     "paso": "Documento",
+     "rotulo": "El documento maestro del juego",
+     "tomas": [
+      {
+       "de": "62:30",
+       "a": "63:20",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      },
+      {
+       "de": "65:20",
+       "a": "66:00",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    },
+    "rivales": {
+     "paso": "Rivales",
+     "rotulo": "Los perros ninja, validados",
+     "tomas": [
+      {
+       "de": "70:50",
+       "a": "72:40",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    },
+    "skill": {
+     "paso": "Skill",
+     "rotulo": "Una skill para crear videojuegos",
+     "tomas": [
+      {
+       "de": "73:05",
+       "a": "73:55",
+       "recorte": [
+        136,
+        105,
+        1648,
+        905
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Tu turno",
+    "puntos": [
+     "Define las vidas de tu juego",
+     "Define cómo se gana el puntaje",
+     "Define qué pasa al perder todas las vidas"
+    ],
+    "etiqueta": "Próxima clase",
+    "proxima": "Jueves 10 de diciembre · 9:15 p. m.",
+    "tema": "Tu juego terminado y publicado",
+    "fuente": "lms rsg-04 starts_at 2026-12-10T21:15:00-05:00"
+   }
+  }
+ }
+}

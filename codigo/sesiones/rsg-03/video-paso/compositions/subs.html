@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a623; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a62330, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a62318, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:240px; top:118px; width:1440px; height:810px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.370"><span>Ready Set Go, clase tres. Este es el paso<br>a paso de lo que hicimos: cómo darle arte</span></div>
+<div id="sub1" class="clip sub ancho" data-start="5.990" data-duration="3.910"><span>y animación a tu videojuego con<br>inteligencia artificial.</span></div>
+<div id="sub2" class="clip sub ancho" data-start="10.150" data-duration="4.220"><span>Lo que vas a lograr. Vas a pedir un<br>personaje con todos sus datos, a</span></div>
+<div id="sub3" class="clip sub ancho" data-start="14.390" data-duration="4.320"><span>mantenerlo igual en cada pose, a animarlo<br>con una sola petición y a dejar todo</span></div>
+<div id="sub4" class="clip sub ancho" data-start="18.730" data-duration="3.310"><span>guardado en un documento<br>maestro y una skill.</span></div>
+<div id="sub5" class="clip sub" data-start="22.290" data-duration="2.600"><span>Paso uno: define a tu personaje.</span></div>
+<div id="sub6" class="clip sub" data-start="24.910" data-duration="4.270"><span>En el chat de tu agente escribes su<br>nombre, el estilo, las proporciones, el</span></div>
+<div id="sub7" class="clip sub" data-start="29.200" data-duration="4.530"><span>vestuario, la pose, la<br>expresión y la iluminación.</span></div>
+<div id="sub8" class="clip sub" data-start="33.750" data-duration="3.780"><span>Y le pides un prompt negativo, con las<br>características contrarias.</span></div>
+<div id="sub9" class="clip sub" data-start="37.550" data-duration="4.370"><span>Si tu estilo es cubista, el negativo lleva<br>hiperrealista y anime.</span></div>
+<div id="sub10" class="clip sub" data-start="42.170" data-duration="4.780"><span>Paso dos: genera la imagen. Pides un<br>prompt para OpenRouter, mejor en inglés,</span></div>
+<div id="sub11" class="clip sub" data-start="46.970" data-duration="2.930"><span>porque estos modelos de imagen lo<br>entienden mejor.</span></div>
+<div id="sub12" class="clip sub" data-start="49.920" data-duration="4.410"><span>Autorizas el gasto y el modelo Nano Banana<br>dibuja varias variantes.</span></div>
+<div id="sub13" class="clip sub" data-start="54.350" data-duration="4.070"><span>Ojo con el costo: en clase, cuatro<br>variantes costaron unos quince centavos de</span></div>
+<div id="sub14" class="clip sub" data-start="58.440" data-duration="2.590"><span>dólar. Piénsalo antes de generar.</span></div>
+<div id="sub15" class="clip sub" data-start="61.280" data-duration="2.800"><span>Paso tres: pide una hoja de personaje.</span></div>
+<div id="sub16" class="clip sub" data-start="64.100" data-duration="3.640"><span>Para que tu personaje no cambie de una<br>pose a otra, preguntas cómo mantener la</span></div>
+<div id="sub17" class="clip sub" data-start="67.760" data-duration="5.650"><span>continuidad y te sugiere una hoja modelo:<br>de frente, de tres cuartos, de perfil y de</span></div>
+<div id="sub18" class="clip sub" data-start="73.430" data-duration="3.850"><span>espalda. Es la base de tu<br>personaje antes de animarlo.</span></div>
+<div id="sub19" class="clip sub" data-start="77.300" data-duration="2.870"><span>Revisa el resultado y pide<br>que corrija lo que falle.</span></div>
+<div id="sub20" class="clip sub" data-start="80.420" data-duration="2.780"><span>Paso cuatro: pruébalo en un mapa.</span></div>
+<div id="sub21" class="clip sub" data-start="83.220" data-duration="4.760"><span>Pides una página web con Phaser para mover<br>a tu personaje por un escenario sencillo y</span></div>
+<div id="sub22" class="clip sub" data-start="88.000" data-duration="5.180"><span>validar las colisiones. El muro lo detiene<br>y el suelo libre lo deja avanzar.</span></div>
+<div id="sub23" class="clip sub" data-start="93.200" data-duration="3.200"><span>Fíjate también en la perspectiva: el<br>escenario tiene que ir de acuerdo con el</span></div>
+<div id="sub24" class="clip sub" data-start="96.420" data-duration="1.290"><span>tipo de juego.</span></div>
+<div id="sub25" class="clip sub" data-start="97.960" data-duration="3.420"><span>Paso cinco: toda la animación<br>en una sola petición.</span></div>
+<div id="sub26" class="clip sub" data-start="101.400" data-duration="4.360"><span>El personaje no movía las patas porque la<br>hoja base solo tenía un cuadro.</span></div>
+<div id="sub27" class="clip sub" data-start="105.780" data-duration="5.090"><span>Entonces pides una hoja maestra con todas<br>las acciones: caminar, correr, saltar,</span></div>
+<div id="sub28" class="clip sub" data-start="110.890" data-duration="5.930"><span>atacar y recibir un golpe, y sale en una<br>sola petición, en vez de dieciséis.</span></div>
+<div id="sub29" class="clip sub" data-start="116.840" data-duration="3.370"><span>Con pocos cuadros se ve algo<br>tosco, pero ya se mueve.</span></div>
+<div id="sub30" class="clip sub" data-start="120.460" data-duration="4.420"><span>Paso seis: pide un prompt maestro y un<br>documento maestro.</span></div>
+<div id="sub31" class="clip sub" data-start="124.900" data-duration="4.210"><span>Le das el nombre del juego, el rival, el<br>conflicto y el tipo de juego, y el agente</span></div>
+<div id="sub32" class="clip sub" data-start="129.130" data-duration="5.690"><span>guarda todo en un archivo: ficha técnica,<br>premisa, personajes y arquitectura.</span></div>
+<div id="sub33" class="clip sub" data-start="134.840" data-duration="3.710"><span>No es un plan de trabajo, es el esqueleto<br>de tu videojuego.</span></div>
+<div id="sub34" class="clip sub" data-start="138.800" data-duration="2.760"><span>Paso siete: genera a<br>los rivales y valídalos.</span></div>
+<div id="sub35" class="clip sub" data-start="141.580" data-duration="4.580"><span>Pides en una sola petición los sprites de<br>los cuatro perros ninja, y que valide que</span></div>
+<div id="sub36" class="clip sub" data-start="146.180" data-duration="1.680"><span>las formas salgan completas.</span></div>
+<div id="sub37" class="clip sub" data-start="147.880" data-duration="4.580"><span>Si aparece un defecto, como el sangrado<br>entre celdas, que mezcla pedazos del perro</span></div>
+<div id="sub38" class="clip sub" data-start="152.480" data-duration="4.300"><span>vecino, lo regeneras. Y revisa que cada<br>perro conserve su diseño en todas las</span></div>
+<div id="sub39" class="clip sub" data-start="156.800" data-duration="1.370"><span>vistas.</span></div>
+<div id="sub40" class="clip sub" data-start="158.420" data-duration="5.000"><span>Paso ocho: crea una skill. Le pides a tu<br>agente una skill para crear el videojuego</span></div>
+<div id="sub41" class="clip sub" data-start="163.440" data-duration="3.900"><span>a medida que sumas recursos y trama,<br>documentando cada cambio.</span></div>
+<div id="sub42" class="clip sub" data-start="167.360" data-duration="3.080"><span>Esta vez en modo alto,<br>porque es una tarea dinámica.</span></div>
+<div id="sub43" class="clip sub" data-start="170.460" data-duration="4.140"><span>Con ella, tu agente te dice qué le falta a<br>tu juego: controles, escenarios, vidas,</span></div>
+<div id="sub44" class="clip sub" data-start="174.620" data-duration="1.750"><span>puntaje y sonido.</span></div>
+<div id="sub45" class="clip sub ancho" data-start="176.620" data-duration="4.660"><span>Ahora te toca a ti: define cuántas vidas<br>tienes, cómo se gana el puntaje y qué pasa</span></div>
+<div id="sub46" class="clip sub ancho" data-start="181.300" data-duration="3.650"><span>cuando las pierdes todas. Y el jueves diez<br>de diciembre, a las nueve y cuarto de la</span></div>
+<div id="sub47" class="clip sub ancho" data-start="184.970" data-duration="3.540"><span>noche, cerramos con tu<br>juego terminado y publicado.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 190.760, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

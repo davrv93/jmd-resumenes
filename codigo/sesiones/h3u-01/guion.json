@@ -1,0 +1,1041 @@
+{
+ "id": "h3u-01",
+ "leccion": "h3u-01",
+ "curso": "H3 UltraLite",
+ "sesion": "Sesión 1 · MiniMax H3 en tu computadora",
+ "fecha": "martes 1 de diciembre de 2026",
+ "acento": "#a78bfa",
+ "pronuncia": [
+  "MiniMax",
+  "tokens",
+  "DeepSeek Harness",
+  "JM VideoGen"
+ ],
+ "videos": {
+  "corto": {
+   "titulo": "Un video con IA, <em>en tu computadora</em>",
+   "tag": "Resumen en 1 minuto",
+   "segmentos": [
+    {
+     "id": "c01",
+     "escena": "portada",
+     "dicho": "H3 UltraLite sesión uno MiniMax H3",
+     "voz": "Hache tres UltraLite, sesión uno: MiniMax hache tres en tu computadora.",
+     "texto": "H3 UltraLite, sesión uno: MiniMax H3 en tu computadora."
+    },
+    {
+     "id": "c02",
+     "escena": "peso",
+     "fuente": "vtt 05; pantalla 05:35",
+     "texto": "Estos modelos pesan mucho. Uno de catorce gigas, en una computadora con veinticuatro de memoria, deja solo diez para todo lo demás; con ocho, ni siquiera entra.",
+     "lectura": "Un modelo de 14 GB en un equipo de 24 GB deja solo 10 GB para todo lo demás."
+    },
+    {
+     "id": "c02b",
+     "escena": "peso",
+     "dur": 1.5
+    },
+    {
+     "id": "c03",
+     "escena": "tokens",
+     "fuente": "vtt 09",
+     "texto": "Todo empieza con tu frase. Un codificador de texto la convierte en tokens, y el modelo limpia ruido paso a paso hasta formar video y sonido.",
+     "lectura": "Tu frase pasa a tokens y el modelo limpia ruido paso a paso hasta formar video y sonido."
+    },
+    {
+     "id": "c03b",
+     "escena": "tokens",
+     "dur": 1.5
+    },
+    {
+     "id": "c04",
+     "escena": "instalar",
+     "fuente": "vtt 17-19; vtt 35",
+     "voz": "Para usarlo, descargas Jota Eme VideoGen del repositorio y lo instalas; te escanea el equipo y te dice qué puedes hacer. Si usas un agente, pídele: instala este programa en mi computadora.",
+     "texto": "Para usarlo, descargas JM VideoGen del repositorio y lo instalas; te escanea el equipo y te dice qué puedes hacer. Si usas un agente, pídele: instala este programa en mi computadora.",
+     "lectura": "Descargas JM VideoGen, lo instalas y te escanea el equipo. O le pides a tu agente que lo instale."
+    },
+    {
+     "id": "c04b",
+     "escena": "instalar",
+     "dur": 1.5
+    },
+    {
+     "id": "c05",
+     "escena": "pedido",
+     "fuente": "vtt 28, 46, 57",
+     "texto": "Escribes tu pedido, bien específico, y se pone en cola. En el modo rápido, el clip del cachorro con su pelota salió en unos cuatro minutos.",
+     "lectura": "Escribes tu pedido y se pone en cola. En el modo rápido, el clip salió en unos 4 minutos."
+    },
+    {
+     "id": "c05b",
+     "escena": "pedido",
+     "dur": 1.5
+    },
+    {
+     "id": "c06",
+     "escena": "cierre",
+     "fuente": "lms h3u-02 title «Sesión 2 · Del pedido al video con sonido»",
+     "texto": "Siguiente: sesión dos, del pedido al video con sonido.",
+     "lectura": "Siguiente: sesión 2, del pedido al video con sonido."
+    },
+    {
+     "id": "c06b",
+     "escena": "cierre",
+     "dur": 1.5
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "peso": {
+     "rotulo": "El modelo pesa más que tu RAM libre",
+     "tomas": [
+      {
+       "de": "5:35",
+       "a": "5:55",
+       "recorte": [
+        448,
+        150,
+        1328,
+        747
+       ]
+      },
+      {
+       "de": "6:25",
+       "a": "6:45",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "tokens": {
+     "rotulo": "De tu frase al video",
+     "tomas": [
+      {
+       "de": "8:58",
+       "a": "9:28",
+       "recorte": [
+        780,
+        214,
+        360,
+        560
+       ]
+      }
+     ]
+    },
+    "instalar": {
+     "rotulo": "Instalar JM VideoGen",
+     "tomas": [
+      {
+       "de": "18:05",
+       "a": "18:25",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "19:30",
+       "a": "19:48",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "36:40",
+       "a": "36:55",
+       "recorte": [
+        720,
+        160,
+        820,
+        461
+       ]
+      }
+     ]
+    },
+    "pedido": {
+     "rotulo": "Tu pedido, en cola, y sale el clip",
+     "tomas": [
+      {
+       "de": "46:40",
+       "a": "47:10",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "37:35",
+       "a": "37:50",
+       "recorte": [
+        760,
+        205,
+        410,
+        660
+       ]
+      },
+      {
+       "de": "57:30",
+       "a": "57:50",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "En esta sesión",
+    "puntos": [
+     "Por qué el modelo cabe en tu equipo",
+     "De la frase al video, paso a paso",
+     "Instalar JM VideoGen y pedir tu primer clip"
+    ],
+    "etiqueta": "Siguiente",
+    "proxima": "Sesión 2",
+    "tema": "Del pedido al video con sonido",
+    "fuente": "lms h3u-02 title «Sesión 2 · Del pedido al video con sonido»"
+   }
+  },
+  "largo": {
+   "titulo": "MiniMax H3 en <em>tu computadora</em>",
+   "tag": "Resumen en 5 minutos",
+   "segmentos": [
+    {
+     "id": "l01",
+     "escena": "portada",
+     "fuente": "lms h3u-01 title",
+     "dicho": "H3 UltraLite sesión uno MiniMax H3",
+     "voz": "Hache tres UltraLite, sesión uno. Este es el resumen de cinco minutos: cómo correr MiniMax hache tres en tu propia computadora.",
+     "texto": "H3 UltraLite, sesión uno. Este es el resumen de cinco minutos: cómo correr MiniMax H3 en tu propia computadora.",
+     "lectura": "H3 UltraLite, sesión 1. Resumen de cinco minutos: MiniMax H3 en tu computadora."
+    },
+    {
+     "id": "l02",
+     "escena": "logra",
+     "fuente": "vtt 05-72",
+     "texto": "En esta sesión viste cuatro cosas. Primero, por qué un modelo tan pesado cabe en tu equipo. Segundo, cómo una frase se convierte en video con sonido. Tercero, cómo instalar JM VideoGen. Y cuarto, cómo escribir pedidos y animar una foto.",
+     "voz": "En esta sesión viste cuatro cosas. Primero, por qué un modelo tan pesado cabe en tu equipo. Segundo, cómo una frase se convierte en video con sonido. Tercero, cómo instalar Jota Eme VideoGen. Y cuarto, cómo escribir pedidos y animar una foto.",
+     "lectura": "Viste cuatro cosas: por qué el modelo cabe en tu equipo, de la frase al video, instalar JM VideoGen y escribir pedidos."
+    },
+    {
+     "id": "l02b",
+     "escena": "logra",
+     "dur": 3.0
+    },
+    {
+     "id": "l03",
+     "escena": "peso",
+     "fuente": "vtt 05; pantalla 05:35",
+     "texto": "Empecemos por el problema: el peso. Un modelo de catorce gigas, en una computadora con veinticuatro de memoria, deja solo diez para el sistema y los demás programas. Si tu equipo tiene ocho, ni siquiera entra. Y la nube tampoco es la salida: las cuotas son restrictivas y generar video con audio sale caro.",
+     "lectura": "El problema es el peso: un modelo de 14 GB en 24 GB de memoria deja solo 10 GB. Con 8 GB, no entra."
+    },
+    {
+     "id": "l03b",
+     "escena": "peso",
+     "dur": 2.5
+    },
+    {
+     "id": "l04",
+     "escena": "tokens",
+     "fuente": "vtt 03, 09; pantalla 04:30",
+     "texto": "Entonces, ¿cómo nace un video? Todo empieza con tu frase: un codificador de texto la traduce al idioma del modelo y la convierte en tokens. Después, el modelo arranca de puro ruido, puntitos de colores al azar, y lo limpia en siete pasos hasta formar el video y el audio. Es lo que viste con el zorrito de la demostración: en cada paso se ve más claro.",
+     "lectura": "Tu frase pasa a tokens. El modelo parte de ruido y lo limpia en 7 pasos hasta formar video y audio."
+    },
+    {
+     "id": "l04b",
+     "escena": "tokens",
+     "dur": 2.5
+    },
+    {
+     "id": "l05",
+     "escena": "cuant",
+     "fuente": "vtt 07-10; pantalla 06:30",
+     "texto": "Para que quepa se usan dos trucos. El primero es cuantizar: cada peso del modelo tiene muchos decimales, y se redondea a pocos niveles. De dieciséis bits por peso se baja a unos tres coma cuatro, y el modelo adelgaza sin perder casi calidad. El segundo es leerlo por partes: cada bloque viaja del disco a la gráfica, calcula y se libera.",
+     "lectura": "Truco 1: cuantizar, de 16 bits por peso a unos 3,4. Truco 2: leerlo por partes, bloque a bloque."
+    },
+    {
+     "id": "l05b",
+     "escena": "cuant",
+     "dur": 2.5
+    },
+    {
+     "id": "l06",
+     "escena": "cita",
+     "fuente": "vtt 11",
+     "texto": "Y la regla que más repitió el profe: lo que no le dices al modelo, se lo inventa. Por eso el pedido tiene que ser bien específico.",
+     "lectura": "La regla del profe: lo que no le dices al modelo, se lo inventa. Sé específico."
+    },
+    {
+     "id": "l06b",
+     "escena": "cita",
+     "dur": 3.5
+    },
+    {
+     "id": "l07",
+     "escena": "ejemplos",
+     "fuente": "vtt 12-15; pantalla 13:00, 17:35",
+     "texto": "Mira qué se puede lograr. El profe probó fotos que le enviaron: una perrita negra que camina hacia la puerta, y un gatito persa que cierra los ojos y ronronea. La foto se anima, aunque a veces hay leves distorsiones en el movimiento o en algún rasgo.",
+     "lectura": "Fotos que se animan: una perrita que camina y un gatito que ronronea. A veces hay leves distorsiones."
+    },
+    {
+     "id": "l07b",
+     "escena": "ejemplos",
+     "dur": 2.5
+    },
+    {
+     "id": "l08",
+     "escena": "instalar",
+     "fuente": "vtt 18-19",
+     "voz": "Para instalarlo, descargas el repositorio público de Jota Eme VideoGen. Dentro hay una carpeta instalador, con un archivo para Windows y otro para Mac. Al abrirlo, escanea tu equipo y te dice qué puedes hacer: foto viva, video rápido, motor de calidad y traductor. El profe recomienda dejar unos veinticinco gigas libres, porque si no se cuelga.",
+     "texto": "Para instalarlo, descargas el repositorio público de JM VideoGen. Dentro hay una carpeta instalador, con un archivo para Windows y otro para Mac. Al abrirlo, escanea tu equipo y te dice qué puedes hacer: foto viva, video rápido, motor de calidad y traductor. El profe recomienda dejar unos veinticinco gigas libres, porque si no se cuelga.",
+     "lectura": "Descarga el repositorio de JM VideoGen. Al abrirlo escanea tu equipo. Deja unos 25 GB libres."
+    },
+    {
+     "id": "l08b",
+     "escena": "instalar",
+     "dur": 2.5
+    },
+    {
+     "id": "l09",
+     "escena": "harness",
+     "fuente": "vtt 31-36; pantalla 38:00",
+     "texto": "Si prefieres que alguien lo instale por ti, usa un agente, como DeepSeek Harness. Abres una sesión nueva, eliges la carpeta y escribes: instala este programa en mi computadora, con todos sus prerrequisitos. El agente revisa tu disco, descarga lo que falta y te avisa si algo no cabe.",
+     "lectura": "Un agente como DeepSeek Harness lo instala por ti: «instala este programa en mi computadora»."
+    },
+    {
+     "id": "l09b",
+     "escena": "harness",
+     "dur": 2.5
+    },
+    {
+     "id": "l10",
+     "escena": "prompt",
+     "fuente": "vtt 28",
+     "texto": "Así se ve un pedido específico. Describe al cachorro, el prado, la hora del día, la pelota naranja en el hocico y hasta cómo se mueve la cámara. Todo queda dicho en el pedido.",
+     "lectura": "Un pedido específico describe al cachorro, el prado, la hora, la pelota y la cámara."
+    },
+    {
+     "id": "l10b",
+     "escena": "prompt",
+     "dur": 4.0
+    },
+    {
+     "id": "l11",
+     "escena": "cola",
+     "dicho": "JM Video Gen no te obliga",
+     "fuente": "vtt 30, 46; pantalla 47:00",
+     "texto": "JM VideoGen no te obliga a esperar frente a la pantalla: cada pedido entra en una cola. Puedes ir creando varias ideas y dejarlo trabajando solo. En pantalla ves en qué paso va y cuánto falta. El primer paso sirve de medida: en la clase tomó un minuto con quince segundos.",
+     "voz": "Jota Eme VideoGen no te obliga a esperar frente a la pantalla: cada pedido entra en una cola. Puedes ir creando varias ideas y dejarlo trabajando solo. En pantalla ves en qué paso va y cuánto falta. El primer paso sirve de medida: en la clase tomó un minuto con quince segundos.",
+     "lectura": "Cada pedido entra en una cola y ves en qué paso va. El primer paso tomó 1 min 15 s."
+    },
+    {
+     "id": "l11b",
+     "escena": "cola",
+     "dur": 2.5
+    },
+    {
+     "id": "l12",
+     "escena": "variante",
+     "fuente": "vtt 63; pantalla 63:45",
+     "texto": "Antes de crear, eliges la resolución, el formato horizontal o vertical y la duración: tres, cuatro o seis segundos. Más grande demora un poco más. Y está la variante, que es la semilla: si la conservas, repites el mismo resultado; si la cambias, el mismo pedido te da otro.",
+     "lectura": "Elige tamaño, formato y duración de 3, 4 o 6 s. La variante es la semilla: consérvala para repetir."
+    },
+    {
+     "id": "l12b",
+     "escena": "variante",
+     "dur": 2.5
+    },
+    {
+     "id": "l13",
+     "escena": "foto",
+     "fuente": "vtt 71; pantalla 71:35",
+     "texto": "También puedes animar una foto. Un asistente envió la ilustración de un lobo y DeepSeek ayudó a redactar el pedido en inglés: un aullido, sin música y sin deformar el dibujo. Salió un clip de dos segundos en el que el lobo abre la boca y aúlla. Eso sí, el profe aclara que el audio no es lo más fuerte del modelo.",
+     "lectura": "También puedes animar una foto: un lobo que aúlla, en un clip de 2 s. El audio no es su fuerte."
+    },
+    {
+     "id": "l13b",
+     "escena": "foto",
+     "dur": 2.5
+    },
+    {
+     "id": "l14",
+     "escena": "pruebalo",
+     "fuente": "vtt 17",
+     "texto": "Pruébalo tú: el repositorio de JM VideoGen es público. Descárgalo, pídele a tu agente que lo instale y escribe tu primer pedido.",
+     "voz": "Pruébalo tú: el repositorio de Jota Eme VideoGen es público. Descárgalo, pídele a tu agente que lo instale y escribe tu primer pedido.",
+     "lectura": "Pruébalo tú: el repositorio es público. Descárgalo y escribe tu primer pedido."
+    },
+    {
+     "id": "l14b",
+     "escena": "pruebalo",
+     "dur": 4.0
+    },
+    {
+     "id": "l15",
+     "escena": "cierre",
+     "fuente": "lms h3u-02 title «Sesión 2 · Del pedido al video con sonido»",
+     "texto": "Para cerrar: ya sabes por qué el modelo cabe en tu equipo, cómo instalar JM VideoGen y cómo escribir un pedido específico. Siguiente: sesión dos, del pedido al video con sonido.",
+     "voz": "Para cerrar: ya sabes por qué el modelo cabe en tu equipo, cómo instalar Jota Eme VideoGen y cómo escribir un pedido específico. Siguiente: sesión dos, del pedido al video con sonido.",
+     "lectura": "Ya sabes por qué el modelo cabe, cómo instalarlo y cómo pedir. Siguiente: sesión 2, del pedido al video con sonido."
+    },
+    {
+     "id": "l15b",
+     "escena": "cierre",
+     "dur": 4.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Qué vas a lograr",
+     "lista": [
+      "Entender por qué el modelo cabe en tu equipo",
+      "Seguir el camino de una frase hasta el video",
+      "Instalar JM VideoGen en tu computadora",
+      "Escribir pedidos y animar una foto"
+     ]
+    },
+    "peso": {
+     "rotulo": "El problema: el peso",
+     "tomas": [
+      {
+       "de": "5:35",
+       "a": "5:55",
+       "recorte": [
+        448,
+        150,
+        1328,
+        747
+       ]
+      },
+      {
+       "de": "6:00",
+       "a": "6:12",
+       "recorte": [
+        448,
+        150,
+        1328,
+        747
+       ]
+      }
+     ]
+    },
+    "tokens": {
+     "rotulo": "De la frase al video",
+     "tomas": [
+      {
+       "de": "4:15",
+       "a": "4:45",
+       "recorte": [
+        448,
+        150,
+        1328,
+        747
+       ]
+      },
+      {
+       "de": "8:58",
+       "a": "9:28",
+       "recorte": [
+        780,
+        214,
+        360,
+        560
+       ]
+      }
+     ]
+    },
+    "cuant": {
+     "rotulo": "Cuantizar y leer por partes",
+     "tomas": [
+      {
+       "de": "6:25",
+       "a": "6:45",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "9:40",
+       "a": "9:58",
+       "recorte": [
+        780,
+        214,
+        360,
+        560
+       ]
+      },
+      {
+       "de": "10:05",
+       "a": "10:45",
+       "recorte": [
+        780,
+        214,
+        360,
+        560
+       ]
+      }
+     ]
+    },
+    "cita": {
+     "cita": "Lo que nosotros no le digamos, <em>se lo va a inventar</em>.",
+     "autor": "El profe, en la clase"
+    },
+    "ejemplos": {
+     "rotulo": "Clips hechos desde una foto",
+     "tomas": [
+      {
+       "de": "12:55",
+       "a": "13:15",
+       "recorte": [
+        300,
+        138,
+        1380,
+        776
+       ]
+      },
+      {
+       "de": "17:30",
+       "a": "17:45",
+       "recorte": [
+        300,
+        138,
+        1380,
+        776
+       ]
+      }
+     ]
+    },
+    "instalar": {
+     "rotulo": "Instalar JM VideoGen",
+     "tomas": [
+      {
+       "de": "18:05",
+       "a": "18:25",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "19:30",
+       "a": "19:48",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "harness": {
+     "rotulo": "Un agente lo instala por ti",
+     "tomas": [
+      {
+       "de": "32:00",
+       "a": "32:20",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "36:40",
+       "a": "36:55",
+       "recorte": [
+        720,
+        160,
+        820,
+        461
+       ]
+      },
+      {
+       "de": "38:00",
+       "a": "38:20",
+       "recorte": [
+        720,
+        160,
+        820,
+        461
+       ]
+      }
+     ]
+    },
+    "prompt": {
+     "rotulo": "Un pedido específico",
+     "donde": "JM VideoGen · ¿Qué quieres ver?",
+     "prompt": "Un cachorro golden retriever corriendo alegremente por un prado verde al atardecer, llevando una pelota de tenis naranja en el hocico. Las orejas y la lengua se mueven con el viento. Cámara en travelling lateral siguiendo al perro. Estilo cinematográfico, luz natural cálida."
+    },
+    "cola": {
+     "rotulo": "Cada pedido entra en cola",
+     "tomas": [
+      {
+       "de": "46:40",
+       "a": "47:10",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "47:30",
+       "a": "47:50",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "variante": {
+     "rotulo": "Tamaño, duración y variante",
+     "tomas": [
+      {
+       "de": "63:00",
+       "a": "63:20",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "63:40",
+       "a": "64:10",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "foto": {
+     "rotulo": "Animar una foto",
+     "tomas": [
+      {
+       "de": "61:30",
+       "a": "61:45",
+       "recorte": [
+        530,
+        200,
+        860,
+        484
+       ]
+      },
+      {
+       "de": "71:35",
+       "a": "71:55",
+       "recorte": [
+        660,
+        270,
+        440,
+        710
+       ]
+      }
+     ]
+    },
+    "pruebalo": {
+     "rotulo": "Pruébalo tú",
+     "enlace": "github.com/davrv93/jm-videogen",
+     "pasos": [
+      "Descarga el repositorio (Code → Download ZIP)",
+      "Pídele a tu agente: instala este programa en mi computadora",
+      "Escribe tu pedido y deja el clip en cola"
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que te llevas",
+    "puntos": [
+     "Cuantizar y leer por partes hace que el modelo quepa",
+     "Un pedido específico evita que el modelo invente",
+     "JM VideoGen pone tus pedidos en cola"
+    ],
+    "etiqueta": "Siguiente",
+    "proxima": "Sesión 2",
+    "tema": "Del pedido al video con sonido",
+    "fuente": "lms h3u-02 title «Sesión 2 · Del pedido al video con sonido»"
+   }
+  },
+  "paso": {
+   "titulo": "Tu primer video con IA, <em>paso a paso</em>",
+   "tag": "Paso a paso de la clase",
+   "segmentos": [
+    {
+     "id": "p01",
+     "escena": "portada",
+     "texto": "H3 UltraLite, sesión uno. Este es el paso a paso para crear tu primer video con inteligencia artificial en tu propia computadora.",
+     "lectura": "Paso a paso: tu primer video con IA en tu computadora.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p02",
+     "escena": "logra",
+     "texto": "Al terminar vas a poder revisar si tu equipo aguanta el modelo, instalar JM VideoGen, escribir un pedido claro, seguir cómo se arma el video y animar una foto. Son ocho pasos.",
+     "lectura": "Ocho pasos, de tu equipo a tu primer video.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p03",
+     "escena": "equipo",
+     "texto": "Paso uno: revisa tu equipo. Al abrir el instalador, JM VideoGen escanea tu computadora: memoria, tarjeta gráfica y espacio libre en el disco.",
+     "lectura": "Paso uno: revisa tu equipo. El instalador mide memoria, gráfica y disco.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p04",
+     "escena": "equipo",
+     "texto": "El profe recomendó dejar libres, como mínimo, unos veinticinco gigas, porque con menos se te puede colgar. Según lo que encuentre, te dice qué motores puedes usar.",
+     "lectura": "Deja libres unos veinticinco gigas, o se puede colgar.",
+     "lote": "_paso",
+     "fuente": "vtt 18"
+    },
+    {
+     "id": "p05",
+     "escena": "descarga",
+     "texto": "Paso dos: descarga el programa. Entra al repositorio público de JM VideoGen en GitHub y, en el botón Code, elige descargar el zip.",
+     "lectura": "Paso dos: en GitHub, botón Code, descarga el zip.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p06",
+     "escena": "descarga",
+     "texto": "Dentro hay una carpeta instalador. En Windows haces doble clic en el archivo punto bat; en Mac ejecutas el archivo punto command o pegas su comando en la terminal. Se abre una página donde marcas lo que quieres instalar.",
+     "lectura": "En Windows, doble clic al punto bat; en Mac, al punto command.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p07",
+     "escena": "agente",
+     "texto": "Paso tres: si prefieres que alguien lo instale por ti, usa un agente. En clase se usó DeepSeek Harness, un programa que descargas para Mac o Windows.",
+     "lectura": "Paso tres: un agente lo instala por ti, como DeepSeek Harness.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p08",
+     "escena": "agente",
+     "texto": "Abres una sesión nueva, le indicas dónde está el zip y le escribes: instala este programa en mi computadora, con todos sus prerrequisitos. Si te responde en inglés, pídele que conteste en español.",
+     "lectura": "Dile dónde está el zip: instala este programa en mi computadora.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p09",
+     "escena": "pedido",
+     "texto": "Paso cuatro: escribe tu pedido. Estos modelos entienden mejor el inglés, pero la aplicación traduce por ti, así que puedes escribirlo en español.",
+     "lectura": "Paso cuatro: escribe tu pedido. La app lo traduce al inglés.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p10",
+     "escena": "pedido",
+     "texto": "Sé bien específico: quién aparece, dónde está, qué hace, cómo es la luz y cómo se mueve la cámara. Lo que no digas, el modelo se lo inventa.",
+     "lectura": "Sé específico: sujeto, lugar, acción, luz y cámara.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p11",
+     "escena": "pedido",
+     "texto": "Elige el modo de calidad, que usa H3, y pulsa crear video.",
+     "lectura": "Elige el modo calidad y pulsa Crear video.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p12",
+     "escena": "pasos",
+     "texto": "Paso cinco: mira cómo se arma el video. No aparece de golpe: nace del ruido y se va ordenando paso a paso, y la aplicación te avisa cada vez que termina uno.",
+     "lectura": "Paso cinco: el video nace del ruido y se ordena por pasos.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p13",
+     "escena": "pasos",
+     "texto": "En este ejemplo fueron cuatro pasos, y el primero tardó un minuto con quince segundos. Ese primer paso es tu unidad de medida: con él calculas cuánto falta.",
+     "lectura": "Fueron cuatro pasos de un minuto con quince segundos.",
+     "lote": "_paso",
+     "fuente": "vtt 29-30; pantalla 30:40"
+    },
+    {
+     "id": "p14",
+     "escena": "cola",
+     "texto": "Paso seis: deja trabajando la cola. Cada pedido se pone en fila, así que puedes seguir creando ideas sin quedarte mirando la pantalla.",
+     "lectura": "Paso seis: cada pedido entra en cola, sin mirar la pantalla.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p15",
+     "escena": "cola",
+     "texto": "También puedes probar el modo rápido y comparar. En clase tardó cuatro minutos con veinticuatro segundos, casi tres minutos menos que el de alta calidad, y con el pedido corregido la pelota se mantuvo en la boca del perro.",
+     "lectura": "El modo rápido tardó cuatro minutos con veinticuatro, tres menos que calidad.",
+     "lote": "_paso",
+     "fuente": "vtt 57"
+    },
+    {
+     "id": "p16",
+     "escena": "ajustes",
+     "texto": "Paso siete: ajusta el clip. En el modo paso a paso eliges el tamaño, si el video es horizontal o vertical, y cuántos segundos dura.",
+     "lectura": "Paso siete: elige tamaño, formato y duración.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p17",
+     "escena": "ajustes",
+     "texto": "Fíjate en la variante: es la semilla. Con el mismo pedido y la misma variante consigues el mismo resultado; con otra variante, otro cachorro haciendo lo mismo. Si quieres que alguien lo repita igual, comparte tu variante.",
+     "lectura": "La variante es la semilla: guárdala para repetir el resultado.",
+     "lote": "_paso",
+     "fuente": "vtt 63"
+    },
+    {
+     "id": "p18",
+     "escena": "foto",
+     "texto": "Paso ocho: anima una foto. Adjunta tu imagen como referencia y pídele a un asistente un pedido que indique el movimiento y el sonido, sin distorsionar el dibujo.",
+     "lectura": "Paso ocho: adjunta tu foto y pide movimiento y sonido.",
+     "lote": "_paso"
+    },
+    {
+     "id": "p19",
+     "escena": "foto",
+     "texto": "Para animar fotos se usa el modo de calidad. Al terminar, tu imagen se mueve y suena: el audio todavía no es lo más fuerte del modelo, pero el movimiento se ve muy bien.",
+     "lectura": "Las fotos se animan en modo calidad. El movimiento se ve muy bien.",
+     "lote": "_paso",
+     "fuente": "vtt 69-71"
+    },
+    {
+     "id": "p20",
+     "escena": "cierre",
+     "texto": "Y listo: revisaste tu equipo, instalaste el programa, escribiste un pedido específico, seguiste el avance y animaste una foto. Pruébalo con tus propias ideas. En la sesión dos vemos cómo llegar del pedido al video con sonido.",
+     "lectura": "Pruébalo con tus ideas. Sesión dos: del pedido al video con sonido.",
+     "lote": "_paso"
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Lo que vas a lograr",
+     "lista": [
+      "Revisar si tu equipo aguanta el modelo",
+      "Instalar JM VideoGen, con ayuda de un agente si quieres",
+      "Escribir un pedido específico y seguir su avance",
+      "Ajustar tamaño, duración y variante",
+      "Animar una foto"
+     ]
+    },
+    "equipo": {
+     "paso": "Tu equipo",
+     "rotulo": "Revisa tu equipo",
+     "tomas": [
+      {
+       "de": "18:05",
+       "a": "18:44",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "descarga": {
+     "paso": "Descarga",
+     "rotulo": "Descarga e instala",
+     "tomas": [
+      {
+       "de": "19:32",
+       "a": "19:47",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "19:05",
+       "a": "19:25",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "agente": {
+     "paso": "Agente",
+     "rotulo": "Un agente lo instala por ti",
+     "tomas": [
+      {
+       "de": "32:00",
+       "a": "32:20",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "36:05",
+       "a": "36:45",
+       "recorte": [
+        720,
+        160,
+        820,
+        461
+       ]
+      }
+     ]
+    },
+    "pedido": {
+     "paso": "Pedido",
+     "rotulo": "Escribe tu pedido",
+     "tomas": [
+      {
+       "de": "28:22",
+       "a": "28:52",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "pasos": {
+     "paso": "Avance",
+     "rotulo": "Mira cómo se arma el video",
+     "tomas": [
+      {
+       "de": "29:10",
+       "a": "30:40",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "cola": {
+     "paso": "Cola",
+     "rotulo": "Cola y modo rápido",
+     "tomas": [
+      {
+       "de": "46:40",
+       "a": "47:10",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "57:28",
+       "a": "57:55",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "ajustes": {
+     "paso": "Ajustes",
+     "rotulo": "Tamaño, duración y variante",
+     "tomas": [
+      {
+       "de": "62:45",
+       "a": "63:45",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      }
+     ]
+    },
+    "foto": {
+     "paso": "Foto",
+     "rotulo": "Anima una foto",
+     "tomas": [
+      {
+       "de": "62:00",
+       "a": "62:35",
+       "recorte": [
+        128,
+        138,
+        1554,
+        874
+       ]
+      },
+      {
+       "de": "71:35",
+       "a": "71:55",
+       "recorte": [
+        660,
+        270,
+        430,
+        710
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que hiciste",
+    "puntos": [
+     "Revisaste tu equipo e instalaste JM VideoGen",
+     "Escribiste un pedido específico y seguiste su avance",
+     "Ajustaste el clip y animaste una foto"
+    ],
+    "etiqueta": "Siguiente",
+    "proxima": "Sesión 2",
+    "tema": "Del pedido al video con sonido",
+    "fuente": "lms h3u-02 title «Sesión 2 · Del pedido al video con sonido»"
+   }
+  }
+ }
+}

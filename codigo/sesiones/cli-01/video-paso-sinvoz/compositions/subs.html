@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #e08a5a; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #e08a5a30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #e08a5a18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:240px; top:118px; width:1440px; height:810px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.chip { left:190px; top:62px; height:auto; padding:10px 26px 10px 12px; border-radius:50px; background:rgba(8,11,18,.78); }
+.chip b { width:54px; height:54px; font-size:28px; }
+.chip span { font-size:30px; max-width:900px; white-space:nowrap; }
+.chip { left:264px; top:136px; }
+
+.sub { position:absolute; left:0; top:860px; width:1920px; height:190px; display:flex; align-items:flex-end; justify-content:center; text-align:center; }
+.sub span { font:600 62px/1.2 "Inter", sans-serif; color:#fff; padding:14px 40px 16px; border-radius:20px; background:rgba(8,11,18,.80); }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.070"><span>Claude CLI · paso a<br>paso de la sesión 1.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="5.920" data-duration="3.420"><span>Al terminar sabrás elegir<br>permisos y modelo, medir</span></div>
+<div id="sub2" class="clip sub ancho" data-start="9.360" data-duration="4.100"><span>contexto y costo, y pedir un<br>plan antes de tocar el código.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="13.480" data-duration="2.740"><span>Son ocho pasos.</span></div>
+<div id="sub4" class="clip sub" data-start="18.870" data-duration="5.400"><span>Paso 1: elige tus permisos. Solo<br>lectura, escritura en el espacio</span></div>
+<div id="sub5" class="clip sub" data-start="24.290" data-duration="4.210"><span>de trabajo o acceso total. Si<br>apruebas varias veces, Claude te</span></div>
+<div id="sub6" class="clip sub" data-start="28.520" data-duration="4.490"><span>ofrece guardar una regla.<br>Cuidado con el modo automático:</span></div>
+<div id="sub7" class="clip sub" data-start="33.030" data-duration="5.540"><span>ejecuta todo. Usa respaldos y el<br>nivel más bajo que te sirva.</span></div>
+<div id="sub8" class="clip sub" data-start="38.820" data-duration="5.680"><span>Paso 2: elige el modelo. Pide la<br>lista con su ventana y potencia.</span></div>
+<div id="sub9" class="clip sub" data-start="44.520" data-duration="3.890"><span>Haiku es rápido para buscar<br>archivos; Sonnet programa bien;</span></div>
+<div id="sub10" class="clip sub" data-start="48.430" data-duration="7.310"><span>Opus razona mejor,<br>pero cuesta más.</span></div>
+<div id="sub11" class="clip sub" data-start="55.760" data-duration="4.040"><span>No le pidas a Haiku<br>una tarea grande.</span></div>
+<div id="sub12" class="clip sub" data-start="60.050" data-duration="7.390"><span>Paso 3: mide el contexto. Con<br>claude -p pide que responda ok:</span></div>
+<div id="sub13" class="clip sub" data-start="67.460" data-duration="9.980"><span>4 tokens de salida,<br>pero entran unos 42 000.</span></div>
+<div id="sub14" class="clip sub" data-start="77.460" data-duration="6.160"><span>Un subagente no te ahorra<br>dinero: sus tokens se cobran.</span></div>
+<div id="sub15" class="clip sub" data-start="83.870" data-duration="9.800"><span>Paso 4: mide el costo. Con /cost<br>ves modelo, ingreso y costo</span></div>
+<div id="sub16" class="clip sub" data-start="93.690" data-duration="7.640"><span>total. En la clase, la sesión<br>llegó a $1,67.</span></div>
+<div id="sub17" class="clip sub" data-start="101.350" data-duration="3.029"><span>Un plugin muestra<br>cuánta cuota te queda.</span></div>
+<div id="sub18" class="clip sub" data-start="104.629" data-duration="3.400"><span>Paso 5: prepara el repositorio.</span></div>
+<div id="sub19" class="clip sub" data-start="108.049" data-duration="8.030"><span>Descarga botica-fefo y<br>descomprímelo.</span></div>
+<div id="sub20" class="clip sub" data-start="116.099" data-duration="5.270"><span>Haz git init y un primer commit.</span></div>
+<div id="sub21" class="clip sub" data-start="121.389" data-duration="4.840"><span>Corre npm test: 5<br>pruebas en verde.</span></div>
+<div id="sub22" class="clip sub" data-start="126.249" data-duration="1.600"><span>Es tu línea base.</span></div>
+<div id="sub23" class="clip sub" data-start="127.899" data-duration="5.019"><span>Reproduce el defecto con un<br>despacho simulado de</span></div>
+<div id="sub24" class="clip sub" data-start="132.938" data-duration="3.861"><span>paracetamol. Al pedir 30<br>unidades, salen 8 de un lote que</span></div>
+<div id="sub25" class="clip sub" data-start="136.819" data-duration="8.460"><span>vence hoy y 22 de uno de enero.</span></div>
+<div id="sub26" class="clip sub" data-start="145.529" data-duration="6.620"><span>Paso 6: abre Claude con claude<br>--permission-mode plan y confía</span></div>
+<div id="sub27" class="clip sub" data-start="152.169" data-duration="6.950"><span>en la carpeta. En modo plan no<br>se escribe nada en el proyecto.</span></div>
+<div id="sub28" class="clip sub ancho" data-start="159.369" data-duration="7.490"><span>Pega el pedido: sin abrir data<br>ni legacy, usa Grep y dime qué</span></div>
+<div id="sub29" class="clip sub ancho" data-start="166.879" data-duration="4.090"><span>reglas incumple el issue 42, con<br>archivo y línea.</span></div>
+<div id="sub30" class="clip sub" data-start="186.319" data-duration="5.720"><span>Paso 7: lee el plan. Dos reglas:<br>sale primero el que vence</span></div>
+<div id="sub31" class="clip sub" data-start="192.059" data-duration="5.260"><span>primero (las fechas eran texto)<br>y nada vencido ni por vencer</span></div>
+<div id="sub32" class="clip sub" data-start="197.339" data-duration="7.690"><span>hoy. Tú decides.</span></div>
+<div id="sub33" class="clip sub" data-start="205.279" data-duration="7.260"><span>Paso 8: /context desglosa 1<br>millón de tokens: skills, unos</span></div>
+<div id="sub34" class="clip sub" data-start="212.559" data-duration="5.000"><span>10 000; herramientas,<br>unos 22 000.</span></div>
+<div id="sub35" class="clip sub" data-start="217.579" data-duration="6.310"><span>El autocompactado puede<br>dispararse desde 400 000.</span></div>
+<div id="sub36" class="clip sub ancho" data-start="224.139" data-duration="5.590"><span>Recorrido: permisos, modelo,<br>contexto, costo, repositorio,</span></div>
+<div id="sub37" class="clip sub ancho" data-start="229.749" data-duration="4.865"><span>defecto, plan y ventana. Viernes<br>11 de diciembre, 2:00 p.</span></div>
+<div id="sub38" class="clip sub ancho" data-start="234.634" data-duration="5.605"><span>m.: repositorios complejos y<br>ahorro de tokens.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

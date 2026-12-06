@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #7aa2ff; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #7aa2ff30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #7aa2ff18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:240px; top:118px; width:1440px; height:810px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="4.420"><span>Paso a paso: cómo se armó en clase una<br>orquesta que reparte, mide y comprueba el</span></div>
+<div id="sub1" class="clip sub ancho" data-start="5.040" data-duration="4.100"><span>trabajo de sus agentes. DeepSeek, el<br>orquestador, sesión dos.</span></div>
+<div id="sub2" class="clip sub ancho" data-start="9.390" data-duration="2.380"><span>Al terminar vas a saber hacer tres cosas.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="11.790" data-duration="3.940"><span>Repartir el trabajo entre un modelo Pro y<br>uno Flash con un solo prompt.</span></div>
+<div id="sub4" class="clip sub ancho" data-start="15.750" data-duration="3.820"><span>Ver el identificador y el progreso de cada<br>agente en un monitor.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="19.590" data-duration="3.380"><span>Y comprobar el resultado<br>con evidencia, no con fe.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="22.990" data-duration="1.499"><span>Son siete pasos.</span></div>
+<div id="sub7" class="clip sub" data-start="24.739" data-duration="2.820"><span>Paso uno: reparte el<br>trabajo con un prompt.</span></div>
+<div id="sub8" class="clip sub" data-start="27.579" data-duration="4.000"><span>Abre tu agente en DeepSeek y pega el<br>pedido: un scraper en Python que lea</span></div>
+<div id="sub9" class="clip sub" data-start="31.599" data-duration="4.470"><span>cincuenta direcciones de prueba y extraiga<br>el título y el precio, y un monitor en</span></div>
+<div id="sub10" class="clip sub" data-start="36.089" data-duration="2.030"><span>HTML que se actualice solo.</span></div>
+<div id="sub11" class="clip sub" data-start="38.169" data-duration="4.760"><span>Lo importante está al final: lo sencillo<br>se delega a Flash, y lo difícil a Pro.</span></div>
+<div id="sub12" class="clip sub" data-start="42.949" data-duration="3.690"><span>Mira cómo el agente analiza el pedido,<br>decide a quién delegar y empieza a</span></div>
+<div id="sub13" class="clip sub" data-start="46.659" data-duration="1.520"><span>escribir los archivos.</span></div>
+<div id="sub14" class="clip sub" data-start="50.829" data-duration="4.300"><span>Paso dos: abre el monitor. Cuando el<br>scraper termina, el navegador muestra el</span></div>
+<div id="sub15" class="clip sub" data-start="55.149" data-duration="2.840"><span>progreso completo y las<br>líneas del registro.</span></div>
+<div id="sub16" class="clip sub" data-start="58.009" data-duration="3.960"><span>Para saber qué hizo cada agente, pide un<br>orquestador en un puerto local, con un</span></div>
+<div id="sub17" class="clip sub" data-start="61.989" data-duration="2.890"><span>botón que lance a Pro<br>y a un subagente Flash.</span></div>
+<div id="sub18" class="clip sub" data-start="64.929" data-duration="1.250"><span>Fíjate en los identificadores.</span></div>
+<div id="sub19" class="clip sub" data-start="66.199" data-duration="4.720"><span>La ejecución tiene el suyo, el trabajo en<br>segundo plano tiene otro y cada subagente</span></div>
+<div id="sub20" class="clip sub" data-start="70.939" data-duration="4.490"><span>también. Así sabes qué agente hizo qué, y<br>por qué lo que no se puede medir, no se</span></div>
+<div id="sub21" class="clip sub" data-start="75.449" data-duration="1.630"><span>puede mejorar.</span></div>
+<div id="sub22" class="clip sub" data-start="79.729" data-duration="2.880"><span>Paso tres: pide las salidas en español.</span></div>
+<div id="sub23" class="clip sub" data-start="82.629" data-duration="3.480"><span>Al principio todo salía en inglés y el<br>tablero no se entendía.</span></div>
+<div id="sub24" class="clip sub" data-start="86.129" data-duration="3.410"><span>Pide que los agentes y las tareas en<br>segundo plano respondan en español, y que</span></div>
+<div id="sub25" class="clip sub" data-start="89.559" data-duration="3.630"><span>puedas ver el reporte en Markdown y el<br>JSON de cada tarea.</span></div>
+<div id="sub26" class="clip sub" data-start="93.239" data-duration="3.800"><span>Pide también poder crear subagentes desde<br>la terminal y desde la web.</span></div>
+<div id="sub27" class="clip sub" data-start="97.059" data-duration="5.250"><span>El agente reúne tres mejoras: salidas en<br>español, un visor de informes dentro de la</span></div>
+<div id="sub28" class="clip sub" data-start="102.329" data-duration="3.450"><span>página y la creación de<br>tareas desde los dos lados.</span></div>
+<div id="sub29" class="clip sub" data-start="108.429" data-duration="3.720"><span>Paso cuatro: guarda el tablero<br>como skill o como plugin.</span></div>
+<div id="sub30" class="clip sub" data-start="112.169" data-duration="4.745"><span>El plugin genera un archivo exportable,<br>pero solo funciona dentro del entorno de</span></div>
+<div id="sub31" class="clip sub" data-start="116.934" data-duration="3.995"><span>DeepSeek. El skill es universal: lo puedes<br>llevar a otras herramientas.</span></div>
+<div id="sub32" class="clip sub" data-start="120.949" data-duration="1.820"><span>En clase se probó como skill.</span></div>
+<div id="sub33" class="clip sub" data-start="125.419" data-duration="2.980"><span>Paso cinco: crea un<br>subagente desde la web.</span></div>
+<div id="sub34" class="clip sub" data-start="128.419" data-duration="3.920"><span>En el monitor web pide un pipeline que<br>muestre el progreso por etapas.</span></div>
+<div id="sub35" class="clip sub" data-start="132.359" data-duration="4.700"><span>Si una tarea demora demasiado, se delega a<br>Pro y no pierdes nada del avance.</span></div>
+<div id="sub36" class="clip sub" data-start="137.109" data-duration="4.410"><span>Después crea un subagente con una tarea<br>concreta: agregar un botón para actualizar</span></div>
+<div id="sub37" class="clip sub" data-start="141.539" data-duration="4.880"><span>la página del monitor. La tarea aparece en<br>la lista y, al terminar, entrega un</span></div>
+<div id="sub38" class="clip sub" data-start="146.439" data-duration="1.400"><span>informe en Markdown.</span></div>
+<div id="sub39" class="clip sub" data-start="147.889" data-duration="4.440"><span>Lee el informe con calma. Avisa que no<br>hubo pruebas en el navegador y pide una</span></div>
+<div id="sub40" class="clip sub" data-start="152.349" data-duration="2.920"><span>verificación manual antes<br>de dar el parche por bueno.</span></div>
+<div id="sub41" class="clip sub" data-start="157.919" data-duration="2.740"><span>Paso seis: comprueba con evidencia.</span></div>
+<div id="sub42" class="clip sub" data-start="160.679" data-duration="3.600"><span>Pide que el subagente cree y edite un<br>archivo desde la terminal.</span></div>
+<div id="sub43" class="clip sub" data-start="164.299" data-duration="4.750"><span>Su informe tiene que decir que se comprobó<br>con cat que el archivo existe y con ls que</span></div>
+<div id="sub44" class="clip sub" data-start="169.069" data-duration="1.120"><span>aparece en la carpeta.</span></div>
+<div id="sub45" class="clip sub" data-start="170.239" data-duration="1.310"><span>Ahí está la línea del archivo.</span></div>
+<div id="sub46" class="clip sub" data-start="171.569" data-duration="2.300"><span>Eso es evidencia, no fe.</span></div>
+<div id="sub47" class="clip sub" data-start="176.519" data-duration="5.760"><span>Paso siete: pide un skill reutilizable que<br>arme el mismo tablero y delegue a los</span></div>
+<div id="sub48" class="clip sub" data-start="182.299" data-duration="3.340"><span>modelos que tengas disponibles,<br>de Ollama y de OpenRouter.</span></div>
+<div id="sub49" class="clip sub" data-start="185.659" data-duration="3.720"><span>El análisis lo hace Pro<br>y la ejecución, Flash.</span></div>
+<div id="sub50" class="clip sub" data-start="189.399" data-duration="5.070"><span>Si no defines roles, él arma el equipo: un<br>investigador, un programador y un</span></div>
+<div id="sub51" class="clip sub" data-start="194.489" data-duration="2.720"><span>especialista en seguridad.</span></div>
+<div id="sub52" class="clip sub" data-start="197.259" data-duration="4.040"><span>Al delegar, el cerebro decide las<br>variables: qué modelo programa, cuál</span></div>
+<div id="sub53" class="clip sub" data-start="201.319" data-duration="2.300"><span>audita y cuál busca archivos.</span></div>
+<div id="sub54" class="clip sub" data-start="203.639" data-duration="4.060"><span>Pero hay que saber delegar: si la tarea<br>cae en un modelo muy pequeño, se empieza a</span></div>
+<div id="sub55" class="clip sub" data-start="207.719" data-duration="1.060"><span>confundir.</span></div>
+<div id="sub56" class="clip sub ancho" data-start="211.429" data-duration="3.240"><span>Pruébalo tú. En la lección tienes el<br>prompt Mide y encadena.</span></div>
+<div id="sub57" class="clip sub ancho" data-start="214.689" data-duration="4.020"><span>Pídele a tu orquesta un flujo con pasos<br>que se repiten hasta pasar las pruebas, y</span></div>
+<div id="sub58" class="clip sub ancho" data-start="218.729" data-duration="3.340"><span>registra el tiempo, los tokens<br>y el costo de cada paso.</span></div>
+<div id="sub59" class="clip sub ancho" data-start="225.719" data-duration="5.420"><span>Y listo: repartiste el trabajo, mediste a<br>cada agente y comprobaste con evidencia.</span></div>
+<div id="sub60" class="clip sub ancho" data-start="231.159" data-duration="3.920"><span>Con esto termina el curso. Gracias por<br>orquestar con nosotros.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 240.729, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

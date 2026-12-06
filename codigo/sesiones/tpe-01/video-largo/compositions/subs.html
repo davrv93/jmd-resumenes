@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a524; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a52430, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a52418, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="2.580"><span>Taller de creación de<br>personajes, sesión uno.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="3.200" data-duration="5.160"><span>Este es el resumen de cinco minutos: cómo<br>idear un personaje con criterio antes de</span></div>
+<div id="sub2" class="clip sub ancho" data-start="8.380" data-duration="2.050"><span>pedirle nada a la IA.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="10.680" data-duration="5.100"><span>En esta sesión viste cuatro cosas: qué<br>hace memorable a un personaje, cómo elegir</span></div>
+<div id="sub4" class="clip sub ancho" data-start="15.800" data-duration="4.590"><span>su estilo y su paleta, cómo buscar<br>referencias, y cómo juntarlo todo en una</span></div>
+<div id="sub5" class="clip sub ancho" data-start="20.410" data-duration="1.140"><span>ficha.</span></div>
+<div id="sub6" class="clip sub" data-start="24.700" data-duration="4.690"><span>El taller tiene dos partes. Primero, el<br>diseño del personaje, con una artista</span></div>
+<div id="sub7" class="clip sub" data-start="29.410" data-duration="5.060"><span>visual invitada. Después, la parte<br>técnica: ese diseño pasa a modelos de</span></div>
+<div id="sub8" class="clip sub" data-start="34.490" data-duration="4.310"><span>difusión ligeros, como<br>AnimateDiff-Lightning y DreamShaper, que</span></div>
+<div id="sub9" class="clip sub" data-start="38.820" data-duration="2.470"><span>corren en tu propia computadora.</span></div>
+<div id="sub10" class="clip sub" data-start="43.940" data-duration="4.920"><span>La idea central: dirigir a la IA con<br>estrategia y no al azar.</span></div>
+<div id="sub11" class="clip sub" data-start="48.880" data-duration="4.090"><span>Si le das una imagen cualquiera y un<br>pedido suelto, te devuelve algo distinto</span></div>
+<div id="sub12" class="clip sub" data-start="52.990" data-duration="3.870"><span>de lo que tenías en mente, y pasas el rato<br>pidiendo cambios.</span></div>
+<div id="sub13" class="clip sub" data-start="56.880" data-duration="3.890"><span>Con una estrategia previa<br>ahorras vueltas y eres preciso.</span></div>
+<div id="sub14" class="clip sub" data-start="63.420" data-duration="2.800"><span>¿Qué hace único y<br>memorable a un personaje?</span></div>
+<div id="sub15" class="clip sub" data-start="66.240" data-duration="4.840"><span>Primera clave: las dicotomías, rasgos que<br>parecen contradictorios.</span></div>
+<div id="sub16" class="clip sub" data-start="71.100" data-duration="4.710"><span>Un insecto diminuto con toda la sabiduría<br>del mundo, o un cirujano escéptico que</span></div>
+<div id="sub17" class="clip sub" data-start="75.830" data-duration="2.430"><span>termina siendo un superhéroe.</span></div>
+<div id="sub18" class="clip sub ancho" data-start="78.510" data-duration="4.740"><span>Segunda clave: los matices de<br>personalidad, como una niña pequeña con un</span></div>
+<div id="sub19" class="clip sub ancho" data-start="83.270" data-duration="2.680"><span>pensamiento crítico muy afilado.</span></div>
+<div id="sub20" class="clip sub ancho" data-start="85.970" data-duration="5.550"><span>Y tercera: los detalles únicos, la misma<br>gorra y la misma mochila que te hacen</span></div>
+<div id="sub21" class="clip sub ancho" data-start="91.540" data-duration="2.820"><span>reconocer a un personaje de un vistazo.</span></div>
+<div id="sub22" class="clip sub" data-start="97.010" data-duration="3.790"><span>Los personajes, como las marcas, cambian<br>con el tiempo para hablarle a un público</span></div>
+<div id="sub23" class="clip sub" data-start="100.820" data-duration="5.190"><span>nuevo. Nada de lo que ves en un personaje<br>está ahí por casualidad: todo tiene un</span></div>
+<div id="sub24" class="clip sub" data-start="106.030" data-duration="1.080"><span>porqué.</span></div>
+<div id="sub25" class="clip sub ancho" data-start="107.360" data-duration="5.680"><span>Una idea para quedarse: en este taller tú<br>eres el director de arte, y la IA es tu</span></div>
+<div id="sub26" class="clip sub ancho" data-start="113.060" data-duration="4.930"><span>ilustrador. Le dices lo que ya definiste,<br>y ella lo dibuja.</span></div>
+<div id="sub27" class="clip sub" data-start="120.140" data-duration="5.940"><span>Después, el estilo gráfico. El cómic, con<br>colores vibrantes, líneas como de tinta y</span></div>
+<div id="sub28" class="clip sub" data-start="126.100" data-duration="2.840"><span>esos puntitos que imitan<br>la impresión antigua.</span></div>
+<div id="sub29" class="clip sub" data-start="128.960" data-duration="4.480"><span>El anime, con ojos grandes y una nariz y<br>unos labios dibujados de otra forma.</span></div>
+<div id="sub30" class="clip sub" data-start="133.460" data-duration="1.990"><span>Y el realista.</span></div>
+<div id="sub31" class="clip sub" data-start="135.700" data-duration="4.800"><span>Luego, la paleta de color:<br>cálida, fría o neutra.</span></div>
+<div id="sub32" class="clip sub" data-start="140.520" data-duration="3.100"><span>No es un proceso lógico, es sensorial.</span></div>
+<div id="sub33" class="clip sub" data-start="143.640" data-duration="4.150"><span>Al elegirla, decides qué va a sentir la<br>persona que vea a tu personaje.</span></div>
+<div id="sub34" class="clip sub" data-start="150.440" data-duration="4.120"><span>Último concepto: todo personaje<br>vive en un universo visual.</span></div>
+<div id="sub35" class="clip sub" data-start="154.580" data-duration="3.510"><span>Los personajes de una misma serie<br>comparten la forma de los ojos, de la</span></div>
+<div id="sub36" class="clip sub" data-start="158.110" data-duration="4.160"><span>nariz, el trazo. Por eso sientes que<br>pertenecen a ese mundo.</span></div>
+<div id="sub37" class="clip sub" data-start="162.520" data-duration="4.680"><span>Manos a la obra. Abre una presentación en<br>PowerPoint o en Google Slides, y entra a</span></div>
+<div id="sub38" class="clip sub" data-start="167.220" data-duration="5.500"><span>Pinterest. Todo nace de referencias: hasta<br>Van Gogh pintaba lo que veía en el campo.</span></div>
+<div id="sub39" class="clip sub" data-start="172.740" data-duration="3.620"><span>Tu cerebro junta lo que ya viste; aquí lo<br>haces a propósito.</span></div>
+<div id="sub40" class="clip sub" data-start="179.010" data-duration="2.960"><span>La ficha del personaje<br>va en una sola lámina.</span></div>
+<div id="sub41" class="clip sub" data-start="181.990" data-duration="2.780"><span>Elige dos elementos que<br>no tengan nada que ver.</span></div>
+<div id="sub42" class="clip sub" data-start="184.790" data-duration="4.300"><span>En el ejemplo de la clase, un gallito de<br>las rocas y un ninja.</span></div>
+<div id="sub43" class="clip sub" data-start="189.110" data-duration="5.850"><span>Pon la imagen de cada uno, el estilo de<br>dibujo, en este caso anime, y la paleta.</span></div>
+<div id="sub44" class="clip sub" data-start="195.210" data-duration="5.310"><span>Y abajo, las características que la IA<br>siempre debe respetar: una personalidad</span></div>
+<div id="sub45" class="clip sub" data-start="200.540" data-duration="5.030"><span>tierna y letal a la vez, la mirada<br>profunda, una cicatriz cerca del ojo</span></div>
+<div id="sub46" class="clip sub" data-start="205.590" data-duration="4.460"><span>izquierdo y una estrella ninja<br>amarrada a la pata derecha.</span></div>
+<div id="sub47" class="clip sub" data-start="210.070" data-duration="3.070"><span>Así nada queda abierto a la<br>interpretación.</span></div>
+<div id="sub48" class="clip sub ancho" data-start="215.790" data-duration="4.760"><span>En clase salieron ideas como estas: un<br>lápiz con ojos y boca que se mueve como</span></div>
+<div id="sub49" class="clip sub ancho" data-start="220.570" data-duration="4.870"><span>persona, un perro que hace barras en una<br>playa de Brasil, una paloma que come</span></div>
+<div id="sub50" class="clip sub ancho" data-start="225.460" data-duration="4.660"><span>palomitas de maíz, o un lagarto con<br>armadura al estilo anime.</span></div>
+<div id="sub51" class="clip sub ancho" data-start="230.170" data-duration="4.610"><span>Y si tu personaje vive en un lugar<br>concreto, agrega a la ficha una imagen de</span></div>
+<div id="sub52" class="clip sub ancho" data-start="234.800" data-duration="1.350"><span>ese escenario.</span></div>
+<div id="sub53" class="clip sub ancho" data-start="238.800" data-duration="2.200"><span>Pruébalo tú antes de la sesión dos.</span></div>
+<div id="sub54" class="clip sub ancho" data-start="241.020" data-duration="4.840"><span>Elige dos elementos que no tengan<br>relación, busca sus referencias en</span></div>
+<div id="sub55" class="clip sub ancho" data-start="245.880" data-duration="1.940"><span>Pinterest y pégalas en una lámina.</span></div>
+<div id="sub56" class="clip sub ancho" data-start="247.840" data-duration="4.930"><span>Define el estilo, la paleta y los<br>detalles, y expórtala en PDF.</span></div>
+<div id="sub57" class="clip sub ancho" data-start="255.920" data-duration="6.120"><span>Te llevas tres ideas: estrategia antes de<br>generar, criterio humano para dirigir a la</span></div>
+<div id="sub58" class="clip sub ancho" data-start="262.060" data-duration="3.940"><span>IA, y una ficha clara<br>que la IA debe respetar.</span></div>
+<div id="sub59" class="clip sub ancho" data-start="266.020" data-duration="3.510"><span>Siguiente sesión: tu<br>personaje en un modelo de IA.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 274.180, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

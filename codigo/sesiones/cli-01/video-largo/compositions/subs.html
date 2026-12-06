@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #e08a5a; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #e08a5a30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #e08a5a18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="4.020"><span>Claude CLI, ingeniería de software<br>agéntica, sesión uno.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="4.640" data-duration="4.280"><span>Este es el resumen de cinco minutos:<br>contexto, permisos, costos y un plan sobre</span></div>
+<div id="sub2" class="clip sub ancho" data-start="8.940" data-duration="1.810"><span>un repositorio real.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="11.000" data-duration="1.900"><span>En esta sesión viste cuatro cosas.</span></div>
+<div id="sub4" class="clip sub ancho" data-start="12.920" data-duration="2.580"><span>Primero, por qué el<br>contexto es un presupuesto.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="15.520" data-duration="3.260"><span>Segundo, cómo elegir permisos sin<br>arriesgar tu trabajo.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="18.800" data-duration="2.100"><span>Tercero, cómo medir lo que gastas.</span></div>
+<div id="sub7" class="clip sub ancho" data-start="20.920" data-duration="3.600"><span>Y cuarto, cómo pedirle a Claude un plan<br>antes de tocar el código.</span></div>
+<div id="sub8" class="clip sub" data-start="28.170" data-duration="5.290"><span>Empecemos por el contexto. Con claude<br>guion p le pedimos una sola palabra, «ok»:</span></div>
+<div id="sub9" class="clip sub" data-start="33.480" data-duration="4.590"><span>la respuesta son cuatro tokens, pero<br>entran unos cuarenta y dos mil, porque el</span></div>
+<div id="sub10" class="clip sub" data-start="38.090" data-duration="3.980"><span>prompt del sistema, las herramientas y la<br>memoria viajan en cada turno.</span></div>
+<div id="sub11" class="clip sub" data-start="42.090" data-duration="2.550"><span>La caché los abarata, pero ocupan ventana.</span></div>
+<div id="sub12" class="clip sub" data-start="44.690" data-duration="2.840"><span>Y hay un mito: que los subagentes te<br>ahorran dinero.</span></div>
+<div id="sub13" class="clip sub" data-start="47.550" data-duration="4.360"><span>Un subagente gasta su propia ventana, no<br>la tuya: protege tu conversación, pero sus</span></div>
+<div id="sub14" class="clip sub" data-start="51.930" data-duration="1.440"><span>tokens sí se cobran.</span></div>
+<div id="sub15" class="clip sub ancho" data-start="56.520" data-duration="3.920"><span>Como dijo el profe: cuando hablamos de<br>contexto, es un presupuesto.</span></div>
+<div id="sub16" class="clip sub" data-start="64.590" data-duration="5.120"><span>Segundo, los permisos. Puedes elegir entre<br>solo lectura, escritura en el espacio de</span></div>
+<div id="sub17" class="clip sub" data-start="69.730" data-duration="5.160"><span>trabajo o acceso total. Las reglas se<br>evalúan en orden: primero negar, luego</span></div>
+<div id="sub18" class="clip sub" data-start="74.910" data-duration="3.040"><span>preguntar y al final permitir.</span></div>
+<div id="sub19" class="clip sub" data-start="77.970" data-duration="3.420"><span>Y si apruebas una acción varias veces,<br>Claude te ofrece agregar una regla para</span></div>
+<div id="sub20" class="clip sub" data-start="81.410" data-duration="1.990"><span>que no te siga preguntando.</span></div>
+<div id="sub21" class="clip sub" data-start="86.550" data-duration="2.520"><span>La lección más cara le pasó al profe.</span></div>
+<div id="sub22" class="clip sub" data-start="89.090" data-duration="3.640"><span>Pidió liberar espacio en su Mac, con el<br>agente en modo automático.</span></div>
+<div id="sub23" class="clip sub" data-start="92.750" data-duration="4.290"><span>Borró una carpeta que era la única copia<br>de un experimento, con un comando que no</span></div>
+<div id="sub24" class="clip sub" data-start="97.060" data-duration="4.200"><span>pasa por la papelera. Y por un error en su<br>respaldo, se llevó también otras carpetas</span></div>
+<div id="sub25" class="clip sub" data-start="101.280" data-duration="1.830"><span>con modelos propios.</span></div>
+<div id="sub26" class="clip sub ancho" data-start="105.760" data-duration="4.220"><span>Y lo resumió así: aprendí que darle<br>demasiados permisos también es un poco</span></div>
+<div id="sub27" class="clip sub ancho" data-start="110.000" data-duration="1.090"><span>peligroso.</span></div>
+<div id="sub28" class="clip sub" data-start="115.240" data-duration="2.740"><span>Tercero, el modelo<br>correcto para cada tarea.</span></div>
+<div id="sub29" class="clip sub" data-start="118.000" data-duration="3.020"><span>Haiku es el más rápido y<br>sirve para buscar archivos.</span></div>
+<div id="sub30" class="clip sub" data-start="121.040" data-duration="4.560"><span>Usar Opus o Sonnet solo para buscar sale<br>muchísimo más caro.</span></div>
+<div id="sub31" class="clip sub" data-start="125.620" data-duration="4.420"><span>Pero tampoco le pidas a Haiku que<br>construya un facturador completo: para eso</span></div>
+<div id="sub32" class="clip sub" data-start="130.060" data-duration="2.010"><span>están los modelos más potentes.</span></div>
+<div id="sub33" class="clip sub" data-start="132.120" data-duration="3.700"><span>El CLI se maneja con comandos<br>que empiezan con una barra.</span></div>
+<div id="sub34" class="clip sub" data-start="135.840" data-duration="5.020"><span>Clear limpia la conversación y compact la<br>resume para liberar contexto.</span></div>
+<div id="sub35" class="clip sub" data-start="140.880" data-duration="4.150"><span>Y si cambias de carpeta, las herramientas<br>disponibles también cambian: trabaja</span></div>
+<div id="sub36" class="clip sub" data-start="145.050" data-duration="2.440"><span>dentro del proyecto, no desde afuera.</span></div>
+<div id="sub37" class="clip sub" data-start="150.140" data-duration="4.910"><span>Cuarto, medir el costo. El comando cost<br>muestra las métricas de la sesión: la de</span></div>
+<div id="sub38" class="clip sub" data-start="155.070" data-duration="2.990"><span>prueba de la clase llegó a un dólar con<br>sesenta y siete.</span></div>
+<div id="sub39" class="clip sub" data-start="158.080" data-duration="4.280"><span>Por eso conviene medir, y hay un plugin<br>que te muestra cuánta cuota te queda.</span></div>
+<div id="sub40" class="clip sub" data-start="165.010" data-duration="4.420"><span>Para el laboratorio usamos botica-fefo, un<br>repositorio de práctica.</span></div>
+<div id="sub41" class="clip sub" data-start="169.450" data-duration="6.260"><span>Haces git init y un primer commit, y<br>corres npm test: cinco pruebas en verde.</span></div>
+<div id="sub42" class="clip sub" data-start="175.730" data-duration="3.940"><span>El despacho simulado de paracetamol<br>muestra el defecto: saca ocho unidades de</span></div>
+<div id="sub43" class="clip sub" data-start="179.690" data-duration="3.780"><span>un lote que vence hoy y veintidós de uno<br>que vence en enero.</span></div>
+<div id="sub44" class="clip sub" data-start="186.120" data-duration="4.960"><span>Y llegamos al modo plan. Abres Claude con<br>permission-mode plan y en ese modo no se</span></div>
+<div id="sub45" class="clip sub" data-start="191.100" data-duration="1.860"><span>escribe nada en el proyecto.</span></div>
+<div id="sub46" class="clip sub" data-start="192.980" data-duration="4.620"><span>Le das una búsqueda dirigida, sin abrir<br>data ni legacy: usa Grep, lee solo esos</span></div>
+<div id="sub47" class="clip sub" data-start="197.620" data-duration="2.450"><span>archivos y entrega un plan.</span></div>
+<div id="sub48" class="clip sub ancho" data-start="202.220" data-duration="1.160"><span>El pedido fue este.</span></div>
+<div id="sub49" class="clip sub" data-start="218.730" data-duration="2.400"><span>El plan encontró dos reglas incumplidas.</span></div>
+<div id="sub50" class="clip sub" data-start="221.150" data-duration="3.450"><span>La primera: el que primero vence debe<br>salir primero, pero las fechas se</span></div>
+<div id="sub51" class="clip sub" data-start="224.620" data-duration="3.390"><span>ordenaban como texto y por<br>eso se invertía el orden.</span></div>
+<div id="sub52" class="clip sub" data-start="228.030" data-duration="3.660"><span>La segunda: no se despacha<br>nada vencido ni por vencer hoy.</span></div>
+<div id="sub53" class="clip sub" data-start="231.710" data-duration="2.400"><span>Todo con archivo y línea, sin tocar nada.</span></div>
+<div id="sub54" class="clip sub" data-start="236.760" data-duration="4.120"><span>Para cerrar, el comando context desglosa<br>la ventana de un millón de tokens.</span></div>
+<div id="sub55" class="clip sub" data-start="240.900" data-duration="4.110"><span>Solo las skills ocupan unos diez mil y las<br>herramientas unos veintidós mil, sin que</span></div>
+<div id="sub56" class="clip sub" data-start="245.030" data-duration="3.927"><span>hayas escrito nada. Y el autocompactado<br>puede dispararse desde los cuatrocientos</span></div>
+<div id="sub57" class="clip sub" data-start="248.977" data-duration="1.573"><span>mil tokens.</span></div>
+<div id="sub58" class="clip sub ancho" data-start="253.200" data-duration="6.120"><span>Pruébalo tú: descarga botica-fefo desde la<br>lección, haz git init, corre npm test y</span></div>
+<div id="sub59" class="clip sub ancho" data-start="259.340" data-duration="2.970"><span>abre Claude en modo plan<br>con el pedido de arriba.</span></div>
+<div id="sub60" class="clip sub ancho" data-start="266.960" data-duration="3.920"><span>Para cerrar: el contexto es un<br>presupuesto, los permisos y los respaldos</span></div>
+<div id="sub61" class="clip sub ancho" data-start="270.900" data-duration="3.900"><span>te protegen, y el modo plan te deja<br>revisar antes de ejecutar.</span></div>
+<div id="sub62" class="clip sub ancho" data-start="274.820" data-duration="3.630"><span>El viernes once de diciembre, a las dos de<br>la tarde, seguimos con repositorios</span></div>
+<div id="sub63" class="clip sub ancho" data-start="278.470" data-duration="4.070"><span>complejos, contexto, automatización y<br>ahorro de tokens.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 289.190, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

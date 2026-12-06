@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #5ec8a6; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #5ec8a630, transparent 62%), radial-gradient(900px 700px at 8% 100%, #5ec8a618, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="4.220"><span>Tienda web con facturación electrónica,<br>sesión uno: lo primero que necesitas para</span></div>
+<div id="sub1" class="clip sub ancho" data-start="4.840" data-duration="1.240"><span>facturar.</span></div>
+<div id="sub2" class="clip sub" data-start="6.330" data-duration="3.970"><span>Para emitir comprobantes, todo empieza en<br>SUNAT, con un usuario secundario de tu</span></div>
+<div id="sub3" class="clip sub" data-start="10.320" data-duration="4.250"><span>clave SOL. A ese usuario le marcas los<br>permisos de envío por servicio web, de</span></div>
+<div id="sub4" class="clip sub" data-start="14.590" data-duration="4.810"><span>consulta y de guía de remisión, y tardan<br>hasta día y medio en activarse.</span></div>
+<div id="sub5" class="clip sub" data-start="22.550" data-duration="2.380"><span>Para probar no necesitas<br>un negocio formal.</span></div>
+<div id="sub6" class="clip sub" data-start="24.950" data-duration="3.970"><span>El entorno beta de SUNAT trae un usuario<br>de demostración, y con él puedes armar</span></div>
+<div id="sub7" class="clip sub" data-start="28.940" data-duration="3.038"><span>toda la arquitectura<br>sin usar datos reales.</span></div>
+<div id="sub8" class="clip sub" data-start="35.128" data-duration="3.160"><span>El facturador de muestra está<br>hecho en Go y es público.</span></div>
+<div id="sub9" class="clip sub" data-start="38.308" data-duration="4.900"><span>Lo clonas del repositorio y le pides a tu<br>agente: tengo un proyecto Go en esta ruta,</span></div>
+<div id="sub10" class="clip sub" data-start="43.228" data-duration="1.570"><span>por favor, levántalo.</span></div>
+<div id="sub11" class="clip sub ancho" data-start="47.948" data-duration="4.160"><span>El martes ocho de diciembre, a las siete y<br>cuarenta y cinco de la noche, seguimos con</span></div>
+<div id="sub12" class="clip sub ancho" data-start="52.128" data-duration="2.430"><span>facturación, cuentas y reportes.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 59.208, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

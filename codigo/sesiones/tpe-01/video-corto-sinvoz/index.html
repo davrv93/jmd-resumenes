@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Taller de Creación de Imágenes y Entrenamiento de Modelos · Sesión 1 · Crea tu personaje · corto · sin voz</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; }
+      #base { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 80% 0%, #f5a52422, transparent 60%), #0b0f17; }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="58.200" data-width="1920" data-height="1080">
+      <div id="base"></div>
+      <div id="portada" data-composition-id="portada" data-composition-src="compositions/portada.html" data-start="0.000" data-duration="5.900" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="memorable" data-composition-id="memorable" data-composition-src="compositions/memorable.html" data-start="5.900" data-duration="13.050" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="estilo" data-composition-id="estilo" data-composition-src="compositions/estilo.html" data-start="18.950" data-duration="9.030" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ficha" data-composition-id="ficha" data-composition-src="compositions/ficha.html" data-start="27.980" data-duration="14.220" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ejemplo" data-composition-id="ejemplo" data-composition-src="compositions/ejemplo.html" data-start="42.200" data-duration="7.710" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="49.910" data-duration="8.290" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="58.200" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="58.200" data-track-index="4" data-volume="0.9"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,653 @@
+{
+  "id": "tpe-01",
+  "leccion": "tpe-01",
+  "curso": "Taller de Creación de Imágenes y Entrenamiento de Modelos",
+  "sesion": "Sesión 1 · Crea tu personaje",
+  "fecha": "miércoles 2 de diciembre de 2026",
+  "acento": "#f5a524",
+  "pronuncia": [
+    "Pinterest",
+    "Google Slides",
+    "PowerPoint",
+    "AnimateDiff-Lightning",
+    "DreamShaper",
+    "anime"
+  ],
+  "zoom": "h3u-02.mp4",
+  "videos": {
+    "corto": {
+      "titulo": "Crea tu <em>personaje</em>",
+      "tag": "Resumen en 1 minuto",
+      "segmentos": [
+        {
+          "id": "c01",
+          "escena": "portada",
+          "texto": "Taller de creación de personajes, sesión uno: la ideación de tu personaje.",
+          "lectura": "Taller de personajes, sesión uno."
+        },
+        {
+          "id": "c02",
+          "escena": "memorable",
+          "texto": "Una artista visual invitada abrió con una pregunta: ¿qué hace único y memorable a un personaje? Tres claves: dicotomías, matices de personalidad y detalles únicos.",
+          "lectura": "Qué hace memorable a un personaje: dicotomías, matices y detalles únicos.",
+          "lote": "_fix-superheroe"
+        },
+        {
+          "id": "c03",
+          "escena": "estilo",
+          "texto": "Luego vinieron las decisiones visuales: un estilo gráfico, cómic, anime o realista, y una paleta cálida, fría o neutra.",
+          "lectura": "Estilo: cómic, anime o realista. Paleta: cálida, fría o neutra."
+        },
+        {
+          "id": "c04",
+          "escena": "ficha",
+          "texto": "Todo nace de referencias. Con Pinterest y una presentación, cada alumno armó la ficha de su personaje: dos elementos que no tienen nada que ver, el estilo, la paleta y los detalles que la IA debe respetar.",
+          "lectura": "Todo nace de referencias: arma la ficha de tu personaje."
+        },
+        {
+          "id": "c05",
+          "escena": "ejemplo",
+          "texto": "El ejemplo de la clase fue un gallito de las rocas ninja, con mirada profunda y una cicatriz cerca del ojo izquierdo.",
+          "lectura": "Ejemplo: un gallito de las rocas ninja."
+        },
+        {
+          "id": "c06",
+          "escena": "cierre",
+          "texto": "Siguiente sesión: tu personaje en un modelo de IA.",
+          "lectura": "Siguiente: tu personaje en un modelo de IA."
+        },
+        {
+          "id": "c06b",
+          "escena": "cierre",
+          "dur": 1.5
+        }
+      ],
+      "escenas": {
+        "portada": {
+          "min": 4
+        },
+        "memorable": {
+          "rotulo": "Qué hace memorable a un personaje",
+          "tomas": [
+            {
+              "de": "22:30",
+              "a": "23:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "32:30",
+              "a": "33:10",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "estilo": {
+          "rotulo": "Estilo gráfico y paleta de color",
+          "tomas": [
+            {
+              "de": "44:15",
+              "a": "44:50",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "50:00",
+              "a": "50:40",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "ficha": {
+          "rotulo": "Todo nace de referencias",
+          "tomas": [
+            {
+              "de": "55:30",
+              "a": "56:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "57:00",
+              "a": "57:40",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "ejemplo": {
+          "rotulo": "Gallito de las rocas ninja",
+          "tomas": [
+            {
+              "de": "64:30",
+              "a": "65:10",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        }
+      },
+      "cierre": {
+        "titulo": "En esta sesión",
+        "puntos": [
+          "Qué hace memorable a un personaje",
+          "Estilo gráfico y paleta de color",
+          "La ficha de tu personaje"
+        ],
+        "etiqueta": "Siguiente sesión",
+        "proxima": "Martes 8 de diciembre · 8:30 p. m.",
+        "tema": "Tu personaje en un modelo de IA",
+        "fuente": "lms tpe-02 starts_at 2026-12-08T20:30:00-05:00"
+      }
+    },
+    "largo": {
+      "titulo": "Crea tu <em>personaje</em>",
+      "tag": "Resumen en 5 minutos",
+      "segmentos": [
+        {
+          "id": "l01",
+          "escena": "portada",
+          "texto": "Taller de creación de personajes, sesión uno. Este es el resumen de cinco minutos: cómo idear un personaje con criterio antes de pedirle nada a la IA.",
+          "lectura": "Taller de personajes, sesión uno: resumen en cinco minutos."
+        },
+        {
+          "id": "l02",
+          "escena": "logra",
+          "texto": "En esta sesión viste cuatro cosas: qué hace memorable a un personaje, cómo elegir su estilo y su paleta, cómo buscar referencias, y cómo juntarlo todo en una ficha.",
+          "lectura": "Memorable, estilo y paleta, referencias y ficha."
+        },
+        {
+          "id": "l02b",
+          "escena": "logra",
+          "dur": 2.5
+        },
+        {
+          "id": "l03",
+          "escena": "plan",
+          "texto": "El taller tiene dos partes. Primero, el diseño del personaje, con una artista visual invitada. Después, la parte técnica: ese diseño pasa a modelos de difusión ligeros, como AnimateDiff-Lightning y DreamShaper, que corren en tu propia computadora.",
+          "voz": "El taller tiene dos partes. Primero, el diseño del personaje, con una artista visual invitada. Después, la parte técnica: ese diseño pasa a modelos de difusión ligeros, como AnimateDiff Lightning y DreamShaper, que corren en tu propia computadora.",
+          "lectura": "Primero el diseño; después, modelos de difusión en tu PC.",
+          "lote": "_fix-superheroe"
+        },
+        {
+          "id": "l03b",
+          "escena": "plan",
+          "dur": 2.0
+        },
+        {
+          "id": "l04",
+          "escena": "azar",
+          "texto": "La idea central: dirigir a la IA con estrategia y no al azar. Si le das una imagen cualquiera y un pedido suelto, te devuelve algo distinto de lo que tenías en mente, y pasas el rato pidiendo cambios. Con una estrategia previa ahorras vueltas y eres preciso.",
+          "lectura": "Dirige a la IA con estrategia, no al azar: ahorras vueltas."
+        },
+        {
+          "id": "l04b",
+          "escena": "azar",
+          "dur": 2.0
+        },
+        {
+          "id": "l05",
+          "escena": "pregunta",
+          "texto": "¿Qué hace único y memorable a un personaje? Primera clave: las dicotomías, rasgos que parecen contradictorios. Un insecto diminuto con toda la sabiduría del mundo, o un cirujano escéptico que termina siendo un superhéroe.",
+          "lectura": "Uno: dicotomías, rasgos que parecen contradictorios.",
+          "lote": "_fix-superheroe"
+        },
+        {
+          "id": "l06",
+          "escena": "claves",
+          "texto": "Segunda clave: los matices de personalidad, como una niña pequeña con un pensamiento crítico muy afilado. Y tercera: los detalles únicos, la misma gorra y la misma mochila que te hacen reconocer a un personaje de un vistazo.",
+          "lectura": "Dos: matices de personalidad. Tres: detalles únicos."
+        },
+        {
+          "id": "l06b",
+          "escena": "claves",
+          "dur": 2.0
+        },
+        {
+          "id": "l07",
+          "escena": "marcas",
+          "texto": "Los personajes, como las marcas, cambian con el tiempo para hablarle a un público nuevo. Nada de lo que ves en un personaje está ahí por casualidad: todo tiene un porqué.",
+          "lectura": "Personajes y marcas cambian para hablarle a un público nuevo."
+        },
+        {
+          "id": "l08",
+          "escena": "cita",
+          "texto": "Una idea para quedarse: en este taller tú eres el director de arte, y la IA es tu ilustrador. Le dices lo que ya definiste, y ella lo dibuja.",
+          "lectura": "Tú eres el director de arte; la IA, tu ilustrador."
+        },
+        {
+          "id": "l08b",
+          "escena": "cita",
+          "dur": 1.5
+        },
+        {
+          "id": "l09",
+          "escena": "estilo",
+          "texto": "Después, el estilo gráfico. El cómic, con colores vibrantes, líneas como de tinta y esos puntitos que imitan la impresión antigua. El anime, con ojos grandes y una nariz y unos labios dibujados de otra forma. Y el realista.",
+          "lectura": "Cómic: tinta y color vibrante. Anime: ojos grandes. Y realista."
+        },
+        {
+          "id": "l10",
+          "escena": "paleta",
+          "texto": "Luego, la paleta de color: cálida, fría o neutra. No es un proceso lógico, es sensorial. Al elegirla, decides qué va a sentir la persona que vea a tu personaje.",
+          "lectura": "Paleta cálida, fría o neutra: decides qué se siente."
+        },
+        {
+          "id": "l10b",
+          "escena": "paleta",
+          "dur": 2.0
+        },
+        {
+          "id": "l11",
+          "escena": "universo",
+          "texto": "Último concepto: todo personaje vive en un universo visual. Los personajes de una misma serie comparten la forma de los ojos, de la nariz, el trazo. Por eso sientes que pertenecen a ese mundo.",
+          "lectura": "Universo visual: ojos, nariz y trazo en común."
+        },
+        {
+          "id": "l12",
+          "escena": "referencias",
+          "texto": "Manos a la obra. Abre una presentación en PowerPoint o en Google Slides, y entra a Pinterest. Todo nace de referencias: hasta Van Gogh pintaba lo que veía en el campo. Tu cerebro junta lo que ya viste; aquí lo haces a propósito.",
+          "lectura": "PowerPoint o Google Slides, y Pinterest para las referencias."
+        },
+        {
+          "id": "l12b",
+          "escena": "referencias",
+          "dur": 2.0
+        },
+        {
+          "id": "l13",
+          "escena": "ficha",
+          "texto": "La ficha del personaje va en una sola lámina. Elige dos elementos que no tengan nada que ver. En el ejemplo de la clase, un gallito de las rocas y un ninja. Pon la imagen de cada uno, el estilo de dibujo, en este caso anime, y la paleta.",
+          "lectura": "Una lámina: dos elementos sin relación, estilo y paleta."
+        },
+        {
+          "id": "l14",
+          "escena": "detalles",
+          "texto": "Y abajo, las características que la IA siempre debe respetar: una personalidad tierna y letal a la vez, la mirada profunda, una cicatriz cerca del ojo izquierdo y una estrella ninja amarrada a la pata derecha. Así nada queda abierto a la interpretación.",
+          "lectura": "Detalles fijos: tierno y letal, cicatriz, estrella ninja."
+        },
+        {
+          "id": "l14b",
+          "escena": "detalles",
+          "dur": 2.0
+        },
+        {
+          "id": "l15",
+          "escena": "ideas",
+          "texto": "En clase salieron ideas como estas: un lápiz con ojos y boca que se mueve como persona, un perro que hace barras en una playa de Brasil, una paloma que come palomitas de maíz, o un lagarto con armadura al estilo anime.",
+          "lectura": "Ideas: un lápiz con ojos, un perro en la playa, una paloma."
+        },
+        {
+          "id": "l16",
+          "escena": "ideas",
+          "texto": "Y si tu personaje vive en un lugar concreto, agrega a la ficha una imagen de ese escenario.",
+          "lectura": "Agrega una imagen del escenario si hace falta."
+        },
+        {
+          "id": "l16b",
+          "escena": "ideas",
+          "dur": 2.0
+        },
+        {
+          "id": "l17",
+          "escena": "pruebalo",
+          "texto": "Pruébalo tú antes de la sesión dos. Elige dos elementos que no tengan relación, busca sus referencias en Pinterest y pégalas en una lámina. Define el estilo, la paleta y los detalles, y expórtala en PDF.",
+          "lectura": "Tu ficha: dos elementos, referencias, estilo, paleta y PDF."
+        },
+        {
+          "id": "l17b",
+          "escena": "pruebalo",
+          "dur": 2.5
+        },
+        {
+          "id": "l18",
+          "escena": "cierre",
+          "texto": "Te llevas tres ideas: estrategia antes de generar, criterio humano para dirigir a la IA, y una ficha clara que la IA debe respetar. Siguiente sesión: tu personaje en un modelo de IA.",
+          "lectura": "Estrategia, criterio humano y una ficha clara."
+        },
+        {
+          "id": "l18b",
+          "escena": "cierre",
+          "dur": 2.0
+        }
+      ],
+      "escenas": {
+        "portada": {
+          "min": 4
+        },
+        "logra": {
+          "rotulo": "Qué vas a lograr",
+          "lista": [
+            "Saber qué hace memorable a un personaje",
+            "Elegir su estilo gráfico y su paleta",
+            "Buscar referencias con intención",
+            "Armar la ficha de tu personaje"
+          ]
+        },
+        "plan": {
+          "rotulo": "Del diseño al modelo de IA",
+          "tomas": [
+            {
+              "de": "12:30",
+              "a": "13:30",
+              "recorte": [
+                0,
+                126,
+                1404,
+                790
+              ]
+            },
+            {
+              "de": "14:00",
+              "a": "15:00",
+              "recorte": [
+                0,
+                126,
+                1404,
+                790
+              ]
+            }
+          ]
+        },
+        "azar": {
+          "rotulo": "Estrategia, no azar",
+          "tomas": [
+            {
+              "de": "19:40",
+              "a": "20:20",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "21:00",
+              "a": "21:50",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "pregunta": {
+          "rotulo": "Qué hace memorable a un personaje",
+          "tomas": [
+            {
+              "de": "22:30",
+              "a": "24:05",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "claves": {
+          "rotulo": "Tres claves de un personaje memorable",
+          "lista": [
+            "Dicotomías: rasgos que parecen contradictorios",
+            "Matices de personalidad",
+            "Detalles únicos que lo hacen reconocible"
+          ]
+        },
+        "marcas": {
+          "rotulo": "Todo tiene un porqué",
+          "tomas": [
+            {
+              "de": "33:00",
+              "a": "34:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "37:30",
+              "a": "38:30",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "cita": {
+          "cita": "Tú eres el <em>director de arte</em>; la IA es tu ilustrador.",
+          "autor": "La artista invitada, en la clase"
+        },
+        "estilo": {
+          "rotulo": "Estilo gráfico: cómic, anime y realista",
+          "tomas": [
+            {
+              "de": "39:30",
+              "a": "40:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "41:00",
+              "a": "42:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "44:10",
+              "a": "45:10",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "paleta": {
+          "rotulo": "Paleta cálida, fría o neutra",
+          "tomas": [
+            {
+              "de": "46:00",
+              "a": "46:30",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "47:30",
+              "a": "48:20",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "48:40",
+              "a": "49:40",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "50:00",
+              "a": "50:50",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "universo": {
+          "rotulo": "El universo visual",
+          "tomas": [
+            {
+              "de": "52:00",
+              "a": "53:20",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "referencias": {
+          "rotulo": "Todo nace de referencias",
+          "tomas": [
+            {
+              "de": "54:30",
+              "a": "55:20",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "56:30",
+              "a": "58:00",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "ficha": {
+          "rotulo": "La ficha de tu personaje",
+          "tomas": [
+            {
+              "de": "62:30",
+              "a": "63:40",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            },
+            {
+              "de": "64:30",
+              "a": "65:40",
+              "recorte": [
+                4,
+                68,
+                1504,
+                846
+              ]
+            }
+          ]
+        },
+        "detalles": {
+          "rotulo": "Lo que la IA debe respetar",
+          "tomas": [
+            {
+              "de": "75:00",
+              "a": "76:20",
+              "recorte": [
+                960,
+                560,
+                548,
+                354
+              ]
+            }
+          ]
+        },
+        "ideas": {
+          "rotulo": "Ideas que salieron en clase",
+          "lista": [
+            "Un lápiz con ojos y boca que se mueve como persona",
+            "Un perro que hace barras en una playa de Brasil",
+            "Una paloma que come palomitas de maíz",
+            "Un lagarto con armadura, estilo anime"
+          ]
+        },
+        "pruebalo": {
+          "rotulo": "Pruébalo tú",
+          "enlace": "jmd-learn.online/lessons/tpe-01/",
+          "pasos": [
+            "Elige dos elementos que no tengan relación",
+            "Busca referencias en Pinterest y pégalas en una lámina",
+            "Define estilo, paleta y detalles; expórtala en PDF"
+          ],
+          "fuente": "lms tpe-01 (id de la lección)"
+        }
+      },
+      "cierre": {
+        "titulo": "Lo que te llevas",
+        "puntos": [
+          "Estrategia antes de generar",
+          "Criterio humano para dirigir a la IA",
+          "Una ficha clara que la IA debe respetar"
+        ],
+        "etiqueta": "Siguiente sesión",
+        "proxima": "Martes 8 de diciembre · 8:30 p. m.",
+        "tema": "Tu personaje en un modelo de IA",
+        "fuente": "lms tpe-02 starts_at 2026-12-08T20:30:00-05:00"
+      }
+    }
+  }
+}

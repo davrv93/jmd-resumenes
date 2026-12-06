@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #a78bfa; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #a78bfa30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #a78bfa18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.020"><span>H3 UltraLite, sesión dos. Este es el<br>resumen de cinco minutos: cómo pasar de un</span></div>
+<div id="sub1" class="clip sub ancho" data-start="5.640" data-duration="4.580"><span>pedido pensado a un video con sonido, en<br>tu propia computadora.</span></div>
+<div id="sub2" class="clip sub ancho" data-start="10.470" data-duration="2.100"><span>En esta sesión viste cuatro cosas.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="12.590" data-duration="2.700"><span>Primero, cómo escribir<br>un pedido con estructura.</span></div>
+<div id="sub4" class="clip sub ancho" data-start="15.310" data-duration="4.460"><span>Segundo, cómo elegir referencia, estilo y<br>paleta antes de generar.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="19.790" data-duration="3.760"><span>Tercero, cómo animar tu<br>personaje con JM VideoGen.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="23.570" data-duration="4.070"><span>Y cuarto, cómo leer los errores y conocer<br>los límites del modelo.</span></div>
+<div id="sub7" class="clip sub" data-start="31.290" data-duration="2.680"><span>Primero, del azar a la estrategia.</span></div>
+<div id="sub8" class="clip sub" data-start="33.990" data-duration="4.190"><span>Si le das a la IA una imagen cualquiera y<br>un pedido suelto, te devuelve algo muy</span></div>
+<div id="sub9" class="clip sub" data-start="38.200" data-duration="5.070"><span>distinto de lo que tenías en mente, y<br>terminas iterando una y otra vez.</span></div>
+<div id="sub10" class="clip sub" data-start="43.290" data-duration="2.820"><span>Con una estrategia previa<br>ahorras ese tiempo.</span></div>
+<div id="sub11" class="clip sub" data-start="46.130" data-duration="5.280"><span>La artista visual invitada lo planteó así:<br>tú eres el director de arte, y la IA es el</span></div>
+<div id="sub12" class="clip sub" data-start="51.430" data-duration="3.760"><span>ilustrador. Tú defines<br>todo, y la IA dibuja.</span></div>
+<div id="sub13" class="clip sub" data-start="55.210" data-duration="3.820"><span>Esa estrategia es lo que<br>evita que la IA se mande sola.</span></div>
+<div id="sub14" class="clip sub" data-start="62.180" data-duration="5.880"><span>Segundo, los modelos. Para animar usamos<br>AnimateDiff-Lightning y DreamShaper.</span></div>
+<div id="sub15" class="clip sub" data-start="68.080" data-duration="4.450"><span>Los elegimos por tres razones: son<br>ligeros, dan resultados interesantes y son</span></div>
+<div id="sub16" class="clip sub" data-start="72.550" data-duration="5.210"><span>modelos de difusión, que usan otro tipo de<br>procesamiento que un modelo de texto.</span></div>
+<div id="sub17" class="clip sub" data-start="80.910" data-duration="3.160"><span>Tercero, qué hace<br>memorable a un personaje.</span></div>
+<div id="sub18" class="clip sub" data-start="84.090" data-duration="2.100"><span>La invitada marcó tres ideas.</span></div>
+<div id="sub19" class="clip sub" data-start="86.210" data-duration="4.580"><span>Una dicotomía: dos rasgos que parecen<br>contradictorios, como un científico que</span></div>
+<div id="sub20" class="clip sub" data-start="90.810" data-duration="3.470"><span>termina siendo místico. Matices de<br>personalidad, que lo alejan de lo</span></div>
+<div id="sub21" class="clip sub" data-start="94.300" data-duration="5.710"><span>genérico. Y detalles únicos, como una capa<br>o una gorra que siempre lleva.</span></div>
+<div id="sub22" class="clip sub" data-start="100.030" data-duration="3.950"><span>Detrás de todo eso hay criterio humano, y<br>esa es la diferencia.</span></div>
+<div id="sub23" class="clip sub ancho" data-start="107.130" data-duration="4.740"><span>Y una frase para quedarse: absolutamente<br>todo nace de referencias.</span></div>
+<div id="sub24" class="clip sub" data-start="114.020" data-duration="2.460"><span>Cuarto, el estilo y la paleta.</span></div>
+<div id="sub25" class="clip sub" data-start="116.500" data-duration="5.920"><span>Eliges un estilo gráfico, como cómic o<br>anime, y una paleta cálida, fría o neutra.</span></div>
+<div id="sub26" class="clip sub" data-start="122.440" data-duration="4.650"><span>No es un proceso lógico, es sensorial: tú<br>decides qué va a sentir quien vea tu</span></div>
+<div id="sub27" class="clip sub" data-start="127.110" data-duration="4.990"><span>imagen. Para reunir las referencias usas<br>Pinterest y una presentación en Google</span></div>
+<div id="sub28" class="clip sub" data-start="132.120" data-duration="2.070"><span>Slides o PowerPoint.</span></div>
+<div id="sub29" class="clip sub" data-start="136.640" data-duration="4.260"><span>Todo eso se junta en la ficha del<br>personaje: la referencia base, el estilo</span></div>
+<div id="sub30" class="clip sub" data-start="140.920" data-duration="4.280"><span>de dibujo, la paleta de color y las<br>características adicionales.</span></div>
+<div id="sub31" class="clip sub" data-start="145.220" data-duration="3.970"><span>El ejemplo fue un gallito de las rocas<br>ninja, con mirada profunda, una cicatriz</span></div>
+<div id="sub32" class="clip sub" data-start="149.210" data-duration="3.550"><span>cerca del ojo izquierdo<br>y una estrella ninja.</span></div>
+<div id="sub33" class="clip sub" data-start="152.780" data-duration="3.560"><span>La IA tiene que respetar esos detalles y<br>no puede inventar.</span></div>
+<div id="sub34" class="clip sub" data-start="159.990" data-duration="5.050"><span>Quinto, JM VideoGen. Repasamos cómo se<br>animó una mascota y se transformó en un</span></div>
+<div id="sub35" class="clip sub" data-start="165.060" data-duration="4.640"><span>lobo realista. Para el pedido, usamos<br>DeepSeek Harness: le das la imagen de</span></div>
+<div id="sub36" class="clip sub" data-start="169.720" data-duration="4.000"><span>referencia y te escribe el texto, en<br>español y en inglés.</span></div>
+<div id="sub37" class="clip sub ancho" data-start="176.370" data-duration="3.014"><span>Este fue el pedido que se<br>armó para animar al caballero.</span></div>
+<div id="sub38" class="clip sub" data-start="193.834" data-duration="2.380"><span>Si algo falla, lee el error.</span></div>
+<div id="sub39" class="clip sub" data-start="196.234" data-duration="3.500"><span>En la demostración, el disco de la<br>computadora estaba casi lleno y el video</span></div>
+<div id="sub40" class="clip sub" data-start="199.754" data-duration="4.930"><span>no salía. Se liberaron cuatro gigas, se<br>volvió a poner en cola y la generación</span></div>
+<div id="sub41" class="clip sub" data-start="204.704" data-duration="5.650"><span>siguió con sus pasos. Más pasos dan más<br>detalle, si tu equipo lo permite.</span></div>
+<div id="sub42" class="clip sub" data-start="210.374" data-duration="3.090"><span>Y así son los talleres<br>en vivo: pasa de todo.</span></div>
+<div id="sub43" class="clip sub" data-start="216.614" data-duration="5.430"><span>Sexto, la guía de la que nace todo:<br>MobileStyleGAN, un modelo ligero que</span></div>
+<div id="sub44" class="clip sub" data-start="222.064" data-duration="4.590"><span>sintetiza imágenes con alta fidelidad y<br>tiene artículo publicado.</span></div>
+<div id="sub45" class="clip sub" data-start="226.674" data-duration="4.240"><span>Su punto débil son los lentes, y le cuesta<br>guardar la simetría.</span></div>
+<div id="sub46" class="clip sub" data-start="230.934" data-duration="4.560"><span>Por eso el motor propio del profe,<br>MicroImage Studio, corre en tu navegador,</span></div>
+<div id="sub47" class="clip sub" data-start="235.514" data-duration="4.960"><span>evalúa cada resultado y no muestra lo que<br>no supera el puntaje mínimo.</span></div>
+<div id="sub48" class="clip sub" data-start="244.124" data-duration="4.520"><span>Séptimo, el laboratorio: una escena de<br>varios clips para extender el video.</span></div>
+<div id="sub49" class="clip sub" data-start="248.664" data-duration="5.140"><span>Los videos largos de las redes cambian de<br>fondo de la nada porque cada clip nace sin</span></div>
+<div id="sub50" class="clip sub" data-start="253.824" data-duration="4.460"><span>imágenes de referencia. En el modo<br>Escenas, cada escena empieza donde terminó</span></div>
+<div id="sub51" class="clip sub" data-start="258.304" data-duration="4.780"><span>la anterior. Puedes generar los videos que<br>quieras y hacer tus pruebas.</span></div>
+<div id="sub52" class="clip sub ancho" data-start="266.234" data-duration="4.320"><span>Pruébalo tú. Arma tu ficha con una<br>referencia, un estilo y una paleta.</span></div>
+<div id="sub53" class="clip sub ancho" data-start="270.574" data-duration="5.880"><span>Pídele a DeepSeek el pedido en español y<br>en inglés, y ponlo en cola en JM VideoGen.</span></div>
+<div id="sub54" class="clip sub ancho" data-start="276.474" data-duration="4.204"><span>Y si quieres ver el motor de imágenes,<br>entra al enlace de MicroImage Studio.</span></div>
+<div id="sub55" class="clip sub ancho" data-start="284.328" data-duration="5.720"><span>Te llevas tres ideas: estrategia antes de<br>generar, criterio humano para dirigir a la</span></div>
+<div id="sub56" class="clip sub ancho" data-start="290.068" data-duration="2.700"><span>IA, y límites claros del modelo.</span></div>
+<div id="sub57" class="clip sub ancho" data-start="292.788" data-duration="5.290"><span>Siguiente: sesión tres, tu video final en<br>vertical HD, con logo y etiqueta.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 302.728, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

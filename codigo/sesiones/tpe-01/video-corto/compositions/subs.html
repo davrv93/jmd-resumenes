@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a524; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a52430, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a52418, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.400"><span>Taller de creación de personajes, sesión<br>uno: la ideación de tu personaje.</span></div>
+<div id="sub1" class="clip sub" data-start="6.250" data-duration="5.780"><span>Una artista visual invitada abrió con una<br>pregunta: ¿qué hace único y memorable a un</span></div>
+<div id="sub2" class="clip sub" data-start="12.050" data-duration="7.000"><span>personaje? Tres claves: dicotomías,<br>matices de personalidad y detalles únicos.</span></div>
+<div id="sub3" class="clip sub" data-start="19.300" data-duration="6.080"><span>Luego vinieron las decisiones visuales: un<br>estilo gráfico, cómic, anime o realista, y</span></div>
+<div id="sub4" class="clip sub" data-start="25.400" data-duration="2.680"><span>una paleta cálida, fría o neutra.</span></div>
+<div id="sub5" class="clip sub" data-start="28.330" data-duration="5.240"><span>Todo nace de referencias. Con Pinterest y<br>una presentación, cada alumno armó la</span></div>
+<div id="sub6" class="clip sub" data-start="33.590" data-duration="5.030"><span>ficha de su personaje: dos elementos que<br>no tienen nada que ver, el estilo, la</span></div>
+<div id="sub7" class="clip sub" data-start="38.640" data-duration="3.660"><span>paleta y los detalles<br>que la IA debe respetar.</span></div>
+<div id="sub8" class="clip sub" data-start="42.550" data-duration="5.040"><span>El ejemplo de la clase fue un gallito de<br>las rocas ninja, con mirada profunda y una</span></div>
+<div id="sub9" class="clip sub" data-start="47.610" data-duration="2.400"><span>cicatriz cerca del ojo izquierdo.</span></div>
+<div id="sub10" class="clip sub ancho" data-start="50.260" data-duration="3.790"><span>Siguiente sesión: tu<br>personaje en un modelo de IA.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 58.200, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

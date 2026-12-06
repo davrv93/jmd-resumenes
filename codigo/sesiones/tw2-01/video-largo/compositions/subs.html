@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #5ec8a6; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #5ec8a630, transparent 62%), radial-gradient(900px 700px at 8% 100%, #5ec8a618, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="3.100"><span>Tienda web con facturación<br>electrónica, sesión uno.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="3.720" data-duration="4.270"><span>Este es el resumen de cinco minutos: cómo<br>prepararte para emitir comprobantes desde</span></div>
+<div id="sub2" class="clip sub ancho" data-start="8.010" data-duration="1.250"><span>tu propia tienda.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="9.510" data-duration="2.200"><span>En esta sesión viste cuatro cosas.</span></div>
+<div id="sub4" class="clip sub ancho" data-start="11.730" data-duration="2.380"><span>Primero, el camino para<br>facturar por tu cuenta.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="14.130" data-duration="2.380"><span>Segundo, los permisos<br>que activas en SUNAT.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="16.530" data-duration="3.280"><span>Tercero, cómo probar sin<br>riesgo con el entorno beta.</span></div>
+<div id="sub7" class="clip sub ancho" data-start="19.830" data-duration="4.250"><span>Y cuarto, cómo levantar el facturador de<br>muestra y conectarlo a una tienda.</span></div>
+<div id="sub8" class="clip sub" data-start="27.730" data-duration="2.900"><span>¿Por qué un negocio pequeño<br>puede facturar por su cuenta?</span></div>
+<div id="sub9" class="clip sub" data-start="30.650" data-duration="2.060"><span>Porque SUNAT te da dos caminos.</span></div>
+<div id="sub10" class="clip sub" data-start="32.730" data-duration="3.320"><span>Uno es emitir desde el portal<br>SOL, con su propia pantalla.</span></div>
+<div id="sub11" class="clip sub" data-start="36.070" data-duration="3.870"><span>El otro es un sistema propio, como el que<br>armamos aquí, que se conecta por servicio</span></div>
+<div id="sub12" class="clip sub" data-start="39.960" data-duration="4.650"><span>web. Los negocios muy grandes suelen tener<br>contratos con proveedores en la nube, pero</span></div>
+<div id="sub13" class="clip sub" data-start="44.630" data-duration="2.230"><span>tú no necesitas empezar por ahí.</span></div>
+<div id="sub14" class="clip sub" data-start="50.010" data-duration="3.960"><span>El primer pasito es tener un usuario<br>secundario dentro de tu clave SOL.</span></div>
+<div id="sub15" class="clip sub" data-start="53.990" data-duration="4.240"><span>En la opción de administración de usuarios<br>secundarios puedes ponerle el nombre de la</span></div>
+<div id="sub16" class="clip sub" data-start="58.250" data-duration="4.150"><span>empresa. La clave lleva de ocho a doce<br>caracteres, con una mayúscula, una</span></div>
+<div id="sub17" class="clip sub" data-start="62.420" data-duration="4.780"><span>minúscula y un número. Guárdala a la mano,<br>porque la vas a necesitar.</span></div>
+<div id="sub18" class="clip sub" data-start="67.250" data-duration="4.980"><span>Después marcas los permisos: el envío de<br>documentos por servicio web, la consulta</span></div>
+<div id="sub19" class="clip sub" data-start="72.250" data-duration="3.360"><span>de comprobantes y, sobre<br>todo, la guía de remisión.</span></div>
+<div id="sub20" class="clip sub" data-start="75.630" data-duration="3.680"><span>Si se te olvida esa última, luego no<br>podrás mover mercadería.</span></div>
+<div id="sub21" class="clip sub" data-start="79.330" data-duration="2.770"><span>Los permisos tardan hasta<br>día y medio en activarse.</span></div>
+<div id="sub22" class="clip sub" data-start="85.250" data-duration="2.680"><span>Para probar no necesitas<br>un negocio formal.</span></div>
+<div id="sub23" class="clip sub" data-start="87.950" data-duration="3.860"><span>SUNAT tiene un entorno beta con un usuario<br>de demostración que es público, y con él</span></div>
+<div id="sub24" class="clip sub" data-start="91.830" data-duration="4.920"><span>puedes validar toda tu facturación<br>electrónica antes de pasar a producción.</span></div>
+<div id="sub25" class="clip sub" data-start="96.770" data-duration="4.100"><span>Usas el RUC de tu empresa, el de tu<br>cliente o el de cualquier otra empresa, y</span></div>
+<div id="sub26" class="clip sub" data-start="100.890" data-duration="2.440"><span>entras con el usuario de demostración.</span></div>
+<div id="sub27" class="clip sub ancho" data-start="106.480" data-duration="4.320"><span>Como dijo el profe en clase: puedes armar<br>toda la infraestructura y la arquitectura,</span></div>
+<div id="sub28" class="clip sub ancho" data-start="110.820" data-duration="2.960"><span>y no necesitas probar con un RUC real.</span></div>
+<div id="sub29" class="clip sub" data-start="117.930" data-duration="2.760"><span>Ahora, el facturador de muestra.</span></div>
+<div id="sub30" class="clip sub" data-start="120.710" data-duration="4.530"><span>Está escrito en Go, reconstruye lo que<br>hace Greenter en PHP, y se expone como un</span></div>
+<div id="sub31" class="clip sub" data-start="125.260" data-duration="4.570"><span>servicio aparte. Así no tienes que pasar<br>toda tu tienda a Go: tu tienda puede estar</span></div>
+<div id="sub32" class="clip sub" data-start="129.850" data-duration="4.070"><span>en PHP o en lo que prefieras, y solo<br>conversa con el facturador.</span></div>
+<div id="sub33" class="clip sub" data-start="133.970" data-duration="4.780"><span>Además trae eventos en vivo, que funcionan<br>como websockets pero más ligeros, y</span></div>
+<div id="sub34" class="clip sub" data-start="138.770" data-duration="3.700"><span>webhooks, para que tu sistema se entere<br>cuando SUNAT responde.</span></div>
+<div id="sub35" class="clip sub" data-start="142.490" data-duration="3.180"><span>Y un detalle importante:<br>SUNAT lleva la numeración.</span></div>
+<div id="sub36" class="clip sub" data-start="145.690" data-duration="3.590"><span>Si el negocio ya emitió mil facturas,<br>tienes que empezar en la mil uno, o</span></div>
+<div id="sub37" class="clip sub" data-start="149.300" data-duration="3.240"><span>recibirás un error de documento repetido.</span></div>
+<div id="sub38" class="clip sub ancho" data-start="155.690" data-duration="4.540"><span>Levantarlo es sencillo: clonas el<br>repositorio y le dices a tu agente esto.</span></div>
+<div id="sub39" class="clip sub" data-start="168.080" data-duration="4.740"><span>El agente lo compila, lo levanta como<br>servidor y abre una pantalla con todas las</span></div>
+<div id="sub40" class="clip sub" data-start="172.840" data-duration="3.740"><span>rutas para que las pruebes. Y es<br>multiempresa: un solo servidor puede</span></div>
+<div id="sub41" class="clip sub" data-start="176.600" data-duration="3.580"><span>atender a varias empresas<br>con muy poca memoria.</span></div>
+<div id="sub42" class="clip sub" data-start="180.200" data-duration="4.220"><span>Y probar es seguro: si cambias un dato<br>después de firmar, SUNAT lo rebota con un</span></div>
+<div id="sub43" class="clip sub" data-start="184.440" data-duration="4.162"><span>error, y si reenvías el mismo documento,<br>te avisa que ya existe.</span></div>
+<div id="sub44" class="clip sub" data-start="191.752" data-duration="4.700"><span>Para firmar cada comprobante hace falta el<br>certificado digital de la empresa, en</span></div>
+<div id="sub45" class="clip sub" data-start="196.472" data-duration="5.870"><span>formato PFX, P12 o PEM. Lo entrega el<br>cliente, y se solicita en el portal de</span></div>
+<div id="sub46" class="clip sub" data-start="202.362" data-duration="4.750"><span>SUNAT. Se descarga una sola<br>vez, así que guárdalo bien.</span></div>
+<div id="sub47" class="clip sub" data-start="207.132" data-duration="4.540"><span>Si ya lo pediste, no te dejará pedirlo de<br>nuevo: la salida es cancelarlo y volver a</span></div>
+<div id="sub48" class="clip sub" data-start="211.692" data-duration="1.360"><span>generarlo.</span></div>
+<div id="sub49" class="clip sub" data-start="216.202" data-duration="3.940"><span>Para vender, solo falta un cliente web<br>conectado al facturador.</span></div>
+<div id="sub50" class="clip sub" data-start="220.162" data-duration="4.640"><span>La tienda que viste es de una perfumería:<br>ya viene limpia, y solo falta llenarla con</span></div>
+<div id="sub51" class="clip sub" data-start="224.822" data-duration="5.780"><span>tus productos y sus fotos. Basta con un<br>punto de venta, que además cuida el stock.</span></div>
+<div id="sub52" class="clip sub" data-start="230.622" data-duration="4.420"><span>En la configuración están los tipos de<br>documento y las series: si el negocio ya</span></div>
+<div id="sub53" class="clip sub" data-start="235.062" data-duration="3.480"><span>facturó antes, escribe el<br>número actual de cada serie.</span></div>
+<div id="sub54" class="clip sub" data-start="238.562" data-duration="5.060"><span>El punto de venta de la clase está pensado<br>para correr muchas instancias con muy poca</span></div>
+<div id="sub55" class="clip sub" data-start="243.642" data-duration="6.060"><span>memoria, y la tienda puede ofrecer recojo,<br>delivery o envío por agencia, como Shalom.</span></div>
+<div id="sub56" class="clip sub ancho" data-start="252.852" data-duration="3.380"><span>Pruébalo tú: el repositorio<br>del facturador es público.</span></div>
+<div id="sub57" class="clip sub ancho" data-start="256.252" data-duration="4.280"><span>Clónalo, pídele a tu agente que lo levante<br>y llama a la ruta de salud.</span></div>
+<div id="sub58" class="clip sub ancho" data-start="265.182" data-duration="4.560"><span>Para cerrar: tienes un usuario secundario<br>con permisos, practicas en el entorno beta</span></div>
+<div id="sub59" class="clip sub ancho" data-start="269.762" data-duration="2.760"><span>y levantas el facturador con tu agente.</span></div>
+<div id="sub60" class="clip sub ancho" data-start="272.542" data-duration="3.790"><span>El martes ocho de diciembre, a las siete y<br>cuarenta y cinco de la noche, creamos</span></div>
+<div id="sub61" class="clip sub ancho" data-start="276.352" data-duration="4.330"><span>boletas, facturas y notas de crédito desde<br>el punto de venta.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 287.332, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

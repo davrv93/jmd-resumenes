@@ -1,0 +1,1963 @@
+{
+ "id": "dso-02",
+ "leccion": "dso-02",
+ "curso": "DeepSeek, el orquestador",
+ "sesion": "Sesión 2 · Mide, encadena y entrega",
+ "fecha": "miércoles 2 de diciembre de 2026",
+ "acento": "#7aa2ff",
+ "pronuncia": [
+  "DeepSeek",
+  "Flash",
+  "Ollama",
+  "OpenRouter",
+  "skill",
+  "plugin",
+  "subagente"
+ ],
+ "zoom": "dso-02.mp4",
+ "videos": {
+  "corto": {
+   "titulo": "Un orquestador que <em>mide</em> y comprueba",
+   "tag": "Resumen en 1 minuto",
+   "segmentos": [
+    {
+     "id": "c01",
+     "escena": "portada",
+     "texto": "DeepSeek, el orquestador, sesión dos: mide, encadena y entrega software de calidad.",
+     "lectura": "DeepSeek, el orquestador, sesión dos: mide, encadena y entrega."
+    },
+    {
+     "id": "c02",
+     "escena": "reparte",
+     "fuente": "vtt 02-04",
+     "texto": "Un solo prompt reparte el trabajo. Le pides un scraper con cincuenta direcciones de prueba y un monitor en vivo, y le indicas que lo difícil lo pase al modelo Pro y lo sencillo lo deje en Flash. El agente decide con criterio quién hace cada parte.",
+     "lectura": "Un solo prompt reparte el trabajo: lo difícil va al modelo Pro y lo sencillo se queda en Flash. El agente decide con criterio."
+    },
+    {
+     "id": "c02b",
+     "escena": "reparte",
+     "dur": 2.5
+    },
+    {
+     "id": "c03",
+     "escena": "ids",
+     "fuente": "vtt 12-18",
+     "texto": "Cada ejecución y cada subagente tienen su propio identificador. En el panel ves el del trabajo, el del agente y su progreso en tiempo real, porque lo que no se puede medir no se puede mejorar.",
+     "lectura": "Cada ejecución y cada subagente tienen su identificador. Ves el del trabajo y el del agente en vivo. Lo que no se mide no se mejora."
+    },
+    {
+     "id": "c03b",
+     "escena": "ids",
+     "dur": 2.5
+    },
+    {
+     "id": "c04",
+     "escena": "evidencia",
+     "fuente": "vtt 46-47",
+     "texto": "Y nada se da por bueno sin evidencia. Un subagente creó un archivo y lo comprobó con cat y con ls: existe y dice justo lo esperado. Esa es la diferencia entre creer y verificar.",
+     "lectura": "Nada se da por bueno sin evidencia. Un subagente creó un archivo y lo comprobó con cat y ls. Creer no es verificar."
+    },
+    {
+     "id": "c04b",
+     "escena": "evidencia",
+     "dur": 2.5
+    },
+    {
+     "id": "c05",
+     "escena": "cierre",
+     "fuente": "lms deepseek-orquestador: curso de dos sesiones (course.yaml), esta es la segunda",
+     "texto": "Con esto termina el curso. Gracias por orquestar con nosotros.",
+     "lectura": "Termina el curso. Gracias por orquestar."
+    },
+    {
+     "id": "c05b",
+     "escena": "cierre",
+     "dur": 3.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "reparte": {
+     "rotulo": "Un prompt: lo difícil a Pro, lo sencillo a Flash",
+     "tomas": [
+      {
+       "de": "2:28",
+       "a": "2:40",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      },
+      {
+       "de": "3:36",
+       "a": "4:00",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      }
+     ]
+    },
+    "ids": {
+     "rotulo": "Cada ejecución y cada subagente, con su identificador",
+     "tomas": [
+      {
+       "de": "18:20",
+       "a": "19:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ]
+      },
+      {
+       "de": "19:35",
+       "a": "20:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "19:36",
+         "19:46",
+         200,
+         285,
+         400,
+         34
+        ]
+       ]
+      }
+     ]
+    },
+    "evidencia": {
+     "rotulo": "Se comprueba con cat y ls, no con fe",
+     "tomas": [
+      {
+       "de": "47:07",
+       "a": "47:17",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:07",
+         "47:17",
+         650,
+         572,
+         135,
+         28
+        ]
+       ]
+      },
+      {
+       "de": "47:18",
+       "a": "47:33",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:18",
+         "47:33",
+         650,
+         460,
+         135,
+         28
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "En esta sesión",
+    "puntos": [
+     "Un prompt reparte: lo difícil a Pro, lo sencillo a Flash",
+     "Cada ejecución y subagente con su identificador",
+     "Resultados comprobados con evidencia"
+    ],
+    "etiqueta": "Fin del curso",
+    "proxima": "",
+    "tema": "Gracias por orquestar"
+   }
+  },
+  "largo": {
+   "titulo": "Mide, encadena y <em>entrega</em> con tu orquesta",
+   "tag": "Resumen en 5 minutos",
+   "segmentos": [
+    {
+     "id": "l01",
+     "escena": "portada",
+     "texto": "DeepSeek, el orquestador, sesión dos. Este es el resumen de cinco minutos: cómo medir a tus agentes, encadenarlos y entregar software con pruebas.",
+     "lectura": "DeepSeek, el orquestador, sesión dos. Resumen de cinco minutos: mide, encadena y entrega con pruebas."
+    },
+    {
+     "id": "l02",
+     "escena": "logra",
+     "fuente": "lms dso-02 objetivos",
+     "texto": "En esta sesión viste tres cosas. Primero, medir el trabajo de cada agente: tiempo, tokens, costo y aciertos. Segundo, encadenar los pasos y reparar cuando algo falla. Y tercero, entregar software que pase sus pruebas.",
+     "lectura": "Viste tres cosas. Primero, medir el trabajo de cada agente. Segundo, encadenar y reparar. Tercero, entregar con pruebas."
+    },
+    {
+     "id": "l02b",
+     "escena": "logra",
+     "dur": 3.0
+    },
+    {
+     "id": "l03",
+     "escena": "medir",
+     "fuente": "vtt 01",
+     "texto": "Empezamos por un problema real. Cuando ejecutas varias cosas al mismo tiempo, con modelos distintos, y no sabes cuánto consumió cada una, es muy difícil optimizar. Por eso el profe puso el tiempo y el tope como variables importantes.",
+     "lectura": "Cuando ejecutas varias cosas con modelos distintos y no sabes cuánto consumió cada una, es difícil optimizar. Importan el tiempo y el tope."
+    },
+    {
+     "id": "l03b",
+     "escena": "medir",
+     "dur": 2.0
+    },
+    {
+     "id": "l04",
+     "escena": "cita1",
+     "fuente": "vtt 18",
+     "texto": "Como dijo el profe en la clase: lo que no se puede medir no se puede mejorar.",
+     "lectura": "Lo que no se puede medir no se puede mejorar."
+    },
+    {
+     "id": "l04b",
+     "escena": "cita1",
+     "dur": 3.5
+    },
+    {
+     "id": "l05",
+     "escena": "reparte",
+     "fuente": "vtt 03-04",
+     "texto": "El prompt de la clase pide un scraper en Python. Inventa cincuenta direcciones de prueba, extrae el título y el precio de cada una, y corre en segundo plano. Mientras tanto, genera una página que se actualiza cada dos segundos con la línea del registro. Y trae una variante: lo difícil va al modelo Pro, y lo sencillo se queda en Flash.",
+     "lectura": "El prompt pide un scraper en Python con cincuenta direcciones de prueba, que corre en segundo plano y genera una página que se actualiza cada dos segundos. Lo difícil va a Pro y lo sencillo a Flash."
+    },
+    {
+     "id": "l05b",
+     "escena": "reparte",
+     "dur": 2.0
+    },
+    {
+     "id": "l06",
+     "escena": "prompt",
+     "fuente": "vtt 03",
+     "texto": "Este es el prompt, resumido, para que lo pruebes.",
+     "lectura": "Este es el prompt, resumido."
+    },
+    {
+     "id": "l06b",
+     "escena": "prompt",
+     "dur": 4.0
+    },
+    {
+     "id": "l07",
+     "escena": "proveedores",
+     "fuente": "vtt 08",
+     "texto": "Los modelos no tienen que ser solo de DeepSeek. Agregas proveedores: con OpenRouter usas sus modelos gratuitos, y con Ollama usas los que ya tienes instalados en tu computadora. En el selector aparecen todos juntos.",
+     "lectura": "Con OpenRouter usas modelos gratuitos. Con Ollama, los que ya instalaste en tu computadora. En el selector aparecen todos."
+    },
+    {
+     "id": "l07b",
+     "escena": "proveedores",
+     "dur": 2.0
+    },
+    {
+     "id": "l08",
+     "escena": "monitor",
+     "fuente": "vtt 16-18",
+     "texto": "Después se pidió un orquestador HTTP en un puerto, con un panel, un botón y los identificadores a la vista. La ejecución tiene el suyo, el trabajo en segundo plano tiene otro, y el subagente de extracción también. Una ejecución puede lanzar varias tareas escalonadas, y por eso necesitas saber cuál es cuál.",
+     "lectura": "Se pidió un orquestador HTTP en un puerto, con panel, botón e identificadores. La ejecución, el trabajo en segundo plano y el subagente tienen el suyo."
+    },
+    {
+     "id": "l09",
+     "escena": "monitor",
+     "fuente": "vtt 18-21",
+     "texto": "Pero las salidas estaban en inglés y el tablero no se entendía. Así que se pidió que los agentes y las tareas en segundo plano respondan en español, que puedas ver el reporte en Markdown y el JSON de cada tarea, y que el desplazamiento de la interfaz funcione bien.",
+     "lectura": "Las salidas estaban en inglés. Se pidió español, el reporte en Markdown y el JSON de cada tarea, y un desplazamiento que funcione."
+    },
+    {
+     "id": "l10",
+     "escena": "monitor",
+     "fuente": "vtt 26-27",
+     "texto": "¿Plugin o skill? El plugin genera un archivo exportable, pero solo funciona dentro del harness de DeepSeek. El skill es universal: lo puedes llevar a otras herramientas. Por eso se probó hacerlo como skill.",
+     "lectura": "El plugin es exportable, pero solo funciona en el harness de DeepSeek. El skill es universal, por eso se probó como skill."
+    },
+    {
+     "id": "l10b",
+     "escena": "monitor",
+     "dur": 2.0
+    },
+    {
+     "id": "l11",
+     "escena": "web",
+     "fuente": "vtt 37-41",
+     "texto": "Desde el monitor web también creas subagentes. Un pipeline muestra las etapas, y si una tarea demora demasiado, la delegas al modelo Pro y cambias de modelo sin perder nada. A un subagente se le pidió agregar un botón de actualizar página. Cuando pasó el minuto y medio, el tablero avisó que estaba demorando, y quedó el informe en Markdown.",
+     "lectura": "Desde la web creas subagentes. Un pipeline muestra las etapas. Si algo demora, lo delegas a Pro. Pasado el minuto y medio, el tablero avisó que demoraba."
+    },
+    {
+     "id": "l12",
+     "escena": "web",
+     "fuente": "vtt 41-42",
+     "texto": "Ojo con un detalle: el informe trae un aviso por la regla dos de la tarea. Pide verificación manual, porque no hubo pruebas en navegador. Sin pruebas, no se da por hecho.",
+     "lectura": "El informe pide verificación manual por la regla dos: no hubo pruebas en navegador. Sin pruebas, no se da por hecho."
+    },
+    {
+     "id": "l12b",
+     "escena": "web",
+     "dur": 2.0
+    },
+    {
+     "id": "l13",
+     "escena": "evidencia",
+     "fuente": "vtt 46-47",
+     "texto": "Después se probó con evidencia. Un subagente creó y editó un archivo desde la terminal. Su informe dice que se comprobó con cat que el archivo existe y contiene el texto esperado, y que ls con la opción ele confirmó el archivo. Dar por bueno un resultado con pruebas, no con fe.",
+     "lectura": "Un subagente creó un archivo. El informe dice que se comprobó con cat y que ls lo confirmó. Resultado con pruebas, no con fe."
+    },
+    {
+     "id": "l13b",
+     "escena": "evidencia",
+     "dur": 2.0
+    },
+    {
+     "id": "l14",
+     "escena": "equipo",
+     "fuente": "vtt 47-49",
+     "texto": "Con todo eso se pidió un skill reutilizable que arma el mismo tablero. Puede delegar a los modelos conectados, de Ollama y de OpenRouter, y lanzar cualquier requerimiento con un rol. El análisis lo hace el modelo Pro, y las ejecuciones las hace Flash en modo low.",
+     "lectura": "Se pidió un skill reutilizable que arma el tablero y delega a Ollama y OpenRouter. El análisis lo hace Pro y la ejecución, Flash en low."
+    },
+    {
+     "id": "l15",
+     "escena": "equipo",
+     "fuente": "vtt 60",
+     "texto": "Si no defines roles, el skill arma un equipo solo. Usualmente pone un investigador, un programador y un especialista en seguridad.",
+     "lectura": "Sin roles, el skill arma un equipo: un investigador, un programador y un especialista en seguridad."
+    },
+    {
+     "id": "l16",
+     "escena": "equipo",
+     "fuente": "vtt 64-65",
+     "texto": "Al delegar, el cerebro decide las variables. Por ejemplo, Flash programa, un modelo local de código audita y uno gratuito de OpenRouter busca archivos, todos en paralelo. Lo local no te cobra nada.",
+     "lectura": "El cerebro decide las variables: Flash programa, un modelo local audita y uno gratuito busca archivos, en paralelo. Lo local no cobra."
+    },
+    {
+     "id": "l16b",
+     "escena": "equipo",
+     "dur": 2.0
+    },
+    {
+     "id": "l17",
+     "escena": "cita2",
+     "fuente": "vtt 65",
+     "texto": "Y una advertencia del profe: hay que saber delegar, porque un modelo muy pequeño se empieza a confundir.",
+     "lectura": "Hay que saber delegar: un modelo muy pequeño se empieza a confundir."
+    },
+    {
+     "id": "l17b",
+     "escena": "cita2",
+     "dur": 3.5
+    },
+    {
+     "id": "l18",
+     "escena": "pruebalo",
+     "fuente": "lms dso-02 prompt Mide y encadena",
+     "texto": "Pruébalo tú: en la lección tienes el prompt Mide y encadena. Pídele a tu orquesta un flujo con pasos que se prueban y reparan, con tiempo, tokens y costo por paso.",
+     "lectura": "Pruébalo tú. En la lección: el prompt Mide y encadena. Pide un flujo que se prueba y repara."
+    },
+    {
+     "id": "l18b",
+     "escena": "pruebalo",
+     "dur": 4.0
+    },
+    {
+     "id": "l19",
+     "escena": "cierre",
+     "fuente": "lms deepseek-orquestador: curso de dos sesiones (course.yaml), esta es la segunda",
+     "texto": "Para cerrar: mides lo que hace cada agente, encadenas y reparas, y entregas con pruebas. Con esto termina el curso. Gracias por orquestar con nosotros.",
+     "lectura": "Mides, encadenas y entregas con pruebas. Termina el curso. Gracias por orquestar."
+    },
+    {
+     "id": "l19b",
+     "escena": "cierre",
+     "dur": 4.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Qué vas a lograr",
+     "lista": [
+      "Medir tiempo, tokens, costo y aciertos de cada agente",
+      "Encadenar los pasos y reparar cuando algo falla",
+      "Entregar software verificado con pruebas"
+     ]
+    },
+    "medir": {
+     "rotulo": "Sin medir, no hay cómo mejorar",
+     "tomas": [
+      {
+       "de": "1:30",
+       "a": "1:58",
+       "recorte": [
+        303,
+        137,
+        1200,
+        675
+       ]
+      }
+     ]
+    },
+    "cita1": {
+     "cita": "Lo que no se puede medir, <em>no se puede mejorar</em>.",
+     "autor": "El profe, en la clase"
+    },
+    "reparte": {
+     "rotulo": "Un prompt reparte: Pro para lo difícil, Flash para lo sencillo",
+     "tomas": [
+      {
+       "de": "2:28",
+       "a": "2:40",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      },
+      {
+       "de": "3:36",
+       "a": "4:00",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      },
+      {
+       "de": "4:05",
+       "a": "4:35",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      }
+     ]
+    },
+    "prompt": {
+     "fuente": "vtt 03 y chat de Zoom del profe",
+     "rotulo": "Pruébalo con tu agente",
+     "donde": "Chat de tu agente",
+     "prompt": "Crea un script en Python llamado scraper.py que lea urls.txt (inventa 50 URLs de prueba) y extraiga el título y el precio. Ejecútalo en segundo plano y genera un monitor.html que se actualice cada 2 segundos. Delega lo sencillo a v4.1 flash y lo difícil a v4-pro."
+    },
+    "proveedores": {
+     "rotulo": "Proveedores: OpenRouter y Ollama",
+     "tomas": [
+      {
+       "de": "2:42",
+       "a": "3:08",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      }
+     ]
+    },
+    "monitor": {
+     "rotulo": "El monitor: identificadores, español y skill",
+     "tomas": [
+      {
+       "de": "16:25",
+       "a": "17:05",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "16:25.00",
+         "16:32.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "16:58.00",
+         "17:05.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "16:54.00",
+         "17:05.00",
+         640,
+         535,
+         600,
+         110
+        ],
+        [
+         "16:54.35",
+         "17:05.00",
+         671,
+         740,
+         339,
+         60
+        ]
+       ]
+      },
+      {
+       "de": "18:20",
+       "a": "19:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "18:59.31",
+         "19:10.00",
+         981,
+         837,
+         106,
+         65
+        ],
+        [
+         "18:20.68",
+         "18:43.34",
+         673,
+         740,
+         263,
+         60
+        ],
+        [
+         "18:49.00",
+         "19:10.00",
+         653,
+         584,
+         762,
+         117
+        ],
+        [
+         "18:20.00",
+         "18:42.32",
+         1075,
+         738,
+         339,
+         74
+        ],
+        [
+         "19:00.33",
+         "19:10.00",
+         671,
+         447,
+         265,
+         64
+        ],
+        [
+         "18:54.67",
+         "19:10.00",
+         1294,
+         135,
+         185,
+         67
+        ]
+       ]
+      },
+      {
+       "de": "19:35",
+       "a": "20:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "19:36.00",
+         "19:46.00",
+         200,
+         273,
+         400,
+         58
+        ],
+        [
+         "19:35.00",
+         "20:04.99",
+         671,
+         447,
+         265,
+         64
+        ]
+       ]
+      },
+      {
+       "de": "21:40",
+       "a": "22:40",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ]
+      },
+      {
+       "de": "24:20",
+       "a": "25:00",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "24:20.00",
+         "24:34.98",
+         200,
+         680,
+         664,
+         109
+        ],
+        [
+         "24:45.63",
+         "25:00.00",
+         151,
+         24,
+         321,
+         73
+        ]
+       ]
+      },
+      {
+       "de": "27:10",
+       "a": "27:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "27:10.00",
+         "27:34.27",
+         200,
+         680,
+         636,
+         67
+        ],
+        [
+         "27:40.95",
+         "27:55.00",
+         724,
+         398,
+         233,
+         63
+        ],
+        [
+         "27:41.63",
+         "27:52.96",
+         1034,
+         490,
+         170,
+         67
+        ]
+       ]
+      }
+     ]
+    },
+    "web": {
+     "rotulo": "Subagentes desde la web y verificación manual",
+     "tomas": [
+      {
+       "de": "37:30",
+       "a": "38:05",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "37:30.00",
+         "37:40.81",
+         551,
+         845,
+         271,
+         69
+        ],
+        [
+         "37:57.97",
+         "38:05.00",
+         197,
+         688,
+         267,
+         62
+        ],
+        [
+         "37:30.00",
+         "37:40.81",
+         183,
+         561,
+         595,
+         169
+        ],
+        [
+         "37:57.97",
+         "38:05.00",
+         183,
+         253,
+         594,
+         64
+        ],
+        [
+         "37:30.00",
+         "37:40.81",
+         199,
+         799,
+         265,
+         98
+        ],
+        [
+         "37:30.00",
+         "37:40.81",
+         309,
+         392,
+         471,
+         71
+        ],
+        [
+         "37:57.97",
+         "38:05.00",
+         180,
+         371,
+         361,
+         61
+        ]
+       ]
+      },
+      {
+       "de": "39:30",
+       "a": "40:10",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "39:40.14",
+         "39:53.01",
+         184,
+         374,
+         431,
+         250
+        ],
+        [
+         "39:40.14",
+         "39:57.30",
+         273,
+         672,
+         434,
+         154
+        ]
+       ]
+      },
+      {
+       "de": "41:00",
+       "a": "41:25",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "41:17.33",
+         "41:25.00",
+         387,
+         225,
+         270,
+         62
+        ]
+       ]
+      },
+      {
+       "de": "42:00",
+       "a": "42:40",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "42:00.00",
+         "42:09.49",
+         391,
+         225,
+         267,
+         62
+        ],
+        [
+         "42:05.20",
+         "42:18.08",
+         512,
+         501,
+         115,
+         59
+        ]
+       ]
+      }
+     ]
+    },
+    "evidencia": {
+     "rotulo": "Evidencia con cat y ls",
+     "tomas": [
+      {
+       "de": "47:07",
+       "a": "47:17",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:07.00",
+         "47:17.00",
+         650,
+         560,
+         135,
+         52
+        ],
+        [
+         "47:07.00",
+         "47:17.00",
+         549,
+         211,
+         280,
+         66
+        ]
+       ]
+      },
+      {
+       "de": "47:18",
+       "a": "47:33",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:18.00",
+         "47:33.00",
+         650,
+         448,
+         135,
+         52
+        ],
+        [
+         "47:18.00",
+         "47:21.83",
+         549,
+         211,
+         280,
+         66
+        ]
+       ]
+      }
+     ]
+    },
+    "equipo": {
+     "rotulo": "Un skill con roles: análisis con Pro, ejecución con Flash",
+     "tomas": [
+      {
+       "de": "48:30",
+       "a": "49:20",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ]
+      },
+      {
+       "de": "63:20",
+       "a": "63:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "63:33.09",
+         "63:48.92",
+         564,
+         370,
+         382,
+         63
+        ]
+       ]
+      },
+      {
+       "de": "65:15",
+       "a": "65:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "65:15.00",
+         "65:24.75",
+         1251,
+         179,
+         160,
+         60
+        ]
+       ]
+      },
+      {
+       "de": "66:00",
+       "a": "66:40",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ]
+      }
+     ]
+    },
+    "cita2": {
+     "cita": "Hay que saber delegar: si le das la tarea a un modelo muy pequeño, <em>se empieza a confundir</em>.",
+     "autor": "El profe, en la clase"
+    },
+    "pruebalo": {
+     "fuente": "lms dso-02",
+     "rotulo": "Pruébalo tú",
+     "enlace": "jmd-learn.online/lessons/dso-02/",
+     "pasos": [
+      "Abre la lección y copia el prompt «Mide y encadena»",
+      "Pídele a tu orquesta un flujo programa, prueba, revisa y repara",
+      "Registra tiempo, tokens y costo de cada paso"
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que te llevas",
+    "puntos": [
+     "Medir tiempo, tokens, costo y aciertos de cada agente",
+     "Encadenar los pasos y reparar cuando algo falla",
+     "Entregar con pruebas, no con fe"
+    ],
+    "etiqueta": "Fin del curso",
+    "proxima": "",
+    "tema": "Gracias por orquestar"
+   }
+  },
+  "paso": {
+   "titulo": "Reparte, mide y <em>comprueba</em> paso a paso",
+   "tag": "Paso a paso",
+   "segmentos": [
+    {
+     "id": "p01",
+     "escena": "portada",
+     "texto": "Paso a paso: cómo se armó en clase una orquesta que reparte, mide y comprueba el trabajo de sus agentes. DeepSeek, el orquestador, sesión dos.",
+     "lote": "_paso",
+     "fuente": "vtt 00-02",
+     "lectura": "Paso a paso: una orquesta que reparte, mide y comprueba el trabajo de sus agentes."
+    },
+    {
+     "id": "p02",
+     "escena": "logra",
+     "texto": "Al terminar vas a saber hacer tres cosas. Repartir el trabajo entre un modelo Pro y uno Flash con un solo prompt. Ver el identificador y el progreso de cada agente en un monitor. Y comprobar el resultado con evidencia, no con fe. Son siete pasos.",
+     "lote": "_paso",
+     "fuente": "lms dso-02 objetivos",
+     "lectura": "Vas a repartir el trabajo entre Pro y Flash, ver el progreso de cada agente y comprobar con evidencia. Son siete pasos."
+    },
+    {
+     "id": "p03",
+     "escena": "repartir",
+     "texto": "Paso uno: reparte el trabajo con un prompt. Abre tu agente en DeepSeek y pega el pedido: un scraper en Python que lea cincuenta direcciones de prueba y extraiga el título y el precio, y un monitor en HTML que se actualice solo.",
+     "lote": "_paso",
+     "fuente": "vtt 02-04",
+     "lectura": "Paso 1. Pega el pedido: un scraper en Python con cincuenta direcciones y un monitor HTML."
+    },
+    {
+     "id": "p04",
+     "escena": "repartir",
+     "texto": "Lo importante está al final: lo sencillo se delega a Flash, y lo difícil a Pro. Mira cómo el agente analiza el pedido, decide a quién delegar y empieza a escribir los archivos.",
+     "lote": "_paso",
+     "fuente": "vtt 02-04",
+     "lectura": "Lo sencillo va a Flash y lo difícil a Pro. El agente analiza el pedido y escribe los archivos."
+    },
+    {
+     "id": "p04b",
+     "escena": "repartir",
+     "dur": 2.0
+    },
+    {
+     "id": "p05",
+     "escena": "monitor",
+     "texto": "Paso dos: abre el monitor. Cuando el scraper termina, el navegador muestra el progreso completo y las líneas del registro. Para saber qué hizo cada agente, pide un orquestador en un puerto local, con un botón que lance a Pro y a un subagente Flash.",
+     "lote": "_paso",
+     "fuente": "vtt 05-16",
+     "lectura": "Paso 2. Abre el monitor y pide un orquestador con un botón que lance a Pro y a un subagente Flash."
+    },
+    {
+     "id": "p06",
+     "escena": "monitor",
+     "texto": "Fíjate en los identificadores. La ejecución tiene el suyo, el trabajo en segundo plano tiene otro y cada subagente también. Así sabes qué agente hizo qué, y por qué lo que no se puede medir, no se puede mejorar.",
+     "lote": "_paso",
+     "fuente": "vtt 16-18",
+     "lectura": "La ejecución, el trabajo y cada subagente tienen su identificador. Lo que no se mide, no se mejora."
+    },
+    {
+     "id": "p06b",
+     "escena": "monitor",
+     "dur": 2.0
+    },
+    {
+     "id": "p07",
+     "escena": "español",
+     "texto": "Paso tres: pide las salidas en español. Al principio todo salía en inglés y el tablero no se entendía. Pide que los agentes y las tareas en segundo plano respondan en español, y que puedas ver el reporte en Markdown y el JSON de cada tarea.",
+     "lote": "_paso",
+     "fuente": "vtt 18-21",
+     "lectura": "Paso 3. Pide salidas en español, el reporte en Markdown y el JSON de cada tarea."
+    },
+    {
+     "id": "p08",
+     "escena": "español",
+     "texto": "Pide también poder crear subagentes desde la terminal y desde la web. El agente reúne tres mejoras: salidas en español, un visor de informes dentro de la página y la creación de tareas desde los dos lados.",
+     "lote": "_paso",
+     "fuente": "pantalla 22:10",
+     "lectura": "También crear subagentes desde la terminal y desde la web, con visor de informes."
+    },
+    {
+     "id": "p08b",
+     "escena": "español",
+     "dur": 2.0
+    },
+    {
+     "id": "p09",
+     "escena": "skill",
+     "texto": "Paso cuatro: guarda el tablero como skill o como plugin. El plugin genera un archivo exportable, pero solo funciona dentro del entorno de DeepSeek. El skill es universal: lo puedes llevar a otras herramientas. En clase se probó como skill.",
+     "lote": "_paso",
+     "fuente": "vtt 26-27",
+     "lectura": "Paso 4. El plugin solo funciona en DeepSeek. El skill es universal: se probó como skill."
+    },
+    {
+     "id": "p09b",
+     "escena": "skill",
+     "dur": 2.0
+    },
+    {
+     "id": "p10",
+     "escena": "subagente",
+     "texto": "Paso cinco: crea un subagente desde la web. En el monitor web pide un pipeline que muestre el progreso por etapas. Si una tarea demora demasiado, se delega a Pro y no pierdes nada del avance.",
+     "lote": "_paso",
+     "fuente": "vtt 37-39",
+     "lectura": "Paso 5. Un pipeline muestra el avance por etapas. Si demora, se delega a Pro."
+    },
+    {
+     "id": "p11",
+     "escena": "subagente",
+     "texto": "Después crea un subagente con una tarea concreta: agregar un botón para actualizar la página del monitor. La tarea aparece en la lista y, al terminar, entrega un informe en Markdown.",
+     "lote": "_paso",
+     "fuente": "vtt 39-41",
+     "lectura": "Crea un subagente: agregar un botón para actualizar la página. Entrega un informe."
+    },
+    {
+     "id": "p12",
+     "escena": "subagente",
+     "texto": "Lee el informe con calma. Avisa que no hubo pruebas en el navegador y pide una verificación manual antes de dar el parche por bueno.",
+     "lote": "_paso",
+     "fuente": "vtt 41-42",
+     "lectura": "Lee el informe: pide una verificación manual antes de aceptar el parche."
+    },
+    {
+     "id": "p12b",
+     "escena": "subagente",
+     "dur": 2.0
+    },
+    {
+     "id": "p13",
+     "escena": "evidencia",
+     "texto": "Paso seis: comprueba con evidencia. Pide que el subagente cree y edite un archivo desde la terminal. Su informe tiene que decir que se comprobó con cat que el archivo existe y con ls que aparece en la carpeta.",
+     "lote": "_paso",
+     "fuente": "vtt 46-47",
+     "voz": "Paso seis: comprueba con evidencia. Pide que el subagente cree y edite un archivo desde la terminal. Su informe tiene que decir que se comprobó con cat que el archivo existe y con ele ese que aparece en la carpeta.",
+     "lectura": "Paso 6. El informe debe decir que se comprobó con cat y con ls."
+    },
+    {
+     "id": "p14",
+     "escena": "evidencia",
+     "texto": "Ahí está la línea del archivo. Eso es evidencia, no fe.",
+     "lote": "_paso",
+     "fuente": "vtt 47",
+     "lectura": "Ahí está la línea del archivo: evidencia, no fe."
+    },
+    {
+     "id": "p14b",
+     "escena": "evidencia",
+     "dur": 2.0
+    },
+    {
+     "id": "p15",
+     "escena": "equipo",
+     "texto": "Paso siete: pide un skill reutilizable que arme el mismo tablero y delegue a los modelos que tengas disponibles, de Ollama y de OpenRouter. El análisis lo hace Pro y la ejecución, Flash. Si no defines roles, él arma el equipo: un investigador, un programador y un especialista en seguridad.",
+     "lote": "_p15",
+     "fuente": "vtt 47-49 y 60",
+     "lectura": "Paso 7. Un skill con roles: Pro analiza y Flash ejecuta."
+    },
+    {
+     "id": "p16",
+     "escena": "equipo",
+     "texto": "Al delegar, el cerebro decide las variables: qué modelo programa, cuál audita y cuál busca archivos. Pero hay que saber delegar: si la tarea cae en un modelo muy pequeño, se empieza a confundir.",
+     "lote": "_paso",
+     "fuente": "vtt 64-65",
+     "lectura": "El cerebro decide quién programa, audita y busca. Un modelo muy pequeño se confunde."
+    },
+    {
+     "id": "p16b",
+     "escena": "equipo",
+     "dur": 2.0
+    },
+    {
+     "id": "p17",
+     "escena": "pruebalo",
+     "texto": "Pruébalo tú. En la lección tienes el prompt Mide y encadena. Pídele a tu orquesta un flujo con pasos que se repiten hasta pasar las pruebas, y registra el tiempo, los tokens y el costo de cada paso.",
+     "lote": "_paso",
+     "fuente": "lms dso-02 prompt Mide y encadena",
+     "lectura": "Pruébalo: pide un flujo y registra tiempo, tokens y costo de cada paso."
+    },
+    {
+     "id": "p17b",
+     "escena": "pruebalo",
+     "dur": 3.0
+    },
+    {
+     "id": "p18",
+     "escena": "cierre",
+     "texto": "Y listo: repartiste el trabajo, mediste a cada agente y comprobaste con evidencia. Con esto termina el curso. Gracias por orquestar con nosotros.",
+     "lote": "_paso",
+     "fuente": "lms deepseek-orquestador: curso de dos sesiones (course.yaml), esta es la segunda",
+     "lectura": "Repartiste, mediste y comprobaste. Con esto termina el curso. Gracias por orquestar."
+    },
+    {
+     "id": "p18b",
+     "escena": "cierre",
+     "dur": 3.0
+    }
+   ],
+   "escenas": {
+    "portada": {
+     "min": 4
+    },
+    "logra": {
+     "rotulo": "Lo que vas a lograr",
+     "lista": [
+      "Repartir el trabajo entre Pro y Flash con un prompt",
+      "Ver el identificador y el progreso de cada agente",
+      "Comprobar el resultado con evidencia, no con fe"
+     ]
+    },
+    "repartir": {
+     "rotulo": "Reparte el trabajo con un prompt",
+     "paso": "Prompt",
+     "tomas": [
+      {
+       "de": "2:28",
+       "a": "2:40",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      },
+      {
+       "de": "3:36",
+       "a": "4:00",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ]
+      },
+      {
+       "de": "4:05",
+       "a": "4:35",
+       "recorte": [
+        290,
+        40,
+        1222,
+        688
+       ],
+       "difuminar": [
+        [
+         "4:05.00",
+         "4:07.70",
+         487,
+         349,
+         691,
+         69
+        ]
+       ]
+      }
+     ]
+    },
+    "monitor": {
+     "rotulo": "Abre el monitor y busca los identificadores",
+     "paso": "Monitor",
+     "tomas": [
+      {
+       "de": "16:25",
+       "a": "17:05",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "16:25.00",
+         "16:32.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "16:58.00",
+         "17:05.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "16:54.00",
+         "17:05.00",
+         640,
+         535,
+         600,
+         110
+        ]
+       ]
+      },
+      {
+       "de": "18:20",
+       "a": "19:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "18:20.00",
+         "19:10.00",
+         673,
+         702,
+         671,
+         213
+        ],
+        [
+         "18:27.67",
+         "18:44.97",
+         1066,
+         510,
+         192,
+         115
+        ],
+        [
+         "18:44.97",
+         "19:10.00",
+         1067,
+         330,
+         191,
+         125
+        ],
+        [
+         "18:20.00",
+         "18:24.55",
+         871,
+         539,
+         197,
+         77
+        ],
+        [
+         "18:57.95",
+         "19:10.00",
+         673,
+         549,
+         339,
+         60
+        ],
+        [
+         "18:49.29",
+         "19:02.27",
+         1073,
+         596,
+         339,
+         65
+        ]
+       ]
+      },
+      {
+       "de": "19:35",
+       "a": "20:10",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "19:36.00",
+         "19:46.00",
+         200,
+         273,
+         400,
+         58
+        ],
+        [
+         "19:48.90",
+         "20:10.00",
+         669,
+         444,
+         269,
+         98
+        ],
+        [
+         "19:44.57",
+         "19:57.55",
+         667,
+         790,
+         474,
+         65
+        ]
+       ]
+      }
+     ]
+    },
+    "español": {
+     "rotulo": "Pide las salidas en español",
+     "paso": "Español",
+     "tomas": [
+      {
+       "de": "21:40",
+       "a": "22:40",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "22:30.00",
+         "22:40.00",
+         585,
+         686,
+         252,
+         62
+        ],
+        [
+         "21:40.42",
+         "22:40.00",
+         667,
+         440,
+         270,
+         89
+        ],
+        [
+         "21:50.87",
+         "22:01.33",
+         1067,
+         248,
+         191,
+         70
+        ],
+        [
+         "22:18.75",
+         "22:36.17",
+         1066,
+         248,
+         192,
+         72
+        ],
+        [
+         "22:18.75",
+         "22:29.20",
+         1073,
+         440,
+         271,
+         79
+        ],
+        [
+         "22:18.75",
+         "22:29.20",
+         9,
+         779,
+         392,
+         60
+        ],
+        [
+         "22:01.33",
+         "22:11.78",
+         1073,
+         452,
+         271,
+         55
+        ]
+       ]
+      },
+      {
+       "de": "24:20",
+       "a": "25:00",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "24:20.00",
+         "24:32.00",
+         200,
+         680,
+         637,
+         68
+        ],
+        [
+         "24:44.05",
+         "24:54.50",
+         736,
+         496,
+         241,
+         63
+        ],
+        [
+         "24:51.01",
+         "25:00.00",
+         9,
+         779,
+         392,
+         60
+        ]
+       ]
+      }
+     ]
+    },
+    "skill": {
+     "rotulo": "Guárdalo como skill, no solo como plugin",
+     "paso": "Skill",
+     "tomas": [
+      {
+       "de": "27:10",
+       "a": "27:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "27:12.00",
+         "27:14.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "27:20.00",
+         "27:30.00",
+         200,
+         680,
+         400,
+         58
+        ],
+        [
+         "27:44.00",
+         "27:55.00",
+         1029,
+         393,
+         178,
+         164
+        ],
+        [
+         "27:45.55",
+         "27:55.00",
+         988,
+         607,
+         271,
+         85
+        ],
+        [
+         "27:50.84",
+         "27:55.00",
+         587,
+         766,
+         280,
+         60
+        ],
+        [
+         "27:48.20",
+         "27:55.00",
+         495,
+         606,
+         339,
+         67
+        ],
+        [
+         "27:21.71",
+         "27:29.66",
+         988,
+         680,
+         343,
+         71
+        ],
+        [
+         "27:50.84",
+         "27:55.00",
+         505,
+         396,
+         115,
+         60
+        ]
+       ]
+      }
+     ]
+    },
+    "subagente": {
+     "rotulo": "Crea un subagente desde la web",
+     "paso": "Subagente",
+     "tomas": [
+      {
+       "de": "37:30",
+       "a": "38:05",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "37:30.00",
+         "37:37.32",
+         612,
+         845,
+         205,
+         61
+        ],
+        [
+         "37:49.09",
+         "38:05.00",
+         258,
+         817,
+         333,
+         60
+        ],
+        [
+         "37:30.00",
+         "37:40.47",
+         195,
+         668,
+         165,
+         60
+        ],
+        [
+         "37:57.70",
+         "38:05.00",
+         594,
+         203,
+         191,
+         70
+        ],
+        [
+         "37:57.70",
+         "38:05.00",
+         181,
+         324,
+         356,
+         61
+        ]
+       ]
+      },
+      {
+       "de": "39:30",
+       "a": "40:10",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "39:39.93",
+         "39:57.16",
+         194,
+         377,
+         1110,
+         474
+        ],
+        [
+         "39:39.93",
+         "39:52.86",
+         927,
+         228,
+         184,
+         60
+        ],
+        [
+         "39:44.24",
+         "39:57.16",
+         929,
+         130,
+         184,
+         60
+        ],
+        [
+         "39:47.98",
+         "39:56.60",
+         260,
+         256,
+         202,
+         57
+        ],
+        [
+         "39:39.93",
+         "39:52.86",
+         200,
+         149,
+         246,
+         63
+        ]
+       ]
+      },
+      {
+       "de": "41:00",
+       "a": "41:25",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "41:17.32",
+         "41:25.00",
+         386,
+         220,
+         277,
+         69
+        ]
+       ]
+      },
+      {
+       "de": "42:00",
+       "a": "42:40",
+       "recorte": [
+        0,
+        118,
+        1422,
+        800
+       ],
+       "difuminar": [
+        [
+         "42:06.00",
+         "42:14.00",
+         338,
+         335,
+         330,
+         54
+        ],
+        [
+         "42:00.00",
+         "42:13.86",
+         386,
+         220,
+         277,
+         69
+        ],
+        [
+         "42:00.00",
+         "42:29.23",
+         197,
+         611,
+         966,
+         87
+        ],
+        [
+         "42:09.55",
+         "42:22.47",
+         1115,
+         502,
+         140,
+         61
+        ],
+        [
+         "42:26.78",
+         "42:39.70",
+         502,
+         832,
+         291,
+         60
+        ]
+       ]
+      }
+     ]
+    },
+    "evidencia": {
+     "rotulo": "Comprueba con cat y ls",
+     "paso": "Evidencia",
+     "tomas": [
+      {
+       "de": "47:07",
+       "a": "47:17",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:07.00",
+         "47:17.00",
+         650,
+         560,
+         135,
+         52
+        ]
+       ]
+      },
+      {
+       "de": "47:18",
+       "a": "47:33",
+       "recorte": [
+        455,
+        114,
+        1057,
+        595
+       ],
+       "difuminar": [
+        [
+         "47:18.00",
+         "47:33.00",
+         650,
+         448,
+         135,
+         52
+        ],
+        [
+         "47:18.00",
+         "47:21.35",
+         549,
+         212,
+         280,
+         65
+        ],
+        [
+         "47:30.76",
+         "47:33.00",
+         1172,
+         177,
+         312,
+         90
+        ]
+       ]
+      }
+     ]
+    },
+    "equipo": {
+     "rotulo": "Un skill con roles y modelos",
+     "paso": "Roles",
+     "tomas": [
+      {
+       "de": "48:30",
+       "a": "49:20",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": []
+      },
+      {
+       "de": "63:20",
+       "a": "63:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "63:36.74",
+         "63:47.01",
+         155,
+         28,
+         311,
+         66
+        ],
+        [
+         "63:28.17",
+         "63:48.71",
+         1206,
+         190,
+         276,
+         60
+        ],
+        [
+         "63:20.00",
+         "63:55.00",
+         513,
+         570,
+         450,
+         118
+        ]
+       ]
+      },
+      {
+       "de": "65:15",
+       "a": "65:55",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "65:15.00",
+         "65:55.00",
+         1245,
+         483,
+         190,
+         92
+        ],
+        [
+         "65:15.00",
+         "65:49.73",
+         1253,
+         777,
+         181,
+         65
+        ]
+       ]
+      },
+      {
+       "de": "66:00",
+       "a": "66:40",
+       "recorte": [
+        0,
+        40,
+        1512,
+        850
+       ],
+       "difuminar": [
+        [
+         "66:00.00",
+         "66:40.00",
+         1245,
+         503,
+         144,
+         72
+        ],
+        [
+         "66:00.00",
+         "66:37.26",
+         1253,
+         777,
+         181,
+         65
+        ]
+       ]
+      }
+     ]
+    },
+    "pruebalo": {
+     "fuente": "lms dso-02",
+     "rotulo": "Pruébalo tú",
+     "enlace": "jmd-learn.online/lessons/dso-02/",
+     "pasos": [
+      "Abre la lección y copia el prompt «Mide y encadena»",
+      "Pídele a tu orquesta un flujo programa, prueba, revisa y repara",
+      "Registra tiempo, tokens y costo de cada paso"
+     ]
+    }
+   },
+   "cierre": {
+    "titulo": "Lo que lograste",
+    "puntos": [
+     "Repartiste el trabajo entre Pro y Flash",
+     "Viste el identificador de cada agente",
+     "Comprobaste con evidencia, no con fe"
+    ],
+    "etiqueta": "Fin del curso",
+    "proxima": "",
+    "tema": "Gracias por orquestar",
+    "fuente": "lms deepseek-orquestador: curso de dos sesiones (course.yaml)"
+   }
+  }
+ }
+}

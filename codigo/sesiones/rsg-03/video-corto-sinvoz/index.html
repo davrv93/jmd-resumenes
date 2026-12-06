@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Ready Set Go · Clase 3 · Arte, animación y música con IA · corto · sin voz</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; }
+      #base { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 80% 0%, #f5a62322, transparent 60%), #0b0f17; }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="63.350" data-width="1920" data-height="1080">
+      <div id="base"></div>
+      <div id="portada" data-composition-id="portada" data-composition-src="compositions/portada.html" data-start="0.000" data-duration="6.280" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="historia" data-composition-id="historia" data-composition-src="compositions/historia.html" data-start="6.280" data-duration="11.440" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="pedido" data-composition-id="pedido" data-composition-src="compositions/pedido.html" data-start="17.720" data-duration="14.280" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="hoja" data-composition-id="hoja" data-composition-src="compositions/hoja.html" data-start="32.000" data-duration="8.690" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="skill" data-composition-id="skill" data-composition-src="compositions/skill.html" data-start="40.690" data-duration="12.450" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="53.140" data-duration="10.210" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="63.350" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="63.350" data-track-index="4" data-volume="0.9"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

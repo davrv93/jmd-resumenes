@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #7aa2ff; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #7aa2ff30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #7aa2ff18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:240px; top:118px; width:1440px; height:810px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.eti { position:absolute; left:160px; top:120px; font:800 64px "Outfit", sans-serif; color:#fff; }
+.enlace { position:absolute; left:160px; top:260px; max-width:1600px; padding:30px 44px; border-radius:20px; background:#11161f; border:2px solid var(--ac);
+  font:600 44px/1.25 "JetBrains Mono", monospace; color:var(--ac); word-break:break-all; }
+.pts { position:absolute; left:160px; top:470px; width:1500px; list-style:none; display:flex; flex-direction:column; gap:28px; }
+.pts li { display:flex; gap:26px; align-items:flex-start; font:600 40px/1.2 "Inter", sans-serif; color:#fff; }
+.pts li b { flex:none; width:56px; height:56px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 30px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }</style>
+<div id="root" data-composition-id="pruebalo" data-width="1920" data-height="1080">
+<div class="fondo"></div>
+<div class="eti" id="pruebalo-eti">Pruébalo tú</div>
+<div class="enlace" id="pruebalo-enlace">jmd-learn.online/lessons/dso-02/</div>
+<ul class="pts"><li id="pruebalo-p0"><b>1</b><span>Abre la lección y copia el prompt «Mide y encadena»</span></li>
+<li id="pruebalo-p1"><b>2</b><span>Pídele a tu orquesta un flujo programa, prueba, revisa y repara</span></li>
+<li id="pruebalo-p2"><b>3</b><span>Registra tiempo, tokens y costo de cada paso</span></li></ul>
+</div>
+<script>
+(function () {
+  const q = (s) => "#pruebalo-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.from(q("eti"), { opacity: 0, y: -20, duration: 0.5, ease: "power2.out" }, 0.1);
+  tl.from(q("enlace"), { opacity: 0, y: 30, duration: 0.6, ease: "power3.out" }, 0.4);
+  tl.from(q("p0"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 1.00);
+  tl.from(q("p1"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 1.80);
+  tl.from(q("p2"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 2.60);
+  tl.to([q("eti"), q("enlace"), "#pruebalo .pts"], { opacity: 0, duration: 0.3 }, 13.97);
+  window.__timelines["pruebalo"] = tl;
+})();
+</script>
+</template></body></html>

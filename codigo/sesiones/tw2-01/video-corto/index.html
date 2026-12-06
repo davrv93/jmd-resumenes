@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Tienda web con facturación electrónica · Grupo 2 · Sesión 1 · Tu tienda y tu catálogo · corto</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; }
+      #base { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 80% 0%, #5ec8a622, transparent 60%), #0b0f17; }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="59.208" data-width="1920" data-height="1080">
+      <div id="base"></div>
+      <div id="portada" data-composition-id="portada" data-composition-src="compositions/portada.html" data-start="0.000" data-duration="5.980" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="sunat" data-composition-id="sunat" data-composition-src="compositions/sunat.html" data-start="5.980" data-duration="16.220" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="beta" data-composition-id="beta" data-composition-src="compositions/beta.html" data-start="22.200" data-duration="12.578" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="facturador" data-composition-id="facturador" data-composition-src="compositions/facturador.html" data-start="34.778" data-duration="12.820" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="47.598" data-duration="11.610" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="59.208" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="voz" class="clip" src="assets/audio/voz.wav" data-start="0" data-duration="59.208" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="59.208" data-track-index="4" data-volume="0.22"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

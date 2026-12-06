@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a623; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a62330, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a62318, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.marca { position:absolute; left:160px; top:100px; display:flex; align-items:center; gap:18px; }
+.marca img { width:84px; height:84px; }
+.marca span { font:700 30px "Outfit", sans-serif; color:#fff; letter-spacing:.5px; }
+.curso { position:absolute; left:160px; top:270px; font:700 34px "Outfit", sans-serif; color:var(--ac); letter-spacing:2px; text-transform:uppercase; max-width:1500px; }
+h1 { position:absolute; left:156px; top:330px; width:1560px; font:900 92px/1.04 "Outfit", sans-serif; color:#fff; letter-spacing:-1px; }
+h1 em { font-style:normal; color:var(--ac); }
+.sub { position:absolute; left:160px; top:660px; font:400 36px "Inter", sans-serif; color:#c9d1dc; }
+.sub i { color:var(--ac); font-style:normal; padding:0 8px; }
+.tag { position:absolute; left:160px; top:740px; padding:12px 26px; border-radius:40px; border:2px solid var(--ac); color:#fff; font:600 28px "Inter", sans-serif; }</style>
+<div id="root" data-composition-id="portada" data-width="1920" data-height="1080">
+<div class="fondo" id="portada-bg"></div>
+<div class="marca" id="portada-marca"><img src="assets/img/jmd-logo-blanco.svg" alt=""><span>JMD Learning</span></div>
+<div class="curso" id="portada-curso">Ready Set Go</div>
+<h1 id="portada-tit">Primero la historia, <em>después</em> el arte</h1>
+<div class="sub" id="portada-sub">Clase 3 · Arte, animación y música con IA <i>·</i> jueves 3 de diciembre de 2026</div>
+<div class="tag" id="portada-tag">Resumen en 1 minuto</div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#portada-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("bg"), { scale: 1.12 }, { scale: 1.0, duration: 6.28, ease: "none" }, 0);
+  tl.from(q("marca"), { opacity: 0, y: -20, duration: 0.6, ease: "power2.out" }, 0.2);
+  tl.from(q("curso"), { opacity: 0, x: -40, duration: 0.6, ease: "power3.out" }, 0.45);
+  tl.from(q("tit"), { opacity: 0, y: 40, duration: 0.8, ease: "power3.out" }, 0.65);
+  tl.from(q("sub"), { opacity: 0, y: 20, duration: 0.6, ease: "power2.out" }, 1.1);
+  tl.from(q("tag"), { opacity: 0, scale: 0.9, duration: 0.5, ease: "back.out(2)" }, 1.5);
+  tl.to([q("curso"), q("tit"), q("sub"), q("tag"), q("marca")], { opacity: 0, y: -16, duration: 0.35, ease: "power2.in", stagger: 0.03 }, 5.83);
+  window.__timelines["portada"] = tl;
+})();
+</script>
+</template></body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a524; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a52430, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a52418, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.eti { position:absolute; left:160px; top:130px; font:800 64px "Outfit", sans-serif; color:#fff; }
+.pts { position:absolute; left:160px; top:290px; width:1500px; list-style:none; display:flex; flex-direction:column; gap:36px; }
+.pts li { display:flex; gap:28px; align-items:flex-start; font:600 46px/1.2 "Inter", sans-serif; color:#fff; }
+.pts li b { flex:none; width:64px; height:64px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; margin-top:-2px; }</style>
+<div id="root" data-composition-id="ideas" data-width="1920" data-height="1080">
+<div class="fondo"></div>
+<div class="eti" id="ideas-eti">Ideas que salieron en clase</div>
+<ul class="pts"><li id="ideas-p0"><b>1</b><span>Un lápiz con ojos y boca que se mueve como persona</span></li>
+<li id="ideas-p1"><b>2</b><span>Un perro que hace barras en una playa de Brasil</span></li>
+<li id="ideas-p2"><b>3</b><span>Una paloma que come palomitas de maíz</span></li>
+<li id="ideas-p3"><b>4</b><span>Un lagarto con armadura, estilo anime</span></li></ul>
+</div>
+<script>
+(function () {
+  const q = (s) => "#ideas-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.from(q("eti"), { opacity: 0, y: -20, duration: 0.5, ease: "power2.out" }, 0.1);
+  tl.from(q("p0"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 0.50);
+  tl.from(q("p1"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 2.10);
+  tl.from(q("p2"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 3.70);
+  tl.from(q("p3"), { opacity: 0, x: -40, duration: 0.55, ease: "power3.out" }, 5.30);
+  tl.to([q("eti"), "#ideas .pts"], { opacity: 0, duration: 0.3 }, 22.69);
+  window.__timelines["ideas"] = tl;
+})();
+</script>
+</template></body></html>

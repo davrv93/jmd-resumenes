@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Claude CLI: ingeniería de software agéntica · Sesión 1 · Configuración avanzada, agentes, skills, hooks y MCP · corto</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; }
+      #base { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 80% 0%, #e08a5a22, transparent 60%), #0b0f17; }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="58.030" data-width="1920" data-height="1080">
+      <div id="base"></div>
+      <div id="portada" data-composition-id="portada" data-composition-src="compositions/portada.html" data-start="0.000" data-duration="5.970" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="contexto" data-composition-id="contexto" data-composition-src="compositions/contexto.html" data-start="5.970" data-duration="10.610" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="permisos" data-composition-id="permisos" data-composition-src="compositions/permisos.html" data-start="16.580" data-duration="9.560" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="anecdota" data-composition-id="anecdota" data-composition-src="compositions/anecdota.html" data-start="26.140" data-duration="9.900" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="plan" data-composition-id="plan" data-composition-src="compositions/plan.html" data-start="36.040" data-duration="9.670" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="45.710" data-duration="12.320" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="58.030" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="voz" class="clip" src="assets/audio/voz.wav" data-start="0" data-duration="58.030" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="58.030" data-track-index="4" data-volume="0.22"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

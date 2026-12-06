@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #7aa2ff; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #7aa2ff30, transparent 62%), radial-gradient(900px 700px at 8% 100%, #7aa2ff18, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:240px; top:118px; width:1440px; height:810px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.pasos { position:absolute; left:80px; top:16px; width:1760px; }
+.pasos ol { list-style:none; display:flex; gap:8px; height:66px; }
+.pasos li { flex:1 1 0; min-width:0; display:flex; align-items:center; gap:10px; padding:0 14px 0 10px; border-radius:16px;
+  background:rgba(255,255,255,.07); color:#8d97a6; font:600 21px "Inter", sans-serif; }
+.pasos li.act { flex:2.3 1 0; background:var(--ac); color:#0b0f17; font-weight:800; }
+.pasos li.hecho { color:#e8edf4; border:2px solid var(--ac); }
+.pasos li b { flex:none; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background:rgba(255,255,255,.14); font:800 20px "Outfit", sans-serif; color:inherit; }
+.pasos li.act b { background:#0b0f17; color:var(--ac); }
+.pasos li span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.prog { margin-top:10px; height:6px; border-radius:3px; background:rgba(255,255,255,.14); overflow:hidden; }
+.fill { width:100%; height:100%; background:var(--ac); transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="español" data-width="1920" data-height="1080">
+<div class="fondo"></div>
+<div class="marco" id="español-marco" data-layout-allow-overflow><div class="lente" id="español-lente">
+<video id="español-vid" class="clip" src="assets/clips/español.mp4" data-start="0" data-duration="28.700" muted playsinline style="position:absolute;left:0;top:0;width:1440px;height:810px"></video>
+</div></div>
+<div class="chip" id="español-chip"><b>3</b><span>Pide las salidas en español</span></div>
+<div class="pasos" id="español-pasos"><ol><li class="hecho"><b>✓</b><span>Prompt</span></li><li class="hecho"><b>✓</b><span>Monitor</span></li><li class="act"><b>3</b><span>Español</span></li><li class=""><b>4</b><span>Skill</span></li><li class=""><b>5</b><span>Subagente</span></li><li class=""><b>6</b><span>Evidencia</span></li><li class=""><b>7</b><span>Roles</span></li></ol><div class="prog"><div class="fill" id="español-fill"></div></div></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#español-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.from(q("marco"), { opacity: 0, y: 26, duration: 0.45, ease: "power2.out" }, 0);
+  tl.from(q("chip"), { opacity: 0, x: -30, duration: 0.45, ease: "power2.out" }, 0.15);
+  tl.to([q("marco"), q("chip")], { opacity: 0, duration: 0.3, ease: "power1.in" }, 28.38);
+  tl.from(q("pasos"), { opacity: 0, y: -16, duration: 0.45, ease: "power2.out" }, 0.05);
+  tl.fromTo(q("fill"), { scaleX: 0.3297 }, { scaleX: 0.4490, duration: 28.70, ease: "none" }, 0);
+  tl.to(q("pasos"), { opacity: 0, duration: 0.3, ease: "power1.in" }, 28.38);
+  window.__timelines["español"] = tl;
+})();
+</script>
+</template></body></html>

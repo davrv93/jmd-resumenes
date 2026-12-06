@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a623; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a62330, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a62318, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.chip { left:190px; top:62px; height:auto; padding:10px 26px 10px 12px; border-radius:50px; background:rgba(8,11,18,.78); }
+.chip b { width:54px; height:54px; font-size:28px; }
+.chip span { font-size:30px; max-width:900px; white-space:nowrap; }
+
+.sub { position:absolute; left:0; top:860px; width:1920px; height:190px; display:flex; align-items:flex-end; justify-content:center; text-align:center; }
+.sub span { font:600 62px/1.2 "Inter", sans-serif; color:#fff; padding:14px 40px 16px; border-radius:20px; background:rgba(8,11,18,.80); }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.780"><span>Ready Set Go, clase tres: arte,<br>animación y música con IA.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="6.630" data-duration="4.520"><span>Primero la historia,<br>después el arte.</span></div>
+<div id="sub2" class="clip sub ancho" data-start="11.170" data-duration="6.650"><span>Define quién es tu personaje, su<br>antagonista y su premio.</span></div>
+<div id="sub3" class="clip sub" data-start="18.070" data-duration="7.520"><span>Un pedido completo: estilo,<br>vestuario, pose, iluminación,</span></div>
+<div id="sub4" class="clip sub" data-start="25.610" data-duration="6.490"><span>cámara y fondo. Y<br>un prompt negativo.</span></div>
+<div id="sub5" class="clip sub" data-start="32.350" data-duration="6.260"><span>Pide primero una hoja de<br>personaje: de frente, de tres</span></div>
+<div id="sub6" class="clip sub" data-start="38.630" data-duration="2.160"><span>cuartos y de espaldas.</span></div>
+<div id="sub7" class="clip sub" data-start="41.040" data-duration="4.020"><span>Una skill le da a DeepSeek la<br>habilidad de crear videojuegos y</span></div>
+<div id="sub8" class="clip sub" data-start="45.080" data-duration="6.760"><span>te dice qué le falta a tu juego.</span></div>
+<div id="sub9" class="clip sub ancho" data-start="53.490" data-duration="3.375"><span>Jueves 10 de diciembre, 9:15 p.</span></div>
+<div id="sub10" class="clip sub ancho" data-start="56.885" data-duration="2.815"><span>m.: tu juego terminado y<br>publicado.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

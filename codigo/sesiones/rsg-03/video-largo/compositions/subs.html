@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a623; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a62330, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a62318, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.sub { position:absolute; left:720px; top:950px; width:1040px; height:110px; display:flex; align-items:center; justify-content:flex-start; }
+.sub.ancho { left:160px; width:1600px; justify-content:center; text-align:center; }
+.sub span { font:600 40px/1.18 "Inter", sans-serif; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.barra { position:absolute; left:160px; top:944px; width:1600px; height:4px; border-radius:2px; background:var(--ac); opacity:.85; transform-origin:0 50%; }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div class="barra" id="subs-barra"></div>
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="5.040"><span>Ready Set Go, clase tres. Este es el<br>resumen de cinco minutos: cómo darle arte,</span></div>
+<div id="sub1" class="clip sub ancho" data-start="5.660" data-duration="4.110"><span>animación y vida a tu videojuego con<br>inteligencia artificial.</span></div>
+<div id="sub2" class="clip sub ancho" data-start="10.020" data-duration="2.180"><span>En esta clase viste cuatro cosas.</span></div>
+<div id="sub3" class="clip sub ancho" data-start="12.220" data-duration="2.520"><span>Primero, cómo la historia define el arte.</span></div>
+<div id="sub4" class="clip sub ancho" data-start="14.760" data-duration="4.620"><span>Segundo, cómo pedir un personaje completo<br>y mantenerlo igual en cada pose.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="19.400" data-duration="4.580"><span>Tercero, cómo generar todos los cuadros de<br>animación en una sola petición.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="24.000" data-duration="3.940"><span>Y cuarto, cómo documentar tu juego y darle<br>a tu agente una skill.</span></div>
+<div id="sub7" class="clip sub ancho" data-start="31.090" data-duration="1.580"><span>Todo empieza con la historia.</span></div>
+<div id="sub8" class="clip sub ancho" data-start="32.690" data-duration="3.270"><span>El profe pidió definir quién es tu<br>personaje principal, quién es su</span></div>
+<div id="sub9" class="clip sub ancho" data-start="35.980" data-duration="4.370"><span>antagonista, qué lo motiva, cuál es el<br>premio al final de la aventura y qué tipo</span></div>
+<div id="sub10" class="clip sub ancho" data-start="40.370" data-duration="5.300"><span>de juego estás haciendo: plataformas,<br>exploración, deportes o peleas.</span></div>
+<div id="sub11" class="clip sub ancho" data-start="45.690" data-duration="2.780"><span>De esas respuestas sale<br>tu identidad visual.</span></div>
+<div id="sub12" class="clip sub" data-start="51.620" data-duration="2.320"><span>Luego viene el pedido a la IA.</span></div>
+<div id="sub13" class="clip sub" data-start="53.960" data-duration="4.260"><span>Con su gato como ejemplo, el profe<br>escribió el nombre, el estilo, que era</span></div>
+<div id="sub14" class="clip sub" data-start="58.240" data-duration="5.020"><span>cubismo, inspirado en Picasso, las<br>proporciones, un vestuario de ninja con</span></div>
+<div id="sub15" class="clip sub" data-start="63.280" data-duration="4.780"><span>bandana, la pose, la<br>expresión y la iluminación.</span></div>
+<div id="sub16" class="clip sub" data-start="68.080" data-duration="3.380"><span>Después se suman la cámara,<br>el fondo y la calidad.</span></div>
+<div id="sub17" class="clip sub" data-start="71.480" data-duration="4.410"><span>Y al final, el prompt negativo: no se<br>escribe con noes, sino con lo contrario de</span></div>
+<div id="sub18" class="clip sub" data-start="75.910" data-duration="4.490"><span>lo que pediste. Si tu personaje es<br>cubista, el negativo habla de</span></div>
+<div id="sub19" class="clip sub" data-start="80.420" data-duration="3.080"><span>fotorrealista, hiperrealista y anime.</span></div>
+<div id="sub20" class="clip sub" data-start="87.150" data-duration="4.020"><span>Esa imagen se generó con Nano Banana, a<br>través de OpenRouter.</span></div>
+<div id="sub21" class="clip sub" data-start="91.190" data-duration="4.120"><span>La petición, con cuatro variantes del<br>gato, costó unos quince centavos de dólar,</span></div>
+<div id="sub22" class="clip sub" data-start="95.330" data-duration="3.970"><span>y el profe lo dijo claro: piénsalo bien<br>antes de generar.</span></div>
+<div id="sub23" class="clip sub" data-start="102.450" data-duration="4.700"><span>Después, la continuidad. Para que el<br>personaje se vea igual en cada pose, pides</span></div>
+<div id="sub24" class="clip sub" data-start="107.170" data-duration="4.010"><span>una hoja de personaje: de frente, de tres<br>cuartos y de espaldas.</span></div>
+<div id="sub25" class="clip sub" data-start="111.200" data-duration="2.300"><span>Es la base canónica antes de animar.</span></div>
+<div id="sub26" class="clip sub" data-start="113.520" data-duration="4.520"><span>Si una vista sale incompleta, se lo dices<br>al agente y la corrige.</span></div>
+<div id="sub27" class="clip sub" data-start="121.190" data-duration="4.380"><span>Con esa base, el profe le pidió una página<br>con Phaser para mover al gato por un mapa</span></div>
+<div id="sub28" class="clip sub" data-start="125.590" data-duration="4.600"><span>simple y validar colisiones: el muro<br>detiene al gato, y el suelo libre lo deja</span></div>
+<div id="sub29" class="clip sub" data-start="130.210" data-duration="4.570"><span>avanzar. Pero el gato no movía las<br>patitas, porque la hoja base no tenía ese</span></div>
+<div id="sub30" class="clip sub" data-start="134.800" data-duration="4.880"><span>movimiento. Ahí se vio por qué hace falta<br>una hoja de animación.</span></div>
+<div id="sub31" class="clip sub" data-start="142.830" data-duration="2.980"><span>Lo que más ahorra es pedirlo todo junto.</span></div>
+<div id="sub32" class="clip sub" data-start="145.830" data-duration="4.250"><span>En vez de dieciséis peticiones, el profe<br>hizo una sola para toda la hoja de</span></div>
+<div id="sub33" class="clip sub" data-start="150.100" data-duration="6.060"><span>animación: quieto, caminar, correr,<br>saltar, atacar y recibir un golpe.</span></div>
+<div id="sub34" class="clip sub" data-start="156.180" data-duration="5.010"><span>Dieciséis cuadros en un solo pedido, y así<br>se llama optimizar.</span></div>
+<div id="sub35" class="clip sub ancho" data-start="164.340" data-duration="3.320"><span>Y una lección del profe:<br>empieza por los controles.</span></div>
+<div id="sub36" class="clip sub ancho" data-start="167.680" data-duration="3.800"><span>Él hizo primero todo el motor, dejó los<br>controles para el final, y casi tuvo que</span></div>
+<div id="sub37" class="clip sub ancho" data-start="171.500" data-duration="1.440"><span>rehacerlo todo.</span></div>
+<div id="sub38" class="clip sub" data-start="177.090" data-duration="4.560"><span>Con la hoja lista, pidió un prompt maestro<br>y documentó el videojuego en un archivo.</span></div>
+<div id="sub39" class="clip sub" data-start="181.670" data-duration="5.720"><span>Así nació la premisa: un gato ninja negro,<br>perseguido por su némesis, que lo encerró</span></div>
+<div id="sub40" class="clip sub" data-start="187.410" data-duration="2.780"><span>en un tablero atemporal con perros ninja.</span></div>
+<div id="sub41" class="clip sub" data-start="190.210" data-duration="3.870"><span>Para ganar, debe cruzar cinco niveles y<br>encontrar la puerta de salida, donde lo</span></div>
+<div id="sub42" class="clip sub" data-start="194.100" data-duration="2.600"><span>espera el enfrentamiento final.</span></div>
+<div id="sub43" class="clip sub ancho" data-start="199.850" data-duration="4.940"><span>Con ese documento, pidió los sprites de<br>los cuatro perros ninja con este pedido.</span></div>
+<div id="sub44" class="clip sub" data-start="215.340" data-duration="4.170"><span>La validación encontró defectos, como el<br>sangrado entre celdas: cada celda llevaba</span></div>
+<div id="sub45" class="clip sub" data-start="219.530" data-duration="2.450"><span>fragmentos del perro vecino.</span></div>
+<div id="sub46" class="clip sub" data-start="222.000" data-duration="3.860"><span>Se regeneró con el pedido corregido, y el<br>nuevo atlas, de dieciséis celdas, quedó</span></div>
+<div id="sub47" class="clip sub" data-start="225.880" data-duration="1.564"><span>mucho mejor.</span></div>
+<div id="sub48" class="clip sub" data-start="230.594" data-duration="4.060"><span>Para cerrar el proceso, pidió una skill<br>que permita crear el videojuego a medida</span></div>
+<div id="sub49" class="clip sub" data-start="234.674" data-duration="4.360"><span>que agregas recursos y trama, y que<br>documente y actualice el script.</span></div>
+<div id="sub50" class="clip sub" data-start="239.054" data-duration="3.920"><span>Con ella le preguntas a DeepSeek qué le<br>falta a tu juego, y responde: controles,</span></div>
+<div id="sub51" class="clip sub" data-start="242.994" data-duration="2.870"><span>escenarios, vidas, puntos.</span></div>
+<div id="sub52" class="clip sub ancho" data-start="249.014" data-duration="3.060"><span>Pruébalo tú: define<br>tres cosas de tu juego.</span></div>
+<div id="sub53" class="clip sub ancho" data-start="252.094" data-duration="3.950"><span>Cuántas vidas tienes, cómo se gana el<br>puntaje y qué pasa cuando pierdes todas</span></div>
+<div id="sub54" class="clip sub ancho" data-start="256.064" data-duration="1.070"><span>las vidas.</span></div>
+<div id="sub55" class="clip sub ancho" data-start="261.284" data-duration="4.380"><span>Para cerrar: la historia define el arte,<br>una hoja de personaje mantiene tu diseño</span></div>
+<div id="sub56" class="clip sub ancho" data-start="265.684" data-duration="3.400"><span>coherente y una sola<br>petición ahorra tiempo.</span></div>
+<div id="sub57" class="clip sub ancho" data-start="269.104" data-duration="3.350"><span>El jueves diez de diciembre, a las nueve y<br>cuarto de la noche, vemos tu juego</span></div>
+<div id="sub58" class="clip sub ancho" data-start="272.474" data-duration="1.970"><span>terminado y publicado.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(q("barra"), { scaleX: 0 }, { scaleX: 1, duration: 281.094, ease: "none" }, 0);
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>

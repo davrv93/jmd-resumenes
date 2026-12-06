@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Taller de Creación de Imágenes y Entrenamiento de Modelos · Sesión 1 · Crea tu personaje · largo</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b0f17; }
+      #base { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 80% 0%, #f5a52422, transparent 60%), #0b0f17; }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="274.180" data-width="1920" data-height="1080">
+      <div id="base"></div>
+      <div id="portada" data-composition-id="portada" data-composition-src="compositions/portada.html" data-start="0.000" data-duration="10.330" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="logra" data-composition-id="logra" data-composition-src="compositions/logra.html" data-start="10.330" data-duration="14.020" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="plan" data-composition-id="plan" data-composition-src="compositions/plan.html" data-start="24.350" data-duration="19.240" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="azar" data-composition-id="azar" data-composition-src="compositions/azar.html" data-start="43.590" data-duration="19.480" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="pregunta" data-composition-id="pregunta" data-composition-src="compositions/pregunta.html" data-start="63.070" data-duration="15.090" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="claves" data-composition-id="claves" data-composition-src="compositions/claves.html" data-start="78.160" data-duration="18.500" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="marcas" data-composition-id="marcas" data-composition-src="compositions/marcas.html" data-start="96.660" data-duration="10.350" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cita" data-composition-id="cita" data-composition-src="compositions/cita.html" data-start="107.010" data-duration="12.780" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="estilo" data-composition-id="estilo" data-composition-src="compositions/estilo.html" data-start="119.790" data-duration="15.560" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="paleta" data-composition-id="paleta" data-composition-src="compositions/paleta.html" data-start="135.350" data-duration="14.740" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="universo" data-composition-id="universo" data-composition-src="compositions/universo.html" data-start="150.090" data-duration="12.080" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="referencias" data-composition-id="referencias" data-composition-src="compositions/referencias.html" data-start="162.170" data-duration="16.490" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ficha" data-composition-id="ficha" data-composition-src="compositions/ficha.html" data-start="178.660" data-duration="16.200" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="detalles" data-composition-id="detalles" data-composition-src="compositions/detalles.html" data-start="194.860" data-duration="20.580" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ideas" data-composition-id="ideas" data-composition-src="compositions/ideas.html" data-start="215.440" data-duration="23.010" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="pruebalo" data-composition-id="pruebalo" data-composition-src="compositions/pruebalo.html" data-start="238.450" data-duration="17.120" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="255.570" data-duration="18.610" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="274.180" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+      <audio id="voz" class="clip" src="assets/audio/voz.wav" data-start="0" data-duration="274.180" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="274.180" data-track-index="4" data-volume="0.22"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

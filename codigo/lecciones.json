@@ -1,0 +1,10 @@
+[
+ {"leccion":"tw2-01","curso":"Tienda web con facturación electrónica · Grupo 2","titulo":"Sesión 1 · Tu tienda y tu catálogo","archivo":"tienda-web-facturacion-2/lessons/01-tu-tienda-y-tu-catalogo.md"},
+ {"leccion":"h3u-01","curso":"H3 UltraLite · Video con audio por IA en tu computadora","titulo":"Sesión 1 · MiniMax H3 en tu computadora","archivo":"h3-ultralite/lessons/01-sesion-1.md"},
+ {"leccion":"dso-02","curso":"DeepSeek, el orquestador","titulo":"Sesión 2 · Mide, encadena y entrega software de calidad","archivo":"deepseek-orquestador/lessons/02-sesion-2.md"},
+ {"leccion":"h3u-02","curso":"H3 UltraLite · Video con audio por IA en tu computadora","titulo":"Sesión 2 · Del pedido al video con sonido","archivo":"h3-ultralite/lessons/02-sesion-2.md"},
+ {"leccion":"rsg-03","curso":"Ready Set Go! Haz tu videojuego con IA de forma profesional","titulo":"Clase 3 · Arte, animación y música con IA","archivo":"ready-set-go/lessons/03-arte-animacion-musica.md"},
+ {"leccion":"dtc-02","curso":"Design Thinking con Claude","titulo":"Sesión 2 · Idear y prototipar: tu primer MVP","archivo":"design-thinking-claude/lessons/02-sesion-2.md"},
+ {"leccion":"tvi-01","curso":"Ten tu propia tienda virtual","titulo":"Sesión 1 · De catálogo a pedido digital","archivo":"tienda-virtual/lessons/01-sesion-1.md"},
+ {"leccion":"cli-01","curso":"Claude CLI: ingeniería de software agéntica","titulo":"Sesión 1 · Configuración avanzada, agentes, skills, hooks y MCP","archivo":"claude-cli-agentico/lessons/01-sesion-1.md"}
+]

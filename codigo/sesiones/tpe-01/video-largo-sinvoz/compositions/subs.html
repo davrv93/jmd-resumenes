@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"></head>
+<body><template>
+<style>#root { position:absolute; inset:0; overflow:hidden; }
+
+:root { --ac: #f5a524; }
+.fondo { position:absolute; inset:0; background: radial-gradient(1300px 800px at 82% 8%, #f5a52430, transparent 62%), radial-gradient(900px 700px at 8% 100%, #f5a52418, transparent 60%), #0b0f17; }
+.marco { position:absolute; left:160px; top:36px; width:1600px; height:900px; border-radius:18px; overflow:hidden; background:#000;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.lente { position:absolute; left:0; top:0; width:1600px; height:900px; transform-origin:0 0; }
+.chip { position:absolute; left:160px; top:960px; height:84px; display:flex; align-items:center; gap:20px; }
+.chip b { flex:none; width:66px; height:66px; border-radius:50%; background:var(--ac); color:#0b0f17; font:900 34px "Outfit", sans-serif;
+  display:flex; align-items:center; justify-content:center; }
+.chip span { font:700 31px/1.08 "Outfit", sans-serif; color:#fff; max-width:420px; }
+
+.chip { left:190px; top:62px; height:auto; padding:10px 26px 10px 12px; border-radius:50px; background:rgba(8,11,18,.78); }
+.chip b { width:54px; height:54px; font-size:28px; }
+.chip span { font-size:30px; max-width:900px; white-space:nowrap; }
+
+.sub { position:absolute; left:0; top:860px; width:1920px; height:190px; display:flex; align-items:flex-end; justify-content:center; text-align:center; }
+.sub span { font:600 62px/1.2 "Inter", sans-serif; color:#fff; padding:14px 40px 16px; border-radius:20px; background:rgba(8,11,18,.80); }</style>
+<div id="root" data-composition-id="subs" data-width="1920" data-height="1080">
+<div id="sub0" class="clip sub ancho" data-start="0.600" data-duration="9.830"><span>Taller de personajes, sesión<br>uno: resumen en cinco minutos.</span></div>
+<div id="sub1" class="clip sub ancho" data-start="10.680" data-duration="10.870"><span>Memorable, estilo y paleta,<br>referencias y ficha.</span></div>
+<div id="sub2" class="clip sub" data-start="24.700" data-duration="16.590"><span>Primero el diseño; después,<br>modelos de difusión en tu PC.</span></div>
+<div id="sub3" class="clip sub" data-start="43.940" data-duration="16.830"><span>Dirige a la IA con estrategia,<br>no al azar: ahorras vueltas.</span></div>
+<div id="sub4" class="clip sub" data-start="63.420" data-duration="14.840"><span>Uno: dicotomías, rasgos que<br>parecen contradictorios.</span></div>
+<div id="sub5" class="clip sub ancho" data-start="78.510" data-duration="4.895"><span>Dos: matices de personalidad.</span></div>
+<div id="sub6" class="clip sub ancho" data-start="83.425" data-duration="10.935"><span>Tres: detalles únicos.</span></div>
+<div id="sub7" class="clip sub" data-start="97.010" data-duration="10.100"><span>Personajes y marcas cambian para<br>hablarle a un público nuevo.</span></div>
+<div id="sub8" class="clip sub ancho" data-start="107.360" data-duration="10.630"><span>Tú eres el director de arte; la<br>IA, tu ilustrador.</span></div>
+<div id="sub9" class="clip sub" data-start="120.140" data-duration="8.800"><span>Cómic: tinta y color vibrante.</span></div>
+<div id="sub10" class="clip sub" data-start="128.960" data-duration="6.490"><span>Anime: ojos grandes. Y realista.</span></div>
+<div id="sub11" class="clip sub" data-start="135.700" data-duration="12.090"><span>Paleta cálida, fría o neutra:<br>decides qué se siente.</span></div>
+<div id="sub12" class="clip sub" data-start="150.440" data-duration="11.830"><span>Universo visual: ojos, nariz y<br>trazo en común.</span></div>
+<div id="sub13" class="clip sub" data-start="162.520" data-duration="13.840"><span>PowerPoint o Google Slides, y<br>Pinterest para las referencias.</span></div>
+<div id="sub14" class="clip sub" data-start="179.010" data-duration="15.950"><span>Una lámina: dos elementos sin<br>relación, estilo y paleta.</span></div>
+<div id="sub15" class="clip sub" data-start="195.210" data-duration="17.930"><span>Detalles fijos: tierno y letal,<br>cicatriz, estrella ninja.</span></div>
+<div id="sub16" class="clip sub ancho" data-start="215.790" data-duration="14.330"><span>Ideas: un lápiz con ojos, un<br>perro en la playa, una paloma.</span></div>
+<div id="sub17" class="clip sub ancho" data-start="230.170" data-duration="5.980"><span>Agrega una imagen del escenario<br>si hace falta.</span></div>
+<div id="sub18" class="clip sub ancho" data-start="238.800" data-duration="14.550"><span>Tu ficha: dos elementos,<br>referencias, estilo, paleta y</span></div>
+<div id="sub19" class="clip sub ancho" data-start="253.370" data-duration="0.600"><span>PDF.</span></div>
+<div id="sub20" class="clip sub ancho" data-start="255.920" data-duration="13.610"><span>Estrategia, criterio humano y<br>una ficha clara.</span></div>
+</div>
+<script>
+(function () {
+  const q = (s) => "#subs-" + s;
+  const tl = gsap.timeline({ paused: true });
+
+  window.__timelines["subs"] = tl;
+})();
+</script>
+</template></body></html>
